@@ -196,6 +196,7 @@
   .sitem .st .src{font-size:9px; font-weight:800; color:#A79A87; letter-spacing:.01em;}
   .sitem .st .bd{margin-left:auto; font-size:8.5px; font-weight:800; padding:1.5px 6px; border-radius:999px; background:#F6EDE0; color:#A0784A; white-space:nowrap;}
   .sitem .st .bd.done{background:#E3F3E9; color:#3F7F58;}
+  .sitem .st .bd.loss{background:#F5E5E5; color:#A85F5F;}
   .sitem p{margin:0; font-size:12px; font-weight:700; color:#332D28; letter-spacing:-.02em; line-height:1.35;}
   .sitem small{display:block; font-size:10px; color:#8E867A; margin-top:2px; letter-spacing:-.02em; line-height:1.4;}
   .sitem small b{color:#BE5A76;}
@@ -232,6 +233,7 @@
   .ck .txt span{display:block; font-size:9px; color:#9C9284; margin-top:1px; font-weight:700;}
   .ck input:checked ~ .txt b{text-decoration:line-through; color:#A79F92;}
   .ck-note{font-size:9.5px; color:#A79F92; text-align:center; margin:10px 0 0; letter-spacing:-.02em;}
+  .stamp{flex:0 0 auto; margin:4px 0 0; text-align:center; font-size:8.5px; font-weight:700; color:#B3A997; letter-spacing:-.02em;}
 </style>
 </head>
 <body>
@@ -242,7 +244,7 @@
   <div class="topbar">
     <div class="logo">ㅊ</div>
     <h1>Dandankong Office</h1>
-    <span class="live"><i></i>LIVE · 12.01</span>
+    <span class="live"><i></i>LIVE · 20:05</span>
   </div>
 
   <!-- 2. 배너 -->
@@ -250,59 +252,59 @@
     <img src="banner.png" alt="푸딩이 비서실에서 일하는 모습">
     <div class="bubble">
       <div class="who"><b>ㅊ 푸딩</b><span>단단콩 비서실</span></div>
-      <p>오늘 마감 <em>1건</em>, 크몽 <em>10건</em> 대기중!</p>
+      <p>크몽 <em>3건</em> 판매 시작! 이번 주 마감 <em>3건</em></p>
     </div>
   </div>
 
   <!-- 3. 4칸 요약 -->
   <div class="stats">
-    <div class="s1"><b>4</b><span>채널 가동</span></div>
-    <div class="s2"><b>1<i>건</i></b><span>오늘 마감</span></div>
-    <div class="s3"><b>10<i>건</i></b><span>크몽 대기</span></div>
-    <div class="s4"><b>20<i>+</i></b><span>공모전·협찬</span></div>
+    <div class="s1"><b>3<i>건</i></b><span>크몽 판매중</span></div>
+    <div class="s2"><b>3<i>건</i></b><span>12/4 마감</span></div>
+    <div class="s3"><b>14<i>건</i></b><span>크몽 심사중</span></div>
+    <div class="s4"><b>10<i>건</i></b><span>공모전 접수</span></div>
   </div>
 
   <!-- 4. 2×2 카드 -->
   <div class="grid">
 
     <article class="tile t1">
-      <div class="tile-hd"><span class="ico">📝</span><h3>체험단·기자단</h3><span class="bdg">마감 1</span></div>
+      <div class="tile-hd"><span class="ico">📝</span><h3>체험단·기자단</h3><span class="bdg">마감 3</span></div>
       <ul class="lines">
-        <li><b>오늘</b> 티블 SRC 퍼센트로</li>
-        <li><b>12/04</b> 레뷰 오버나이트·마이인</li>
+        <li><b>12/04</b> 티블 SRC(연장)·좋은느낌·마이인</li>
         <li><b>12/07</b> 유월드·셀럽톡·파블로</li>
         <li><b>12/09</b> 티블 청방김치</li>
+        <li><b>오늘</b> 카닥 5만P 미선정</li>
       </ul>
       <button class="pill" data-sheet="cheheomdan"><span>상세 보기</span><span class="ar">→</span></button>
     </article>
 
     <article class="tile t2">
-      <div class="tile-hd"><span class="ico">🛍️</span><h3>스토어·수익</h3><span class="bdg">대기 10</span></div>
+      <div class="tile-hd"><span class="ico">🛍️</span><h3>스토어·수익</h3><span class="bdg">판매 3</span></div>
       <ul class="lines">
-        <li><b>크몽</b> 승인 대기 10건</li>
-        <li><b>12/02</b> 09:05 남은 4건 제출</li>
-        <li><b>포스타입</b> 9개 · 6,600P~</li>
-        <li><b>마플·어도비</b> 심사·서류 대기</li>
+        <li><b>크몽</b> 판매 3 · 심사 14건</li>
+        <li><b>12/02</b> 09:30 #884793 재제출</li>
+        <li><b>포스타입</b> 13개 · 7,900P~</li>
+        <li><b>마플샵</b> 5종 판매 심사 중</li>
       </ul>
       <button class="pill" data-sheet="store"><span>상세 보기</span><span class="ar">→</span></button>
     </article>
 
     <article class="tile t3">
-      <div class="tile-hd"><span class="ico">🏆</span><h3>공모전·협찬</h3><span class="bdg">접수 7</span></div>
+      <div class="tile-hd"><span class="ico">🏆</span><h3>공모전·협찬</h3><span class="bdg">접수 10</span></div>
       <ul class="lines">
-        <li><b>접수 7</b> 밀양·충남·국토부</li>
-        <li><b>12/18</b> 밀양 AI 포스터 발표</li>
-        <li><b>협찬</b> 14곳 · 바이애드 <em>완료</em></li>
-        <li><b>오늘</b> B2B 4~7번 09:30</li>
+        <li><b>접수 10</b> 오늘 3건 추가</li>
+        <li><b>12/06</b> 경륜·경정 포스터 마감</li>
+        <li><b>12/18</b> 반도체 명칭·밀양 발표</li>
+        <li><b>B2B</b> 9곳 완료 · 2차 35통 예약</li>
       </ul>
       <button class="pill" data-sheet="contest"><span>상세 보기</span><span class="ar">→</span></button>
     </article>
 
     <article class="tile t4">
-      <div class="tile-hd"><span class="ico">📊</span><h3>블로그·정산</h3><span class="bdg">514편</span></div>
+      <div class="tile-hd"><span class="ico">📊</span><h3>블로그·정산</h3><span class="bdg">517편</span></div>
       <ul class="lines">
-        <li><b>본블로그</b> 514편 · 이웃 4,042</li>
-        <li><b>부블로그</b> 20편 · 이웃 156</li>
+        <li><b>본블로그</b> 517편 · 이웃 4,042</li>
+        <li><b>부블로그</b> 22편 · 이웃 156</li>
         <li><b>유튜브</b> 구독 6 · 영상 21</li>
         <li><b>정산</b> 애드포스트 17,393원</li>
       </ul>
@@ -310,6 +312,8 @@
     </article>
 
   </div>
+
+  <p class="stamp">2026.12.01 20:05 기준</p>
 
   <!-- 5. 하단 탭바 -->
   <nav class="tabbar">
@@ -339,19 +343,24 @@
     <div class="tlg today">
       <div class="date"><b>12/01</b><span>화</span></div>
       <div class="evs">
-        <div class="ev">티블 <b>SRC 퍼센트로 하이드레이팅 DEP</b> 리뷰 마감<small>배송중 · 롯데 260032392152 · 연장 확인 필요</small></div>
-        <div class="ev">B2B 영업 4~7번 발송 (09:30) · 8~10번 (14:30)</div>
+        <div class="ev">티블 <b>SRC 퍼센트로</b> → 12/04로 연장<small>연장 1회 완료 · 재연장 불가 · 제품 도착</small></div>
+        <div class="ev">레뷰 <b>카닥 수리 서비스 5만P</b> 발표<small>미선정 · 신규 당첨 0건</small></div>
+        <div class="ev">B2B 영업 1차 10곳 중 9곳 발송 완료<small>6번 룸스파이브만 휴면 반송</small></div>
       </div>
     </div>
     <div class="tlg">
       <div class="date"><b>12/02</b><span>수</span></div>
-      <div class="evs"><div class="ev">크몽 남은 4건 제출 (09:05)</div></div>
+      <div class="evs">
+        <div class="ev">크몽 4건 제출 · <b>#884793 재제출</b> (09:30)<small>공정위 문구 보완 완료</small></div>
+        <div class="ev">B2B·협찬 2차 5통 발송 (09:40)</div>
+      </div>
     </div>
     <div class="tlg">
       <div class="date"><b>12/04</b><span>금</span></div>
       <div class="evs">
+        <div class="ev">티블 <b>SRC 퍼센트로</b> 리뷰 마감<small>연장 1회 · 사진 촬영 후 작성 · 재연장 불가</small></div>
         <div class="ev">레뷰 좋은느낌 입는오버나이트 콘텐츠 등록<small>등록 0/1 · 결과발표 12/07</small></div>
-        <div class="ev">포포몬 마이인 마감 · 본블로그 발행 후 등록</div>
+        <div class="ev">포포몬 마이인 마감<small>본블로그 임시저장 완료 · 발행 후 URL 제출</small></div>
       </div>
     </div>
     <div class="tlg">
@@ -360,12 +369,15 @@
     </div>
     <div class="tlg">
       <div class="date"><b>12/06</b><span>일</span></div>
-      <div class="evs"><div class="ev">리뷰플레이스 오가숲 마감</div></div>
+      <div class="evs">
+        <div class="ev">리뷰플레이스 오가숲 마감</div>
+        <div class="ev">경륜·경정 건전화 포스터 공모 마감</div>
+      </div>
     </div>
     <div class="tlg">
       <div class="date"><b>12/07</b><span>월</span></div>
       <div class="evs">
-        <div class="ev">리뷰플레이스 셀럽톡 마감<small>초안 완료 · 10,000P</small></div>
+        <div class="ev">리뷰플레이스 셀럽톡 마감<small>초안·이미지 15·영상 준비 완료 · 10,000P</small></div>
         <div class="ev">여수 유월드 기자단 마감 18:00<small>재택형 · 가이드 확인 완료</small></div>
         <div class="ev">파블로 보네르타올 · 포블로그 프로바이오틱스</div>
       </div>
@@ -392,7 +404,14 @@
     </div>
     <div class="tlg">
       <div class="date"><b>12/18</b><span>금</span></div>
-      <div class="evs"><div class="ev">밀양 AI 포스터 공모전 발표</div></div>
+      <div class="evs">
+        <div class="ev">밀양 AI 포스터 공모전 발표</div>
+        <div class="ev">호남권 반도체 명칭 공모 발표<small>2건 접수</small></div>
+      </div>
+    </div>
+    <div class="tlg">
+      <div class="date"><b>12/21</b><span>월</span></div>
+      <div class="evs"><div class="ev">건전한 낚시문화 수필 공모 발표</div></div>
     </div>
     <div class="tlg">
       <div class="date"><b>12/24</b><span>목</span></div>
@@ -406,7 +425,7 @@
       <div class="date"><b>12/28</b><span>월</span></div>
       <div class="evs"><div class="ev">국토부 공모전<small>접수번호 AI26-I-1265</small></div></div>
     </div>
-    <p class="ck-note">2026.12.01 09:30 기준 확인된 일정만 담았어요</p>
+    <p class="ck-note">2026.12.01 20:05 기준 확인된 일정만 담았어요</p>
   </div>
 </div>
 
@@ -415,13 +434,16 @@
   <div class="view-hd"><h2>✅ 오늘 체크</h2><button class="close" data-close-view="1">홈으로</button></div>
   <div class="view-body" id="checkBody">
     <label class="ck"><input type="checkbox" data-k="biae" checked><span class="txt"><b>바이애드 코코넛워터 협찬</b><span>완료 (12/01) · 산책·러닝 연출 승인</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="tb-src"><span class="txt"><b>티블 SRC 퍼센트로 리뷰 등록</b><span>오늘 12/01 마감 · 연장 가능 여부 확인</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="b2b"><span class="txt"><b>B2B 영업 4~7번 발송</b><span>09:30 · 8~10번은 14:30</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="kmong"><span class="txt"><b>크몽 남은 4건 제출 준비</b><span>내일 12/02 09:05 제출</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="b2b" checked><span class="txt"><b>B2B 1차 영업 메일</b><span>10곳 중 9곳 완료 · 6번 룸스파이브 반송</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="profile" checked><span class="txt"><b>크몽 전문가 프로필 정비</b><span>완성도 50% → 80% (경력·소개·FAQ)</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="subblog" checked><span class="txt"><b>부블로그 12/1 생활꿀팁 글</b><span>발행 완료 · 공개 22편</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="savetax" checked><span class="txt"><b>세이브택스 환급 후기</b><span>본블로그 발행 완료 (18:05)</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="kmong"><span class="txt"><b>크몽 #884793 재제출 준비</b><span>내일 12/02 09:30 · 공정위 문구 보완 완료</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="tb-src"><span class="txt"><b>티블 SRC 퍼센트로 리뷰 작성</b><span>12/04 마감 · 제품 도착 · 사진 촬영</span></span></label>
     <label class="ck"><input type="checkbox" data-k="levue"><span class="txt"><b>레뷰 입는오버나이트 콘텐츠 등록</b><span>12/04 마감 · 등록 0/1</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="popomon"><span class="txt"><b>포포몬 마이인 본블로그 발행 후 등록</b><span>12/04 마감</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="popomon"><span class="txt"><b>포포몬 마이인 본블로그 발행 후 등록</b><span>12/04 마감 · 임시저장 완료</span></span></label>
     <label class="ck"><input type="checkbox" data-k="oga"><span class="txt"><b>리뷰플레이스 오가숲 등록</b><span>12/06 마감</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="celub"><span class="txt"><b>셀럽톡 초안 검수 후 등록</b><span>12/07 마감 · 10,000P</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="celub"><span class="txt"><b>셀럽톡 검수 후 등록</b><span>12/07 마감 · 이미지 15·영상 준비 완료</span></span></label>
     <label class="ck"><input type="checkbox" data-k="uworld"><span class="txt"><b>여수 유월드 기자단 원고</b><span>12/07 18:00 마감</span></span></label>
     <label class="ck"><input type="checkbox" data-k="adobe"><span class="txt"><b>어도비 스톡 페이오니어 서류 확인</b><span>주소 서류 확인 대기</span></span></label>
     <p class="ck-note">체크한 항목은 이 기기에 저장돼요</p>
@@ -432,38 +454,50 @@
 (function(){
   var DATA = {
     cheheomdan: {title:"체험단·기자단", color:"#A84A6F", items:[
-      {src:"티블", bd:"오늘 마감 12/01", t:"SRC 퍼센트로 하이드레이팅 DEP", d:"배송중 · 롯데 260032392152 · <b>연장 확인 필요</b>"},
+      {src:"티블", bd:"12/04 연장", t:"SRC 퍼센트로 하이드레이팅 DEP", d:"오늘 마감 → <b>12/4로 연장 1회 완료</b> (재연장 불가) · 제품 집 도착 · 사진 촬영·작성 대기"},
       {src:"레뷰", bd:"12/04", t:"좋은느낌 입는오버나이트", d:"콘텐츠 등록 마감 12/04 · 등록 0/1 · 결과발표 12/07"},
-      {src:"포포몬", bd:"12/04", t:"마이인", d:"본블로그 발행 후 등록"},
+      {src:"포포몬", bd:"12/04", t:"마이인", d:"본블로그 임시저장 완료 · 발행 후 URL 제출 대기"},
       {src:"리뷰플레이스", bd:"12/06", t:"오가숲", d:"마감 12/06"},
-      {src:"리뷰플레이스", bd:"12/07", t:"셀럽톡", d:"초안 완료 · <b>10,000P</b>"},
+      {src:"리뷰플레이스", bd:"12/07", t:"셀럽톡", d:"초안·이미지 15·영상 준비 완료 · <b>10,000P</b>"},
       {src:"여수 유월드", bd:"12/07 18:00", t:"블로그 기자단", d:"재택형 · 가이드 확인 완료"},
       {src:"파블로", bd:"12/07", t:"보네르타올", d:"마감 12/07"},
-      {src:"파블로", bd:"12/08", t:"젖산 마그네슘", d:"마감 12/08"},
       {src:"포블로그", bd:"12/07", t:"프로바이오틱스", d:"마감 12/07"},
-      {src:"티블", bd:"12/09", t:"청방김치 700g", d:"마감 12/09 · CJ 6017-0565-4274"}
+      {src:"파블로", bd:"12/08", t:"젖산 마그네슘", d:"마감 12/08"},
+      {src:"티블", bd:"12/09", t:"청방김치 700g", d:"마감 12/09 · CJ 6017-0565-4274"},
+      {src:"얼룩제거제", bd:"신청 완료", done:1, t:"마이리무버 블로그 체험단", d:"본품+리필 배송형 · 원고료 5,000원 · 선정 발표 대기"},
+      {src:"레뷰", bd:"미선정", loss:1, t:"카닥 수리 서비스 5만P", d:"12/01 발표 · 신규 당첨 0건"}
     ]},
     store: {title:"스토어·수익", color:"#4A80C4", items:[
-      {src:"크몽", bd:"대기 10건", t:"승인 대기 10건", d:"11/30 5건 + 12/01 5건 제출 완료 · 내일 <b>12/02 09:05 남은 4건 제출 예정</b>"},
-      {src:"포스타입", bd:"9개", t:"@dandankong 판매 중", d:"9개 판매 중 · 6,600 ~ 19,900P"},
-      {src:"마플샵", bd:"5개", t:"단단콩의취향공방", d:"5개 공개 · 심사 2~5영업일"},
+      {src:"크몽", bd:"판매 중", done:1, t:"#884798 블로그·인스타 월 관리 대행", d:"250,000원~ · 12/01 승인"},
+      {src:"크몽", bd:"판매 중", done:1, t:"#884359 부모님 결혼기념일 스토리북", d:"39,000원~ · 12/01 승인"},
+      {src:"크몽", bd:"판매 중", done:1, t:"#884827 온라인 스토어 상세페이지 카피·카드뉴스", d:"50,000원~ · 12/01 승인"},
+      {src:"크몽", bd:"심사 14건", t:"승인 대기 14건", d:"기존 16건 중 2건 승인 반영 · 12/02 아침 4건 추가 제출"},
+      {src:"크몽", bd:"12/02 09:30", t:"#884793 블로그 체험단 원고 (비승인)", d:"공정위 문구 보완 완료 · 재제출 예약"},
+      {src:"크몽", bd:"80%", t:"전문가 프로필 정비", d:"완성도 50% → <b>80%</b> · 경력·소개·FAQ 3개"},
+      {src:"포스타입", bd:"13개", t:"@dandankong 판매 중", d:"13개 유료 발행 완료 · 7,900 ~ 19,900P"},
+      {src:"마플샵", bd:"5종", t:"단단콩의취향공방", d:"굿즈 5종 등록 · 판매 승인 심사 중"},
       {src:"어도비 스톡", bd:"8장", t:"AI 이미지 업로드 완료", d:"페이오니어 주소 서류 확인 대기"}
     ]},
     contest: {title:"공모전·협찬", color:"#4E8A63", items:[
-      {src:"공모전", bd:"12/18 발표", t:"밀양 AI 포스터", d:"접수 완료"},
+      {src:"공모전", bd:"12/06 마감", t:"경륜·경정 건전화 포스터", d:"오늘 접수 완료"},
+      {src:"공모전", bd:"12/18 발표", t:"호남권 반도체 명칭", d:"2건 접수 완료"},
+      {src:"공모전", bd:"12/21 발표", t:"건전한 낚시문화 수필", d:"오늘 접수 · 수신 확인 메일 받음"},
       {src:"공모전", bd:"12/15", t:"충남 관광 공모", d:"접수번호 22745"},
-      {src:"공모전", bd:"12/26", t:"AI 불씨 공모전", d:"접수 완료"},
-      {src:"공모전", bd:"3건", t:"FiPA 3S", d:"3건 접수 완료"},
+      {src:"공모전", bd:"12/18 발표", t:"밀양 AI 포스터", d:"접수 완료"},
       {src:"공모전", bd:"12/16", t:"한전KPS 공모전", d:"접수 완료"},
       {src:"공모전", bd:"12/24", t:"충남 자치경찰위 교통안전 포스터·숏츠", d:"접수번호 22897"},
+      {src:"공모전", bd:"12/26", t:"AI 불씨 공모전", d:"접수 완료"},
       {src:"공모전", bd:"12/28", t:"국토부 공모전", d:"접수번호 AI26-I-1265"},
-      {src:"바이애드", bd:"완료", done:1, t:"코코넛워터 협찬", d:"산책·러닝 연출 승인 · <b>12/01 완료</b>"},
+      {src:"공모전", bd:"3건", t:"FiPA 3S", d:"3건 접수 완료"},
+      {src:"B2B 영업", bd:"9/10곳", t:"1차 영업 메일", d:"10곳 중 9곳 발송 완료 · 6번 룸스파이브 휴면 반송"},
+      {src:"B2B 영업", bd:"12/02 09:40", t:"2차 35통", d:"매일 5통 자동 발송 예약"},
       {src:"직접 협찬", bd:"14곳", t:"브랜드 직접 협찬 메일", d:"14곳 발송 완료"},
-      {src:"B2B 영업", bd:"오늘", t:"영업 메일 1~10번", d:"1~3번 발송 완료 · 오늘 <b>09:30 4~7번</b> · <b>14:30 8~10번</b> 예정"}
+      {src:"바이애드", bd:"완료", done:1, t:"코코넛워터 협찬", d:"산책·러닝 연출 승인 · <b>12/01 완료</b>"}
     ]},
     channel: {title:"블로그·정산", color:"#A87B42", items:[
-      {src:"본블로그", bd:"514편", t:"단단콩의 취향기록", d:"공개 514편 · 이웃 4,042명"},
-      {src:"부블로그", bd:"20편", t:"단단한 일상 꿀머니", d:"20편 · 이웃 156명"},
+      {src:"본블로그", bd:"517편", t:"단단콩의 취향기록", d:"공개 517편 · 이웃 4,042명"},
+      {src:"본블로그", bd:"발행 완료", done:1, t:"세이브택스 환급 후기", d:"임시저장 → 18:05 발행 · 사진 9장"},
+      {src:"부블로그", bd:"22편", t:"단단한 일상 꿀머니", d:"공개 22편 · 이웃 156명 · 12/1 생활꿀팁 글 발행"},
       {src:"유튜브", bd:"구독 6", t:"@nightsong_bam", d:"영상 21개 · 48분 플리 공개"},
       {src:"애드포스트", bd:"17,393원", t:"적립 잔액", d:"네이버 블로그 광고 수익"},
       {src:"서울오빠", bd:"12/10", t:"10,500P", d:"환급 예정"},
@@ -482,7 +516,7 @@
     title.textContent = d.title;
     dot.style.background = d.color;
     body.innerHTML = d.items.map(function(it){
-      return '<div class="sitem"><div class="st"><span class="src">'+it.src+'</span><span class="bd'+(it.done?' done':'')+'">'+it.bd+'</span></div>'
+      return '<div class="sitem"><div class="st"><span class="src">'+it.src+'</span><span class="bd'+(it.done?' done':(it.loss?' loss':''))+'">'+it.bd+'</span></div>'
            + '<p>'+it.t+'</p><small>'+it.d+'</small></div>';
     }).join('');
     wrap.classList.add('open');
