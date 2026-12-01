@@ -454,10 +454,10 @@
       </div>
     </div>
     <div class="hero-foot">
-      <div class="bar"><span class="fill" id="goalFill" style="width:3%"></span></div>
+      <div class="bar"><span class="fill" id="goalFill" style="width:1.5%"></span></div>
       <div class="bar-legend">
-        <span>확정·예정 <b>37,393원</b></span>
-        <span class="pct" id="goalPct">0.7%</span>
+        <span>확정·예정 <b>75,980원</b></span>
+        <span class="pct" id="goalPct">1.5%</span>
       </div>
     </div>
   </section>
@@ -523,9 +523,10 @@
         <div><b>22</b><span>부블로그</span></div>
       </div>
       <div class="rows">
-        <div class="row"><span class="k">유튜브</span><span class="v">구독 6 · 영상 21</span></div>
-        <div class="row"><span class="k">정산</span><span class="v">애드포스트 17,393원</span></div>
-        <div class="row"><span class="k">12/05</span><span class="v">레뷰 2만 원 지급</span></div>
+        <div class="row"><span class="k">12/01</span><span class="v">엠도씨 <em>19,340원</em> 입금</span></div>
+        <div class="row"><span class="k">12/05</span><span class="v">레뷰 <em>2만 원</em> 지급</span></div>
+        <div class="row"><span class="k">12/09</span><span class="v">포포몬 <em>19,340원</em> 환급</span></div>
+        <div class="row"><span class="k">12/12</span><span class="v">애드포스트 <em>17,300원</em> 환급</span></div>
       </div>
       <button class="more" data-sheet="channel"><span>상세 보기</span><span class="ar">→</span></button>
     </article>
@@ -602,11 +603,18 @@
     </div>
     <div class="tlg">
       <div class="date"><b>12/09</b><span>수</span></div>
-      <div class="evs"><div class="ev">티블 청방김치 700g 마감<small>CJ 6017-0565-4274</small></div></div>
+      <div class="evs">
+        <div class="ev">티블 청방김치 700g 마감<small>CJ 6017-0565-4274</small></div>
+        <div class="ev">포포몬 환급 <b>19,340원</b> 입금 예정</div>
+      </div>
     </div>
     <div class="tlg">
       <div class="date"><b>12/10</b><span>목</span></div>
       <div class="evs"><div class="ev">서울오빠 10,500P 환급</div></div>
+    </div>
+    <div class="tlg">
+      <div class="date"><b>12/12</b><span>급</span></div>
+      <div class="evs"><div class="ev">애드포스트 환급 <b>17,300원</b> 입금 예정</div></div>
     </div>
     <div class="tlg">
       <div class="date"><b>12/15</b><span>화</span></div>
@@ -643,6 +651,10 @@
       <div class="date"><b>12/31</b><span>목</span></div>
       <div class="evs"><div class="ev"><b>12월 목표 5,000,000원</b> 마감일<small>D-30 · 하루 166,667원</small></div></div>
     </div>
+    <div class="tlg">
+      <div class="date"><b>01/15</b><span>목</span></div>
+      <div class="evs"><div class="ev">세이브택스 환급 <b>10,000원</b> 입금 예정<small>1월 입금 · 12월 목표에는 미포함</small></div></div>
+    </div>
     <p class="ck-note">2026.12.02 05:35 기준 확인된 일정만 담았어요</p>
   </div>
 </div>
@@ -665,6 +677,7 @@
     <label class="ck"><input type="checkbox" data-k="adobe"><span class="txt"><b>어도비 스톡 8장 제출 확인</b><span>페이오니어 심사 대기</span></span></label>
 
     <p class="sec-title" style="margin-top:14px;">어제 완료 · 12/01</p>
+    <label class="ck"><input type="checkbox" data-k="mdoc" checked><span class="txt"><b>엠도씨 원고료 19,340원 입금</b><span>12/01 입금 완료 · 20,000원에서 3.3% 공제</span></span></label>
     <label class="ck"><input type="checkbox" data-k="biae" checked><span class="txt"><b>바이애드 코코넛워터 협찬</b><span>완료 · 산책·러닝 연출 승인</span></span></label>
     <label class="ck"><input type="checkbox" data-k="b2b" checked><span class="txt"><b>B2B 1차 영업 메일</b><span>10곳 중 9곳 완료 · 룸스파이브 반송</span></span></label>
     <label class="ck"><input type="checkbox" data-k="subblog" checked><span class="txt"><b>부블로그 12/1 생활꿀팁 글</b><span>발행 완료 · 공개 22편</span></span></label>
@@ -680,7 +693,8 @@
   var DATA = {
     goal: {title:"12월 500만 원 파이프라인", color:"#C4587D", items:[
       {src:"목표", bd:"D-30", t:"12월 5,000,000원", d:"하루 <b>166,667원</b> × 30일 · 12/31 마감"},
-      {src:"확정·예정", bd:"37,393원", done:1, t:"애드포스트 17,393원 + 레뷰 20,000원", d:"애드포스트 적립 잔액 · 레뷰는 <b>12/05 지급 예정</b>"},
+      {src:"확정·예정", bd:"75,980원", done:1, t:"엠도씨 19,340 + 레뷰 20,000 + 포포몬 19,340 + 애드포스트 17,300", d:"엠도씨 <b>12/01 입금 완료</b> · 레뷰 12/05 · 포포몬 12/09 · 애드포스트 12/12"},
+      {src:"엠도씨", bd:"입금 완료", done:1, t:"원고료 19,340원", d:"20,000원에서 3.3% 공제 · <b>12/01 입금</b>"},
       {src:"크몽", bd:"판매 3", done:1, t:"#884798 250,000원~ · #884359 39,000원~ · #884827 50,000원~", d:"12/01 판매 승인 3건 · 주문 발생 시 수익 확정"},
       {src:"크몽", bd:"심사 7", t:"심사 대기 7건", d:"<b>09:10 임시저장 4건</b> 제출 · 나머지 심사 대기"},
       {src:"크몽", bd:"비승인 1", t:"#884793 블로그 체험단 정보성 원고", d:"공정위 문구 누락 → <b>09:35</b> 보완 재제출"},
@@ -738,7 +752,10 @@
       {src:"본블로그", bd:"발행 완료", done:1, t:"세이브택스 환급 후기", d:"12/01 18:05 발행 · 사진 9장"},
       {src:"부블로그", bd:"22편", t:"단단한 일상 꿀머니", d:"공개 22편 · 이웃 156명 · 12/1 생활꿀팁 글 발행"},
       {src:"유튜브", bd:"구독 6", t:"@nightsong_bam 밤이 담긴 노래", d:"영상 21개 · 28일 조회수 5.8천 · 시청시간 14.0시간"},
-      {src:"애드포스트", bd:"17,393원", t:"적립 잔액", d:"네이버 블로그 광고 수익 · 12월 100만 원 목표"},
+      {src:"애드포스트", bd:"12/12", t:"환급 17,300원 입금 예정", d:"네이버 블로그 광고 수익 · 12월 100만 원 목표"},
+      {src:"엠도씨", bd:"입금 완료", done:1, t:"원고료 19,340원", d:"12/01 입금 · 20,000원에서 3.3% 공제"},
+      {src:"포포몬", bd:"12/09", t:"환급 19,340원 입금 예정", d:"마이인 캠페인 정산"},
+      {src:"세이브택스", bd:"01/15", t:"환급 10,000원 입금 예정", d:"1월 입금 · 12월 목표에는 미포함"},
       {src:"서울오빠", bd:"12/10", t:"10,500P", d:"환급 예정"},
       {src:"레뷰", bd:"12/05", t:"2만 원", d:"지급 예정"},
       {src:"파블로", bd:"500P", t:"보유 포인트", d:"현재 잔액"}
@@ -797,7 +814,7 @@
   // 12월 목표 게이지 · D-day
   (function(){
     var GOAL = 5000000;            // 12월 목표
-    var CONFIRMED = 37393;         // 애드포스트 17,393 + 레뷰 20,000(12/05 지급 예정)
+    var CONFIRMED = 75980;         // 엠도씨 19,340(입금 완료) + 레뷰 20,000 + 포포몬 19,340 + 애드포스트 17,300(모두 12월 입금 예정)
     var pct = Math.max(0.7, Math.round(CONFIRMED / GOAL * 1000) / 10);
     var fill = document.getElementById('goalFill');
     var pctEl = document.getElementById('goalPct');
