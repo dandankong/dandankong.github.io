@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>단단콩 비서실 · 위젯</title>
+<meta name="theme-color" content="#FBFBF9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="단단콩 비서실">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  :root{
+    --bg:#FBFBF9;
+    --ivory:#F6F5F1;
+    --card:#FFFFFF;
+    --line:#EDEBE4;
+    --ink:#1D1D1F;
+    --sub:#86868B;
+    --pink:#E36A93;
+    --green:#4E9F6E;
+    --blue:#5A8FD6;
+    --gold:#B4884A;
+    --violet:#8B7BD8;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+  html,body{margin:0; height:100%;}
+  body{
+    background:linear-gradient(180deg,#FFFFFF 0%, #FAFAF7 46%, #F5F4EF 100%);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Noto Sans CJK KR","Apple SD Gothic Neo","Pretendard","Malgun Gothic",sans-serif;
+    -webkit-font-smoothing:antialiased;
+    letter-spacing:-.02em;
+  }
+  .app{max-width:480px; margin:0 auto; height:100dvh; display:flex; flex-direction:column;
+       padding:calc(8px + env(safe-area-inset-top)) 14px calc(10px + env(safe-area-inset-bottom)); gap:8px;}
+
+  /* top bar */
+  .hd{display:flex; align-items:flex-end; gap:8px; flex:0 0 auto;}
+  .hd .ttl{font-size:16px; font-weight:800; letter-spacing:-.04em;}
+  .hd .ttl span{color:var(--sub); font-weight:600; font-size:11px; margin-left:5px; letter-spacing:-.02em;}
+  .hd .live{margin-left:auto; display:inline-flex; align-items:center; gap:4px; font-size:9px; font-weight:700; color:#6E6E73; letter-spacing:.02em;}
+  .hd .live i{width:5px; height:5px; border-radius:50%; background:var(--green); box-shadow:0 0 0 2.5px rgba(78,159,110,.14);}
+
+  /* hero strip */
+  .hero{position:relative; flex:1 1 auto; min-height:150px; border-radius:18px; overflow:hidden; display:flex; box-shadow:0 2px 10px rgba(140,120,100,.10); border:1px solid #EFEDE6;}
+  .hero img{display:block; width:100%; height:100%; object-fit:cover; object-position:center 44%;}
+  .hero .bub{position:absolute; left:8px; top:8px; background:rgba(255,255,255,.94); border-radius:11px; padding:5px 8px; box-shadow:0 2px 8px rgba(120,100,80,.16);}
+  .hero .bub span{display:block; font-size:7.5px; font-weight:800; color:var(--sub); letter-spacing:.01em; margin-bottom:1px;}
+  .hero .bub p{margin:0; font-size:10px; font-weight:800; color:#2C2C2E; letter-spacing:-.03em;}
+  .hero .bub p em{font-style:normal; color:var(--pink);}
+
+  /* widget grid */
+  .grid{flex:0 0 auto; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(3,118px) 88px; gap:9px;}
+  .w{background:var(--card); border:1px solid var(--line); border-radius:17px; padding:9px 11px 9px; display:flex; flex-direction:column; justify-content:center; min-height:0; box-shadow:0 1px 2px rgba(130,120,105,.05), 0 6px 14px rgba(130,120,105,.05);}
+  .w .lbl{display:flex; align-items:center; gap:4px; font-size:9.5px; font-weight:700; color:var(--sub); letter-spacing:-.01em;}
+  .w .lbl .e{font-size:9.5px;}
+  .w .big{font-size:28px; font-weight:800; letter-spacing:-.05em; line-height:1.05; margin-top:3px;}
+  .w .big small{font-size:11px; font-weight:700; color:var(--sub); margin-left:2px; letter-spacing:-.02em;}
+  .w .sub{margin-top:7px; display:flex; flex-direction:column; gap:2.5px; font-size:9.5px; color:#8A8A8E; line-height:1.3;}
+  .w .sub b{color:#3A3A3C; font-weight:700;}
+  .w.p .big{color:var(--pink);}
+  .w.g .big{color:var(--green);}
+  .w.b .big{color:var(--blue);}
+  .w.o .big{color:var(--gold);}
+  .w.v .big{color:var(--violet);}
+
+  .w.wide{grid-column:1 / span 2; flex-direction:row; align-items:center; gap:10px;}
+  .w.wide .lbl{writing-mode:initial; flex-direction:column; align-items:flex-start; gap:1px; font-size:9px; color:var(--sub); white-space:nowrap;}
+  .w.wide .lbl b{font-size:11px; color:#3A3A3C; font-weight:800; letter-spacing:-.02em;}
+  .w.wide .vals{margin-left:auto; display:flex; gap:14px; align-items:center;}
+  .w.wide .vals div{text-align:right;}
+  .w.wide .vals b{display:block; font-size:12.5px; font-weight:800; letter-spacing:-.03em; color:#1D1D1F;}
+  .w.wide .vals span{display:block; font-size:7.5px; color:#9A9AA0; margin-top:1px; letter-spacing:.01em;}
+
+  .foot{flex:0 0 auto; text-align:center; font-size:8.5px; color:#AEAEB2; letter-spacing:.01em; padding-top:1px;}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <div class="hd">
+    <div class="ttl">단단콩 비서실</div>
+    <div class="live"><i></i>12.01 09:30</div>
+  </div>
+
+  <div class="hero">
+    <img src="banner.png" alt="">
+    <div class="bub"><span>ㅊ 푸딩</span><p>오늘 마감 <em>1건</em> · 크몽 <em>10건</em> 대기</p></div>
+  </div>
+
+  <div class="grid">
+
+    <div class="w p">
+      <div class="lbl"><span class="e">⏰</span>오늘 마감</div>
+      <div class="big">1<small>건</small></div>
+      <div class="sub"><span><b>티블 SRC 퍼센트로</b></span><span>롯데 260032392152</span></div>
+    </div>
+
+    <div class="w g">
+      <div class="lbl"><span class="e">📝</span>진행 체험단</div>
+      <div class="big">10</div>
+      <div class="sub"><span><b>12/04</b> 레뷰 · 마이인</span><span><b>12/07</b> 셀럽톡 10,000P</span><span><b>12/07</b> 유월드 18:00</span></div>
+    </div>
+
+    <div class="w v">
+      <div class="lbl"><span class="e">🛍️</span>크몽 승인 대기</div>
+      <div class="big">10<small>건</small></div>
+      <div class="sub"><span><b>12/02 09:05</b> 4건 제출</span><span>11/30·12/01 5건씩 완료</span></div>
+    </div>
+
+    <div class="w b">
+      <div class="lbl"><span class="e">🏪</span>스토어 판매</div>
+      <div class="big">9<small>개</small></div>
+      <div class="sub"><span>포스타입 6,600~19,900P</span><span>마플샵 5개 심사 중</span><span>어도비 8장 서류 대기</span></div>
+    </div>
+
+    <div class="w o">
+      <div class="lbl"><span class="e">🏆</span>공모전 접수</div>
+      <div class="big">7<small>건</small></div>
+      <div class="sub"><span><b>12/15</b> 충남 관광 22745</span><span><b>12/18</b> 밀양 AI 포스터</span><span><b>12/28</b> 국토부 AI26-I-1265</span></div>
+    </div>
+
+    <div class="w">
+      <div class="lbl"><span class="e">📊</span>블로그 · 채널</div>
+      <div class="big">514<small>편</small></div>
+      <div class="sub"><span>이웃 4,042 · 부블로그 20편</span><span>유튜브 구독 6 · 영상 21</span></div>
+    </div>
+
+    <div class="w wide">
+      <div class="lbl"><span>💰 정산</span><b>받을 돈</b></div>
+      <div class="vals">
+        <div><b>17,393원</b><span>애드포스트</span></div>
+        <div><b>10,500P</b><span>서울오빠 12/10</span></div>
+        <div><b>3,000P</b><span>레뷰 +2만 원</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="foot">2026.12.01 09:30 기준 확인된 사실만 · 단단콩 비서실</div>
+</div>
+</body>
+</html>
