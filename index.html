@@ -293,7 +293,9 @@
   /* 블로그·정산 카드: 미니 타일·행 간격 살짝 조정해 버튼과 겹치지 않게 */
   .c4 .mini2{margin:1px 0 4px;}
   .c4 .track-note{margin-bottom:4px;}
-  .c4 .rows{gap:2px;}
+  .c4 .rows{gap:1px;}
+  .c4 .row{font-size:9.3px; line-height:1.15;}
+  .c4 .row .k{padding:1px 4px;}
 
   /* ───────── 하단 탭바 ───────── */
   .tabbar{
@@ -459,10 +461,10 @@
       </div>
     </div>
     <div class="hero-foot">
-      <div class="bar"><span class="fill" id="goalFill" style="width:1.9%"></span></div>
+      <div class="bar"><span class="fill" id="goalFill" style="width:2%"></span></div>
       <div class="bar-legend">
-        <span>확정·예정 <b>95,707원</b></span>
-        <span class="pct" id="goalPct">1.9%</span>
+        <span>확정·예정 <b>101,707원</b></span>
+        <span class="pct" id="goalPct">2.0%</span>
       </div>
     </div>
   </section>
@@ -527,11 +529,12 @@
         <div><b>517</b><span>본블로그</span></div>
         <div><b>22</b><span>부블로그</span></div>
       </div>
-      <p class="track-note"><span>12월 합계 <b>95,707원</b></span><span>목표 1.9%</span></p>
+      <p class="track-note"><span>12월 합계 <b>101,707원</b></span><span>목표 2.0%</span></p>
       <div class="rows">
         <div class="row"><span class="k">12/05</span><span class="v">레뷰 <em>2만 원</em> 지급</span></div>
         <div class="row"><span class="k">12/09</span><span class="v">포포몬·리뷰플레이스 <em>29,010원</em></span></div>
         <div class="row"><span class="k">12/12</span><span class="v">애드포스트 <em>17,300원</em> 환급</span></div>
+        <div class="row"><span class="k">12/15</span><span class="v">레뷰 2차 <em>6,000원</em> 입금</span></div>
         <div class="row"><span class="k">12/21</span><span class="v">서울오빠 <em>10,057원</em> 입금</span></div>
       </div>
       <button class="more" data-sheet="channel"><span>상세 보기</span><span class="ar">→</span></button>
@@ -621,7 +624,10 @@
     </div>
     <div class="tlg">
       <div class="date"><b>12/15</b><span>화</span></div>
-      <div class="evs"><div class="ev">충남 관광 공모 결과<small>접수번호 22745</small></div></div>
+      <div class="evs">
+        <div class="ev">레뷰 2차 <b>6,000원</b> 입금 예정<small>1~10일 환급 신청분 · 당월 15일 입금</small></div>
+        <div class="ev">충남 관광 공모 결과<small>접수번호 22745</small></div>
+      </div>
     </div>
     <div class="tlg">
       <div class="date"><b>12/16</b><span>수</span></div>
@@ -696,8 +702,8 @@
   var DATA = {
     goal: {title:"12월 500만 원 파이프라인", color:"#C4587D", items:[
       {src:"목표", bd:"D-28", t:"12월 5,000,000원", d:"하루 <b>166,667원</b> × 30일 · 12/31 마감"},
-      {src:"확정·예정", bd:"95,707원", done:1, t:"엠도씨 19,340 + 레뷰 20,000 + 포포몬 19,340 + 애드포스트 17,300 + 서울오빠 10,057 + 리뷰플레이스 9,670", d:"엠도씨 <b>12/01 입금 완료</b> · 레뷰 12/05 · 포포몬·리뷰플레이스 12/09 · 애드포스트 12/12 · 서울오빠 12/21"},
-      {src:"지출", bd:"6,000원", loss:1, t:"체험단 제품 주문 6,000원", d:"12월 순수익 <b>+89,707원</b>"},
+      {src:"확정·예정", bd:"101,707원", done:1, t:"엠도씨 19,340 + 레뷰 20,000 + 레뷰 2차 6,000 + 포포몬 19,340 + 애드포스트 17,300 + 서울오빠 10,057 + 리뷰플레이스 9,670", d:"엠도씨 <b>12/01 입금 완료</b> · 레뷰 12/05 · 포포몬·리뷰플레이스 12/09 · 애드포스트 12/12 · 레뷰 2차 12/15 · 서울오빠 12/21"},
+      {src:"지출", bd:"6,000원", loss:1, t:"체험단 제품 주문 6,000원", d:"12월 순수익 <b>+95,707원</b>"},
       {src:"엠도씨", bd:"입금 완료", done:1, t:"원고료 19,340원", d:"20,000원에서 3.3% 공제 · <b>12/01 입금</b>"},
       {src:"크몽", bd:"판매 3", done:1, t:"#884798 250,000원~ · #884359 39,000원~ · #884827 50,000원~", d:"12/01 판매 승인 3건 · 주문 발생 시 수익 확정"},
       {src:"크몽", bd:"오늘 09:05", t:"신규 4건 — #886521·#886527·#886535·#886544", d:"가계부·월세공제 15,000~ · 카피 120선 12,000~ · 굿노트 위클리 14,000~ · 3종 세트 32,000~ · 자동 제출 예약"},
@@ -765,11 +771,12 @@
       {src:"애드포스트", bd:"12/12", t:"환급 17,300원 입금 예정", d:"네이버 블로그 광고 수익 · 12월 100만 원 목표"},
       {src:"엠도씨", bd:"입금 완료", done:1, t:"원고료 19,340원", d:"12/01 입금 · 20,000원에서 3.3% 공제"},
       {src:"레뷰", bd:"12/05", t:"2만 원", d:"지급 예정"},
+      {src:"레뷰 2차", bd:"12/15", t:"6,000원", d:"2차 환급 신청(12/03) · 1~10일 신청분은 당월 15일 입금 · 예정"},
       {src:"포포몬", bd:"12/09", t:"환급 19,340원 입금 예정", d:"마이인 캠페인 정산"},
       {src:"리뷰플레이스", bd:"12/09", t:"9,670원 입금 예정", d:"10,000P 출금 신청 · 3.3% 공제"},
       {src:"서울오빠", bd:"12/21", t:"10,400P 환급 → 10,057원", d:"12/21 입금 예정 · 3.3% 공제 반영"},
       {src:"세이브택스", bd:"01/15", t:"환급 10,000원 입금 예정", d:"1월 입금 · 12월 목표에는 미포함"},
-      {src:"12월 합계", bd:"95,707원", done:1, t:"지출 6,000원 · 순수익 89,707원", d:"12월 입금 확정·예정 6건 합계"},
+      {src:"12월 합계", bd:"101,707원", done:1, t:"지출 6,000원 · 순수익 95,707원", d:"12월 입금 확정·예정 7건 합계"},
       {src:"파블로", bd:"500P", t:"보유 포인트", d:"현재 잔액"}
     ]}
   };
@@ -826,12 +833,12 @@
   // 12월 목표 게이지 · D-day
   (function(){
     var GOAL = 5000000;            // 12월 목표
-    var CONFIRMED = 95707;         // 엠도씨 19,340(입금 완료) + 레뷰 20,000 + 포포몬 19,340 + 애드포스트 17,300 + 서울오빠 10,057 + 리뷰플레이스 9,670(모두 12월 입금 예정) · 12월 합계 95,707원
+    var CONFIRMED = 101707;        // 엠도씨 19,340(입금 완료) + 레뷰 20,000 + 레뷰 2차 6,000 + 포포몬 19,340 + 애드포스트 17,300 + 서울오빠 10,057 + 리뷰플레이스 9,670(거의 12월 입금 예정) · 12월 합계 101,707원
     var pct = Math.max(0.7, Math.round(CONFIRMED / GOAL * 1000) / 10);
     var fill = document.getElementById('goalFill');
     var pctEl = document.getElementById('goalPct');
     if(fill) fill.style.width = Math.min(100, Math.max(2, pct)) + '%';
-    if(pctEl) pctEl.textContent = pct + '%';
+    if(pctEl) pctEl.textContent = pct.toFixed(1) + '%';
 
     var now = new Date();
     var today0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
