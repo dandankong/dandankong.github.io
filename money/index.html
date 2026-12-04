@@ -447,12 +447,12 @@
     <div class="hero-cat"><img src="../assets/office-cute-cat.webp" alt=""></div>
     <p class="hero-label">순수익</p>
     <div class="hero-net" id="heroNet">
-      <span class="sign">+</span><b id="netNum">95,707</b><i>원</i>
+      <span class="sign">+</span><b id="netNum">105,707</b><i>원</i>
     </div>
     <div class="split">
       <div>
         <span>수입 <em>예정 포함</em></span>
-        <b><span class="num" id="incNum">101,707</span><i>원</i></b>
+        <b><span class="num" id="incNum">111,707</span><i>원</i></b>
       </div>
       <div class="exp">
         <span>지출</span>
@@ -463,7 +463,7 @@
       <div class="barline"><i id="barFill" style="width:20%"></i></div>
       <div class="bar-legend">
         <span>입금 완료 <b id="doneNum">19,340원</b></span>
-        <span>예정 <b id="planNum">82,367원</b></span>
+        <span>예정 <b id="planNum">92,367원</b></span>
       </div>
     </div>
   </section>
@@ -607,14 +607,14 @@
   var SEED = [
     {id:"s1", date:"2026-12-01", type:"income",  name:"엠도씨 원고료",          cat:"원고료",     amount:19340, done:true},
     {id:"s2", date:"2026-12-05", type:"income",  name:"레뷰 환급",              cat:"환급",       amount:20000, done:false},
-    {id:"s8", date:"2026-12-15", type:"income",  name:"레뷰 2차 정산",          cat:"환급",       amount:6000,  done:false},
+    {id:"s8", date:"2026-12-15", type:"income",  name:"레뷰 2차 정산",          cat:"환급",       amount:16000, done:false},
     {id:"s3", date:"2026-12-09", type:"income",  name:"포포몬",                cat:"원고료",     amount:19340, done:false},
     {id:"s4", date:"2026-12-09", type:"income",  name:"리뷰플레이스",           cat:"원고료",     amount:9670,  done:false},
     {id:"s5", date:"2026-12-12", type:"income",  name:"애드포스트",             cat:"애드포스트", amount:17300, done:false},
     {id:"s6", date:"2026-12-21", type:"income",  name:"서울오빠",              cat:"캐시백",     amount:10057, done:false},
     {id:"s7", date:"2026-12-01", type:"expense", name:"진우린 한끼지기 주문",     cat:"식비·체험",  amount:6000}
   ];
-  var LATE_SEED = ["s8"];  // 12/15 레뷰 2차 6,000원 — 나중에 추가된 확정 정산
+  var LATE_SEED = ["s8"];  // 12/15 레뷰 2차 16,000원(12/04 재신청) — 나중에 추가된 확정 정산
   var CATS = {
     income:  [{k:"원고료",e:"📝"},{k:"환급",e:"↩️"},{k:"애드포스트",e:"📰"},{k:"캐시백",e:"💳"},{k:"기타수입",e:"✨"}],
     expense: [{k:"식비·체험",e:"🍽️"},{k:"생활",e:"🧺"},{k:"교통",e:"🚌"},{k:"쇼핑",e:"🛍️"},{k:"기타지출",e:"📦"}]
@@ -638,6 +638,8 @@
         for (var i=0;i<list.length;i++){ if (list[i] && list[i].id === s.id){ found = true; break; } }
         if (!found) list.push({id:s.id, date:s.date, type:s.type, name:s.name, cat:s.cat, amount:s.amount, done:!!s.done});
       });
+      // 2026-12-04 레뷰 2차 재신청(6,000 → 16,000원): 저장된 옛 금액을 고쳐 준다
+      list.forEach(function(e){ if (e && e.id === "s8" && Number(e.amount) === 6000) e.amount = 16000; });
       return list;
     } catch(e){ return SEED.slice(); }
   }
