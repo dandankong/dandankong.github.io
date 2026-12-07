@@ -442,17 +442,17 @@
   <section class="hero">
     <div class="hero-top">
       <span class="kicker" id="heroKicker">💰 12월 수입 7건</span>
-      <span class="kicker2" id="heroChip">예정 6건</span>
+      <span class="kicker2" id="heroChip">예정 5건</span>
     </div>
     <div class="hero-cat"><img src="../assets/office-cute-cat.webp" alt=""></div>
     <p class="hero-label">순수익</p>
     <div class="hero-net" id="heroNet">
-      <span class="sign">+</span><b id="netNum">105,707</b><i>원</i>
+      <span class="sign">+</span><b id="netNum">105,047</b><i>원</i>
     </div>
     <div class="split">
       <div>
         <span>수입 <em>예정 포함</em></span>
-        <b><span class="num" id="incNum">111,707</span><i>원</i></b>
+        <b><span class="num" id="incNum">111,047</span><i>원</i></b>
       </div>
       <div class="exp">
         <span>지출</span>
@@ -460,10 +460,10 @@
       </div>
     </div>
     <div class="hero-bar">
-      <div class="barline"><i id="barFill" style="width:20%"></i></div>
+      <div class="barline"><i id="barFill" style="width:35%"></i></div>
       <div class="bar-legend">
-        <span>입금 완료 <b id="doneNum">19,340원</b></span>
-        <span>예정 <b id="planNum">92,367원</b></span>
+        <span>입금 완료 <b id="doneNum">38,680원</b></span>
+        <span>예정 <b id="planNum">72,367원</b></span>
       </div>
     </div>
   </section>
@@ -606,7 +606,7 @@
   var LS_KEY = "ddk-money-v1";
   var SEED = [
     {id:"s1", date:"2026-12-01", type:"income",  name:"엠도씨 원고료",          cat:"원고료",     amount:19340, done:true},
-    {id:"s2", date:"2026-12-05", type:"income",  name:"레뷰 환급",              cat:"환급",       amount:20000, done:false},
+    {id:"s2", date:"2026-12-07", type:"income",  name:"레뷰 환급",              cat:"환급",       amount:19340, done:true},
     {id:"s8", date:"2026-12-15", type:"income",  name:"레뷰 2차 정산",          cat:"환급",       amount:16000, done:false},
     {id:"s3", date:"2026-12-09", type:"income",  name:"포포몬",                cat:"원고료",     amount:19340, done:false},
     {id:"s4", date:"2026-12-09", type:"income",  name:"리뷰플레이스",           cat:"원고료",     amount:9670,  done:false},
@@ -640,6 +640,13 @@
       });
       // 2026-12-04 레뷰 2차 재신청(6,000 → 16,000원): 저장된 옛 금액을 고쳐 준다
       list.forEach(function(e){ if (e && e.id === "s8" && Number(e.amount) === 6000) e.amount = 16000; });
+      // 2026-12-07 레뷰 원고료 실수령(20,000원 신청 → 3.3% 공제 19,340원 · 12/07 입금): 저장된 값을 고쳐 준다
+      list.forEach(function(e){
+        if (!e || e.id !== "s2") return;
+        if (Number(e.amount) !== 19340) e.amount = 19340;
+        e.done = true;
+        e.date = "2026-12-07";
+      });
       return list;
     } catch(e){ return SEED.slice(); }
   }
