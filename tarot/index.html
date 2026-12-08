@@ -186,6 +186,11 @@
     background:rgba(255,255,255,.05); border:1px solid var(--bd);
   }
   .intro-note{margin:14px 0 0; font-size:10.5px; line-height:1.65; color:var(--sub);}
+  .intro-handle{
+    position:absolute; left:0; right:0; bottom:calc(12px + env(safe-area-inset-bottom));
+    margin:0; text-align:center; font-size:9.5px; letter-spacing:.22em;
+    color:var(--sub); opacity:.4;
+  }
   #s-intro .btn-gold{margin-top:32px;}
 
   /* ───────── 2. 질문 ───────── */
@@ -511,6 +516,7 @@
     <button class="btn btn-gold" id="btn-start">달빛 카드 뽑으러 가기 <span aria-hidden="true">🌙</span></button>
     <p class="intro-note">재미로 보는 타로 테스트예요. 답변은 저장되지 않아요.</p>
    </div>
+   <p class="intro-handle">@DALBIT_TAROT_LAB</p>
   </section>
 
   <!-- ────────── 2. 질문 ────────── -->
@@ -636,6 +642,7 @@
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="position:fixed;inset:0;display:grid;place-items:center;padding:40px;text-align:center;font-size:14px;line-height:1.8;color:#CFC7E4;background:#0A0817;z-index:99">이 타로 테스트는 자바스크립트가 필요해요.<br>브라우저 설정에서 스크립트를 허용한 뒤 다시 열어주세요.</p></noscript>
 
 <script>
 /* ══════════════════════════════════════════════════════════════
