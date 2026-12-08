@@ -288,7 +288,8 @@
   .c3 .more{background:linear-gradient(135deg,#3E8F62,#2F724E); box-shadow:0 4px 10px -4px rgba(62,143,98,.7);}
   .c4 .more{background:linear-gradient(135deg,#B98A45,#96692F); box-shadow:0 4px 10px -4px rgba(185,138,69,.7);}
 
-  .stamp{flex:0 0 auto; text-align:center; font-size:8.2px; font-weight:800; color:#B8AC9C; letter-spacing:-.02em; padding:5px 0 2px;}
+  .stamp{flex:0 0 auto; text-align:center; font-size:8.2px; font-weight:800; color:#B8AC9C; letter-spacing:-.02em; padding:4px 0 2px; line-height:1.45;}
+  .stamp .apptech{font-size:8.2px; font-weight:900; color:#A0793A; letter-spacing:-.02em;}
 
   /* 블로그·정산 카드: 미니 타일·행 간격 살짝 조정해 버튼과 겹치지 않게 */
   .c4 .mini2{margin:1px 0 4px;}
@@ -304,12 +305,12 @@
     background:rgba(255,255,255,.78);
     border:1px solid rgba(255,255,255,.95);
     border-radius:22px;
-    display:grid; grid-template-columns:repeat(3,1fr); padding:5px; gap:3px;
+    display:grid; grid-template-columns:repeat(4,1fr); padding:5px; gap:3px;
     box-shadow:0 8px 26px -12px rgba(150,110,95,.55), 0 1px 0 rgba(255,255,255,.9) inset;
     -webkit-backdrop-filter:blur(18px) saturate(160%); backdrop-filter:blur(18px) saturate(160%);
   }
-  .tabbar button{
-    border:0; background:transparent; cursor:pointer;
+  .tabbar button, .tabbar a{
+    border:0; background:transparent; cursor:pointer; text-decoration:none;
     display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px;
     height:42px; border-radius:17px; color:#A29684; transition:background .18s ease, color .18s ease, transform .12s ease;
   }
@@ -323,6 +324,15 @@
   }
   .tabbar button.on .ti{filter:none; opacity:1;}
   .tabbar button.on .tl{color:#A8446A;}
+
+  /* 타로 바로가기 (외부 페이지 /tarot/) */
+  .tabbar .go-tarot{
+    background:linear-gradient(150deg,#241C4A,#191333 62%,#120E28);
+    box-shadow:0 3px 10px -5px rgba(36,28,74,.9), inset 0 1px 0 rgba(255,255,255,.10);
+  }
+  .tabbar .go-tarot .ti{filter:none; opacity:1;}
+  .tabbar .go-tarot .tl{color:#F0DCAE; font-weight:900;}
+  .tabbar .go-tarot:active{transform:scale(.96);}
 
   /* ───────── 상세 시트 ───────── */
   .sheet-wrap{position:fixed; inset:0; z-index:60; display:none;}
@@ -546,13 +556,16 @@
 
   </div>
 
-  <p class="stamp">2026.12.08 05:30 기준 · 푸딩이 매일 업데이트</p>
+  <p class="stamp">2026.12.08 05:30 기준 · <b class="apptech">🍯헤이폴 1P · 📊두잇 0P · 매일 10:00 자동</b></p>
 
   <!-- 하단 탭바 -->
   <nav class="tabbar">
     <button class="on" data-tab="home"><span class="ti">🏠</span><span class="tl">홈</span></button>
     <button data-tab="schedule"><span class="ti">📅</span><span class="tl">일정</span></button>
     <button data-tab="check"><span class="ti">✅</span><span class="tl">체크</span></button>
+    <a class="go-tarot" href="/tarot/" target="_blank" rel="noopener" aria-label="달빛콩 타로 테스트 열기">
+      <span class="ti">🔮</span><span class="tl">타로</span>
+    </a>
   </nav>
 </div>
 
@@ -596,6 +609,7 @@
       <div class="date"><b>12/08</b><span>화 · 오늘</span></div>
       <div class="evs">
         <div class="ev">09:30 B2B·협찬 2차 <b>6일차 5통</b> 발송<small>누적 25/35 → <b>30/35</b> · 남은 5통</small></div>
+        <div class="ev isdone">10:00 <b>웹 앱테크</b> 출석·설문 확인<small>헤이폴 1P · 두잇서베이 0P · 매일 자동 체크</small></div>
         <div class="ev">10:30 매일 <b>체험단 자동 신청</b><small>전 플랫폼 신청 · 당첨·발표 확인</small></div>
         <div class="ev">파블로 <b>채움건강 젖산 마그네슘</b> 포스팅</div>
         <div class="ev">14:00 부블로그 <b>글 작성</b><small>초안 먼저 전달 · 사진·서식은 푸딩이</small></div>
@@ -708,6 +722,7 @@
   <div class="view-body" id="checkBody">
     <p class="sec-title">오늘 할 일 · 12/08</p>
     <label class="ck"><input type="checkbox" data-k="d1208-b2b"><span class="txt"><b>09:30 B2B·협찬 6일차 5통 발송</b><span>누적 25/35 → 30/35 · 남은 5통</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1208-apptech" checked><span class="txt"><b>헤이폴·두잇서베이 가입·첫 출석 완료</b><span>헤이폴 1P · 두잇서베이 0P · 매일 10:00 자동 체크 시작</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1208-autoapply"><span class="txt"><b>10:30 매일 체험단 자동 신청</b><span>전 플랫폼 신청 · 신청 뒤 발표 확인</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1208-pablo-mg"><span class="txt"><b>파블로 · 채움건강 젖산 마그네슘 포스팅</b><span>12/08 포스팅 · 발행 후 리뷰 링크 제출</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1208-bublog"><span class="txt"><b>14:00 부블로그 글 작성</b><span>초안 먼저 전달 · 사진·서식은 푸딩이</span></span></label>
