@@ -390,6 +390,9 @@
   .ap-entry .x{flex:0 0 auto; border:0; background:transparent; color:#B8AC9C; font-size:11px; cursor:pointer; padding:1px 2px; font-family:inherit;}
   .ap-foot{display:flex; justify-content:space-between; font-size:9px; font-weight:800; color:#A79C8E; padding-top:7px; border-top:1px dashed var(--line); margin-top:3px; letter-spacing:-.02em;}
   .ap-foot b{color:#9A7034; font-weight:900;}
+  .ap-tip{margin-top:9px; display:flex; align-items:center; gap:6px; background:linear-gradient(135deg,#FFF2E2,#FFE9F0); border:1px solid rgba(255,255,255,.9); border-radius:13px; padding:8px 11px; font-size:10px; font-weight:800; color:#8E5A63; letter-spacing:-.02em; box-shadow:0 1px 4px rgba(180,120,110,.10);}
+  .ap-tip b{color:#A8446A; font-weight:900;}
+  .ap-tip .g{margin-left:auto; font-size:9px; font-weight:900; color:#A8446A; white-space:nowrap;}
 
   /* ───────── 상세 시트 ───────── */
   .sheet-wrap{position:fixed; inset:0; z-index:60; display:none;}
@@ -875,6 +878,7 @@
     </form>
     <div id="apLogList"></div>
     <div class="ap-foot"><span>이번 달 <b id="apCnt">0</b>건</span><span>합계 <b id="apSumNum">0</b> P</span></div>
+    <div class="ap-tip">🎯 헤이폴 1,000P 기프티콘까지 <b>999P</b><span class="g">전환 100P부터 →</span></div>
     <p class="ck-note">1P ≈ 1원 · 환급 기준은 각 사이트 정책에 따라 바뀔 수 있어요</p>
   </div>
 </div>
