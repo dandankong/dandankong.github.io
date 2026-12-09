@@ -305,7 +305,7 @@
     background:rgba(255,255,255,.78);
     border:1px solid rgba(255,255,255,.95);
     border-radius:22px;
-    display:grid; grid-template-columns:repeat(4,1fr); padding:5px; gap:3px;
+    display:grid; grid-template-columns:repeat(5,1fr); padding:5px; gap:2px;
     box-shadow:0 8px 26px -12px rgba(150,110,95,.55), 0 1px 0 rgba(255,255,255,.9) inset;
     -webkit-backdrop-filter:blur(18px) saturate(160%); backdrop-filter:blur(18px) saturate(160%);
   }
@@ -333,6 +333,63 @@
   .tabbar .go-tarot .ti{filter:none; opacity:1;}
   .tabbar .go-tarot .tl{color:#F0DCAE; font-weight:900;}
   .tabbar .go-tarot:active{transform:scale(.96);}
+
+  /* ───────── 쌀먹·앱테크 탭 ───────── */
+  .ap-sum{display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-bottom:2px;}
+  .ap-sum > div{background:#fff; border:1px solid var(--line); border-radius:15px; padding:8px 4px 7px; text-align:center; box-shadow:var(--shadow-1);}
+  .ap-sum b{display:block; font-size:17px; font-weight:900; letter-spacing:-.055em; line-height:1.1; color:#B2446C; font-feature-settings:"tnum";}
+  .ap-sum b i{font-style:normal; font-size:9px; font-weight:900; margin-left:1px; color:#A79C8E; letter-spacing:-.02em;}
+  .ap-sum span{display:block; font-size:8.4px; font-weight:800; color:var(--sub); margin-top:2px; letter-spacing:-.035em; white-space:nowrap;}
+  .ap-sec{font-size:10px; font-weight:900; color:#A0917E; letter-spacing:.04em; margin:14px 2px 8px;}
+
+  .ap-card{position:relative; overflow:hidden; background:#fff; border:1px solid var(--line); border-radius:16px; padding:9px 11px 9px 14px; margin-bottom:6px; box-shadow:var(--shadow-1);}
+  .ap-card:before{content:""; position:absolute; left:0; top:0; bottom:0; width:3px;}
+  .ap-h:before{background:linear-gradient(180deg,#F0A326,#E1547D);}
+  .ap-d:before{background:linear-gradient(180deg,#9A8CE6,#5B8BD0);}
+  .ap-e:before{background:linear-gradient(180deg,#8AD8B9,#2F8B6A);}
+  .ap-top{display:flex; align-items:center; gap:7px;}
+  .ap-ic{width:26px; height:26px; border-radius:9px; flex:0 0 auto; display:grid; place-items:center; font-size:13px; background:#FFF1E4; box-shadow:0 1px 3px rgba(150,120,100,.14);}
+  .ap-d .ap-ic{background:#EDEAFA;}
+  .ap-e .ap-ic{background:#E4F5EE;}
+  .ap-nm{flex:1 1 auto; min-width:0;}
+  .ap-nm b{display:block; font-size:11.5px; font-weight:900; letter-spacing:-.04em; color:#2E2822; line-height:1.25;}
+  .ap-nm small{display:block; font-size:8.2px; font-weight:800; color:#A79C8E; letter-spacing:-.01em;}
+  .ap-bd{flex:0 0 auto; font-size:8px; font-weight:900; padding:2.5px 6px; border-radius:99px; background:#E3F3E9; color:#357F55; white-space:nowrap;}
+  .ap-bd.wait{background:#F7E8CE; color:#9A7034;}
+  .ap-bal{display:flex; align-items:baseline; gap:2px; margin-top:6px;}
+  .ap-bal b{font-size:22px; font-weight:900; letter-spacing:-.06em; line-height:1; color:#B2446C; font-feature-settings:"tnum";}
+  .ap-d .ap-bal b{color:#6E62C4;}
+  .ap-e .ap-bal b{color:#2F8B6A;}
+  .ap-bal i{font-style:normal; font-size:9px; font-weight:900; color:#A79C8E;}
+  .ap-bal span{margin-left:auto; font-size:8.6px; font-weight:800; color:#A79C8E; letter-spacing:-.02em;}
+  .ap-gauge{height:6px; border-radius:99px; background:#FBF2E7; overflow:hidden; margin-top:5px; box-shadow:inset 0 1px 1.5px rgba(150,120,100,.10);}
+  .ap-gauge i{display:block; height:100%; min-width:6px; border-radius:99px;}
+  .ap-h .ap-gauge i{background:linear-gradient(90deg,#F3C765,#E1547D);}
+  .ap-d .ap-gauge i{background:linear-gradient(90deg,#C3BAF2,#6E62C4);}
+  .ap-e .ap-gauge i{background:linear-gradient(90deg,#9FE0C6,#2F8B6A);}
+  .ap-note{margin:6px 0 0; font-size:9px; font-weight:800; color:#8E867A; letter-spacing:-.03em; line-height:1.4;}
+  .ap-note b{color:#B2405F;}
+
+  .ap-add{display:block; margin-bottom:7px;}
+  .ap-add .row{display:flex; gap:4px; margin-bottom:4px;}
+  .ap-add .row:last-child{margin-bottom:0;}
+  .ap-add input, .ap-add select{font-family:inherit; font-size:10.5px; font-weight:800; color:#4A423A; background:#fff; border:1px solid var(--line); border-radius:10px; padding:7px; min-width:0;}
+  .ap-add input[type=date]{flex:0 0 120px; width:120px;}
+  .ap-add select{flex:1 1 auto;}
+  .ap-add input[type=number]{flex:0 0 52px; width:52px; text-align:right;}
+  .ap-add input[type=text]{flex:1 1 auto;}
+  .ap-add button{flex:0 0 auto; border:0; border-radius:10px; padding:7px 14px; font-family:inherit; font-size:10.5px; font-weight:900; color:#fff; background:linear-gradient(135deg,#C4587D,#A8446A); box-shadow:0 4px 9px -5px rgba(168,68,106,.9); cursor:pointer;}
+  .ap-entry{display:flex; align-items:center; gap:6px; padding:6px 1px; border-bottom:1px solid #F6F0E6; font-size:10.5px;}
+  .ap-entry:last-child{border-bottom:0;}
+  .ap-entry .d{flex:0 0 30px; font-size:8.6px; font-weight:900; color:#A79C8E; letter-spacing:-.02em;}
+  .ap-entry .w{flex:0 0 auto; font-size:8px; font-weight:900; padding:1.5px 5px; border-radius:6px; background:#FBE0E9; color:#A8446A;}
+  .ap-entry .w.d{background:#E7E3F8; color:#5C4FB0;}
+  .ap-entry .w.e{background:#DDF0E4; color:#357F55;}
+  .ap-entry .m{flex:1 1 auto; min-width:0; font-weight:700; color:#6E655A; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; letter-spacing:-.02em;}
+  .ap-entry .p{flex:0 0 auto; font-weight:900; color:#9A7034; font-feature-settings:"tnum";}
+  .ap-entry .x{flex:0 0 auto; border:0; background:transparent; color:#B8AC9C; font-size:11px; cursor:pointer; padding:1px 2px; font-family:inherit;}
+  .ap-foot{display:flex; justify-content:space-between; font-size:9px; font-weight:800; color:#A79C8E; padding-top:7px; border-top:1px dashed var(--line); margin-top:3px; letter-spacing:-.02em;}
+  .ap-foot b{color:#9A7034; font-weight:900;}
 
   /* ───────── 상세 시트 ───────── */
   .sheet-wrap{position:fixed; inset:0; z-index:60; display:none;}
@@ -563,6 +620,7 @@
     <button class="on" data-tab="home"><span class="ti">🏠</span><span class="tl">홈</span></button>
     <button data-tab="schedule"><span class="ti">📅</span><span class="tl">일정</span></button>
     <button data-tab="check"><span class="ti">✅</span><span class="tl">체크</span></button>
+    <button data-tab="apptech"><span class="ti">🪙</span><span class="tl">쌀먹</span></button>
     <a class="go-tarot" href="/tarot/" target="_blank" rel="noopener" aria-label="달빛콩 타로 테스트 열기">
       <span class="ti">🔮</span><span class="tl">타로</span>
     </a>
@@ -722,7 +780,7 @@
     <label class="ck"><input type="checkbox" data-k="d1209-bublog"><span class="txt"><b>14:00 부블로그 글 작성</b><span>초안 먼저 전달 · 사진·서식은 푸딩이</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1209-youtube"><span class="txt"><b>16:00 유튜브 8채널 관리</b><span>구독 65명 · 영상 131편 · 미답변 댓글 확인</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1209-wincheck"><span class="txt"><b>18:00 당첨 확인</b><span>레뷰 3건·리뷰플레이스 2건 발표 확인</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1209-miniapp"><span class="txt"><b>미니앱 14종 전체 점검</b><span>21:30 자동 점검</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1209-miniapp"><span class="txt"><b>미니앱 16종 전체 점검</b><span>21:30 자동 점검</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1209-money"><span class="txt"><b>포포몬 19,340원 · 리뷰플레이스 9,670원 입금 확인</b><span>합계 29,010원 · 리뷰플레이스는 3.3% 공제 후</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1209-yuworld"><span class="txt"><b>여수 유월드 원고료 입금 확인</b><span>(주)유심천레저산업 · 금액 미상</span></span></label>
 
@@ -766,6 +824,58 @@
     <label class="ck"><input type="checkbox" data-k="d1208-mango"><span class="txt"><b>검은망고 멍냥 케어 수첩 · 카드 초안 대기</b><span>공개 전 초안 메일 오면 확인</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1207-poblog"><span class="txt"><b>포블로그 · 스마트 피비 100 (4차)</b><span>12/07 마감 · 리뷰링크 등록 여부 확인 필요</span></span></label>
     <p class="ck-note">체크한 항목은 이 기기에 저장돼요</p>
+  </div>
+</div>
+
+<!-- 쌀먹·앱테크 -->
+<div class="view" id="view-apptech">
+  <div class="view-hd"><h2>🪙 쌀먹·앱테크</h2><button class="close" data-close-view="1">홈으로</button></div>
+  <div class="view-body">
+    <div class="ap-sum">
+      <div><b>1<i>P</i></b><span>이번 달 적립</span></div>
+      <div><b id="apDone">0<i>/3</i></b><span>오늘 루틴</span></div>
+      <div><b>10<i>:00</i></b><span>매일 자동</span></div>
+    </div>
+
+    <p class="ap-sec">PC 웹 앱테크 2곳</p>
+
+    <article class="ap-card ap-h">
+      <div class="ap-top"><span class="ap-ic">🍯</span><span class="ap-nm"><b>헤이폴</b><small>heypoll.co.kr</small></span><span class="ap-bd">자동 10:00</span></div>
+      <div class="ap-bal"><b>1</b><i>P</i><span>목표 1,000P</span></div>
+      <div class="ap-gauge"><i style="width:0.1%"></i></div>
+      <p class="ap-note">전환 <b>100P부터</b> 100P 단위 · 네이버페이·OK캐쉬백·기프티콘</p>
+    </article>
+
+    <article class="ap-card ap-d">
+      <div class="ap-top"><span class="ap-ic">📊</span><span class="ap-nm"><b>두잇서베이</b><small>dooit.co.kr</small></span><span class="ap-bd">자동 10:00</span></div>
+      <div class="ap-bal"><b>0</b><i>P</i><span>목표 10,000P</span></div>
+      <div class="ap-gauge"><i style="width:0;min-width:0"></i></div>
+      <p class="ap-note">출금 <b>10,000원부터</b> 수수료 500원 · 매월 1~25일 신청</p>
+    </article>
+
+    <p class="ap-sec">오늘의 쌀먹 루틴 · 12/09</p>
+    <label class="ck"><input type="checkbox" data-k="ap-1209-heypoll"><span class="txt"><b>헤이폴 출석체크</b><span>매일 09:00 오픈 · 하루 한 번 · 1P</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="ap-1209-dooit"><span class="txt"><b>두잇서베이 유료설문</b><span>포인트리서치 목록 확인 · 새 설문 참여</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="ap-1209-check"><span class="txt"><b>환급 가능 확인</b><span>2사 잔액·전환 가능 여부 점검</span></span></label>
+
+    <p class="ap-sec">일자별 적립 메모</p>
+    <form class="ap-add" id="apLogForm">
+      <div class="row">
+        <input type="date" id="apDate" aria-label="날짜">
+        <select id="apSite" aria-label="사이트">
+          <option value="heypoll">헤이폴</option>
+          <option value="dooit">두잇서베이</option>
+        </select>
+      </div>
+      <div class="row">
+        <input type="number" id="apP" inputmode="numeric" placeholder="P" min="0" step="1" aria-label="적립 포인트">
+        <input type="text" id="apMemo" placeholder="메모 (출석·설문 등)" maxlength="40" aria-label="메모">
+        <button type="submit">기록</button>
+      </div>
+    </form>
+    <div id="apLogList"></div>
+    <div class="ap-foot"><span>이번 달 <b id="apCnt">0</b>건</span><span>합계 <b id="apSumNum">0</b> P</span></div>
+    <p class="ck-note">1P ≈ 1원 · 환급 기준은 각 사이트 정책에 따라 바뀔 수 있어요</p>
   </div>
 </div>
 
@@ -934,7 +1044,7 @@
   });
 
   // tabs
-  var views = {schedule: document.getElementById('view-schedule'), check: document.getElementById('view-check')};
+  var views = {schedule: document.getElementById('view-schedule'), check: document.getElementById('view-check'), apptech: document.getElementById('view-apptech')};
   document.querySelectorAll('.tabbar button').forEach(function(b){
     b.addEventListener('click', function(){
       var k = b.dataset.tab;
@@ -958,6 +1068,86 @@
       });
     });
   }catch(e){}
+
+  // 쌀먹 탭 — 오늘 루틴 카운트 · 일자별 적립 메모
+  (function(){
+    var inputs = Array.prototype.slice.call(document.querySelectorAll('#view-apptech .ck input'));
+    function paintDone(){
+      var n = inputs.filter(function(c){ return c.checked; }).length;
+      var el = document.getElementById('apDone');
+      if(el) el.innerHTML = n + '<i>/' + inputs.length + '</i>';
+    }
+    inputs.forEach(function(c){ c.addEventListener('change', paintDone); });
+    paintDone();
+
+    var LK = 'ddk-apptech-log';
+    function readLog(){
+      try{ var a = JSON.parse(localStorage.getItem(LK) || '[]'); return Array.isArray(a) ? a : []; }catch(e){ return []; }
+    }
+    function writeLog(a){ try{ localStorage.setItem(LK, JSON.stringify(a)); }catch(e){} }
+    var NAMES = {heypoll:['헤이폴',''], dooit:['두잇서베이','d']};
+    var listEl = document.getElementById('apLogList');
+    var dateEl = document.getElementById('apDate');
+    var pEl = document.getElementById('apP');
+    var memoEl = document.getElementById('apMemo');
+    var siteEl = document.getElementById('apSite');
+    var form = document.getElementById('apLogForm');
+    var pad = function(n){ return (n < 10 ? '0' : '') + n; };
+    var now = new Date();
+    var ymd = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
+    if(dateEl) dateEl.value = ymd;
+
+    function esc(s){
+      return String(s).replace(/[&<>"']/g, function(c){
+        return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+      });
+    }
+    function paintLog(){
+      if(!listEl) return;
+      var a = readLog();
+      var ym = ymd.slice(0, 7), cnt = 0, sum = 0;
+      a.forEach(function(e){ if(String(e.d || '').slice(0, 7) === ym){ cnt++; sum += Number(e.p) || 0; } });
+      if(!a.length){
+        listEl.innerHTML = '<p style="margin:6px 0 4px;font-size:10px;font-weight:800;color:#A79C8E;text-align:center;">아직 기록이 없어요 · 출석·설문하고 +P를 남겨 보세요</p>';
+      } else {
+        var shown = a.slice().sort(function(x, y){ return (x.d || '') < (y.d || '') ? 1 : -1; });
+        listEl.innerHTML = shown.map(function(e){
+          var nm = NAMES[e.site] || ['기타',''];
+          return '<div class="ap-entry"><span class="d">' + esc(String(e.d || '').slice(5).replace('-','/')) + '</span>'
+            + '<span class="w ' + nm[1] + '">' + nm[0] + '</span>'
+            + '<span class="m">' + esc(e.m || '적립') + '</span>'
+            + '<span class="p">+' + (Number(e.p) || 0) + 'P</span>'
+            + '<button class="x" type="button" data-i="' + a.indexOf(e) + '" aria-label="삭제">✕</button></div>';
+        }).join('');
+      }
+      var c = document.getElementById('apCnt'), s = document.getElementById('apSumNum');
+      if(c) c.textContent = String(cnt);
+      if(s) s.textContent = String(sum);
+    }
+    if(form){
+      form.addEventListener('submit', function(ev){
+        ev.preventDefault();
+        var p = parseInt(pEl && pEl.value, 10);
+        if(isNaN(p) || p < 0) p = 0;
+        var a = readLog();
+        a.push({d: (dateEl && dateEl.value) || ymd, site: (siteEl && siteEl.value) || 'heypoll', p: p, m: (memoEl && memoEl.value.trim()) || ''});
+        writeLog(a);
+        if(pEl) pEl.value = '';
+        if(memoEl) memoEl.value = '';
+        paintLog();
+      });
+    }
+    if(listEl){
+      listEl.addEventListener('click', function(ev){
+        var b = ev.target.closest ? ev.target.closest('[data-i]') : null;
+        if(!b) return;
+        var i = parseInt(b.getAttribute('data-i'), 10);
+        var a = readLog();
+        if(i >= 0 && i < a.length){ a.splice(i, 1); writeLog(a); paintLog(); }
+      });
+    }
+    paintLog();
+  })();
 
   // 12월 목표 게이지 · D-day
   (function(){
