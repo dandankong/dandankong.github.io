@@ -66,10 +66,19 @@
     text-shadow:0 1px 1px rgba(170,80,100,.25);
   }
   .titles{display:flex; flex-direction:column; line-height:1.05; min-width:0;}
-  .titles h1{margin:0; font-size:15.5px; font-weight:900; letter-spacing:-.045em; color:#241E19;}
-  .titles .sub{font-size:8.5px; font-weight:800; letter-spacing:.14em; color:#B6A493; margin-top:2px;}
+  .titles h1{margin:0; font-size:15.5px; font-weight:900; letter-spacing:-.045em; color:#241E19; white-space:nowrap;}
+  .titles .sub{font-size:8.5px; font-weight:800; letter-spacing:.14em; color:#B6A493; margin-top:2px; white-space:nowrap;}
+  .jump{
+    margin-left:auto; flex:0 0 auto; display:inline-flex; align-items:center; gap:3px;
+    background:rgba(255,255,255,.80); border:1px solid rgba(255,255,255,.95);
+    border-radius:999px; padding:4px 8px;
+    font-size:9.2px; font-weight:800; color:#9E3054; letter-spacing:-.02em; white-space:nowrap;
+    text-decoration:none; box-shadow:0 2px 6px rgba(160,130,105,.12);
+    -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
+  }
+  .jump:active{transform:scale(.97);}
   .live{
-    margin-left:auto; display:inline-flex; align-items:center; gap:4px;
+    margin-left:6px; flex:0 0 auto; display:inline-flex; align-items:center; gap:4px;
     background:rgba(255,255,255,.78); border:1px solid rgba(255,255,255,.9);
     border-radius:999px; padding:4px 9px 4px 7px;
     font-size:9.5px; font-weight:800; color:#6E6255; letter-spacing:.02em;
@@ -421,6 +430,7 @@
   .sitem .st .bd.done{background:#E3F3E9; color:#3F7F58;}
   .sitem .st .bd.loss{background:#F5E5E5; color:#A85F5F;}
   .sitem p{margin:0; font-size:12px; font-weight:800; color:#332D28; letter-spacing:-.03em; line-height:1.35;}
+  .sitem p a{color:inherit; text-decoration:underline; text-underline-offset:2px; text-decoration-color:#D9B79A;}
   .sitem small{display:block; font-size:10px; color:#8E867A; margin-top:2px; letter-spacing:-.03em; line-height:1.45;}
   .sitem small b{color:#BE5A76;}
 
@@ -511,6 +521,7 @@
       <h1>단단콩 비서실</h1>
       <span class="sub">DANDANKONG OFFICE</span>
     </div>
+    <a class="jump" href="/benefit/" target="_blank" rel="noopener" aria-label="2026 청년·자취생 지원금 자가진단기 열기">🎁 지원금</a>
     <span class="live"><i></i><span id="clock">09:30</span></span>
   </div>
 
@@ -520,15 +531,15 @@
     <div class="hero-body">
       <div class="hero-row1">
         <span class="kicker">🎯 12월 수익 목표</span>
-        <span class="dday">D-<b id="ddayNum">20</b></span>
+        <span class="dday">D-<b id="ddayNum">18</b></span>
       </div>
       <div class="goal"><span class="num">5,000,000</span><span class="won">원</span></div>
       <div class="goal-sub">월 500만 · 하루 <b>166,667원</b>씩</div>
-      <span class="next">✅ 오늘 <b>애드포스트 17,300원</b> 입금 완료</span>
+      <span class="next">📝 오늘 <b>동성제약 초안</b> · 픽스하이 마감</span>
       <div class="strip">
-        <span><b>12/11</b> 크몽 2건 승인</span>
-        <span><b>12/11</b> 플레이리스트 선정</span>
-        <span><b>12/12</b> 애드포스트 입금 완료</span>
+        <span><b>12/12</b> 애드포스트 입금</span>
+        <span><b>12/13</b> 오늘 마감 2건</span>
+        <span><b>12/15</b> 레뷰 14,972원</span>
       </div>
     </div>
     <div class="hero-foot">
@@ -555,13 +566,13 @@
       <div class="card-top"><span class="ic">📝</span><h3>체험단·기자단</h3><span class="badge">🛡️ 페널티 0</span></div>
       <div class="metric"><b>24</b><span>건 진행</span></div>
       <div class="track"><i style="width:41%"></i></div>
-      <p class="track-note"><span>내일 마감 <b>1건</b> 픽스하이</span><span>12월 38건 · 완료 16</span></p>
+      <p class="track-note"><span>오늘 마감 <b>2건</b></span><span>12월 38건 · 완료 16</span></p>
       <div class="rows">
+        <div class="row"><span class="k">12/13</span><span class="v">동성제약 비오틴정 <b>초안</b></span></div>
         <div class="row"><span class="k">12/13</span><span class="v">픽스하이 스르르깨 <b>릴스</b></span></div>
         <div class="row"><span class="k">12/14</span><span class="v">보들해카스테라 <b>포스팅</b></span></div>
-        <div class="row"><span class="k">12/14</span><span class="v">동성제약 비오틴정 <em>2만 원</em></span></div>
+        <div class="row"><span class="k">12/14</span><span class="v">동성제약 <b>리뷰</b> <em>2만 원</em></span></div>
         <div class="row"><span class="k">12/15</span><span class="v">본(BON)·캐치뷰티</span></div>
-        <div class="row"><span class="k">12/17</span><span class="v">왓더버거·보네르타올</span></div>
       </div>
       <button class="more" data-sheet="cheheomdan"><span>상세 보기</span><span class="ar">→</span></button>
     </article>
@@ -576,7 +587,7 @@
         <div class="row"><span class="k">크몽</span><span class="v">#906704 로고 <b>승인 대기</b></span></div>
         <div class="row"><span class="k">마플샵</span><span class="v"><b>LUNEMOA</b> 루네모아</span></div>
         <div class="row"><span class="k">스토어</span><span class="v">쇼핑 <b>2차 비노출</b> 결과 대기</span></div>
-        <div class="row"><span class="k">도매꾹</span><span class="v">위탁 답변 <b>18건</b> 확인</span></div>
+        <div class="row"><span class="k">도매꾹</span><span class="v">답변 <b>20건</b> · 12/12 2건 신규</span></div>
       </div>
       <button class="more" data-sheet="store"><span>상세 보기</span><span class="ar">→</span></button>
     </article>
@@ -587,9 +598,9 @@
       <div class="track"><i style="width:100%"></i></div>
       <p class="track-note"><span>발표 대기 <b>13건</b></span><span>B2B 35/35 완료</span></p>
       <div class="rows">
-        <div class="row"><span class="k">12/13</span><span class="v">VIVID 크레딧 만료 <b>D-1</b></span></div>
+        <div class="row"><span class="k">12/13</span><span class="v">VIVID 크레딧 <b>오늘 만료</b></span></div>
         <div class="row"><span class="k">12/15</span><span class="v">충남 관광 발표</span></div>
-        <div class="row"><span class="k">12/16</span><span class="v">영암왕인 축제 발표</span></div>
+        <div class="row"><span class="k">12/16</span><span class="v">영암왕인·한전KPS 발표</span></div>
         <div class="row"><span class="k">12/18</span><span class="v">밀양·호남 반도체 발표</span></div>
         <div class="row"><span class="k">12/21</span><span class="v">낚시문화 수필 발표</span></div>
       </div>
@@ -616,7 +627,7 @@
 
   </div>
 
-  <p class="stamp">2026.12.12 22:40 기준 · <b class="apptech">🍯헤이폴·📊두잇 · 매일 10:00 자동</b></p>
+  <p class="stamp">2026.12.13 05:30 기준 · <b class="apptech">🍯헤이폴·📊두잇 · 매일 10:00 자동</b></p>
 
   <!-- 하단 탭바 -->
   <nav class="tabbar">
@@ -649,7 +660,7 @@
   <div class="view-hd"><h2>📅 마감 일정</h2><button class="close" data-close-view="1">홈으로</button></div>
   <div class="view-body">
     <div class="tlg">
-      <div class="date"><b>12/10</b><span>목 · 어제</span></div>
+      <div class="date"><b>12/10</b><span>목</span></div>
       <div class="evs">
         <div class="ev isdone">크몽 서비스 <b>4건 승인</b> → 판매 <b>28건</b><small>15:48 명함 #901317 · 16:15 가계부·카피120·월세공제 3건</small></div>
         <div class="ev isdone">🎬 <b>춘천MBC AI영상 공모전</b> 접수 완료<small>30~50초 · 대상 200만 원 · 결과 추후 공지</small></div>
@@ -663,7 +674,7 @@
       </div>
     </div>
     <div class="tlg">
-      <div class="date"><b>12/11</b><span>금 · 어제</span></div>
+      <div class="date"><b>12/11</b><span>금</span></div>
       <div class="evs">
         <div class="ev isdone">10:00 <b>보들해카스테라</b> 방문 완료<small>강남맛집 기자단 · 포스팅 12/14</small></div>
         <div class="ev isdone">🌙 20:00 <b>풍향쪽갈비</b> 방문 완료<small>부천 심곡동 · 데일리뷰 방문형 · 캠페인 마감 12/16</small></div>
@@ -676,23 +687,23 @@
         <div class="ev">📦 릴렉스파 <b>J230</b> 도착 확인<small>마감 12/25 · 도착 후 10일 내 릴스</small></div>
       </div>
     </div>
-    <div class="tlg today">
-      <div class="date"><b>12/12</b><span>토 · 오늘</span></div>
+    <div class="tlg">
+      <div class="date"><b>12/12</b><span>토 · 어제</span></div>
       <div class="evs">
         <div class="ev isdone">💸 애드포스트 <b>17,300원</b> 입금 완료<small>네이버 블로그 광고 수익 · 입금 확인 메일 없음</small></div>
-        <div class="ev">🎬 인스타 <b>픽스하이 스르르깨</b> 릴스 준비<small>내일 12/13 마감 · 촬영본 오면 15~30초로 편집</small></div>
-        <div class="ev">📝 리얼리뷰 <b>동성제약 비오틴정</b> 초안<small>공고 기준 초안 공유 12/13 · 리뷰 마감 12/14</small></div>
-        <div class="ev">🎙️ 레뷰 <b>플레이리스트 플랫폼</b> 기자단 가이드 확인<small>앱에서 가이드·마감일 확인 · revu.net/campaign/1449490</small></div>
-        <div class="ev">⚡ VIVID <b>110크레딧</b> 내일 만료<small>춘천MBC 출품으로 소진 여부 결정 · 발표 12/23</small></div>
-        <div class="ev">10:00 앱테크 · 10:34 자동 신청 · 14:00 부블로그 · 16:00 유튜브<small>18:00 당첨 확인 · 21:30 미니앱 16종 점검</small></div>
+        <div class="ev isdone">🎁 <b>지원금 자가진단기</b>(/benefit) 공개<small>23:02 커밋 · 2026 청년·자취생 지원금 12종 · 5문항 30초 진단</small></div>
+        <div class="ev isdone">↺ 지원금 진단기 절약 아이템 <b>2×2 그리드</b> 정리<small>23:06 커밋 · 모바일 390×844 확인</small></div>
+        <div class="ev">🎬 인스타 <b>픽스하이 스르르깨</b> 릴스 준비<small>오늘 12/13 마감 · 촬영본 오면 15~30초로 편집</small></div>
+        <div class="ev">📝 리얼리뷰 <b>동성제약 비오틴정</b> 초안<small>공고 기준 초안 12/13 · 리뷰 마감 12/14</small></div>
       </div>
     </div>
-    <div class="tlg">
-      <div class="date"><b>12/13</b><span>일</span></div>
+    <div class="tlg today">
+      <div class="date"><b>12/13</b><span>일 · 오늘</span></div>
       <div class="evs">
-        <div class="ev">인스타 <b>픽스하이 스르르깨</b> 숙취해소제 마감</div>
-        <div class="ev">VIVID <b>110크레딧 만료</b><small>D-1 · 콘테스트 발표 12/23</small></div>
-        <div class="ev">리얼리뷰 동성제약 <b>초안 공유 마감</b><small>공고 기준 · 선정 메일 기준 리뷰는 12/14</small></div>
+        <div class="ev">📝 리얼리뷰 <b>동성제약 비오틴정</b> 초안 공유<small>공고 기준 오늘 제출 · 선정 메일 기준 리뷰 마감 12/14 · 원고료 2만 원</small></div>
+        <div class="ev">🎬 인스타 <b>픽스하이 스르르깨</b> 릴스 마감<small>숙취해소제 · 촬영본 주시면 15~30초로 편집</small></div>
+        <div class="ev">⚡ VIVID <b>110크레딧 오늘 만료</b><small>춘천MBC 출품으로 소진 여부 결정 · 콘테스트 발표 12/23</small></div>
+        <div class="ev">10:00 앱테크 · 10:34 자동 신청 · 14:00 부블로그 · 16:00 유튜브<small>18:00 당첨 확인 · 21:30 미니앱 16종 점검</small></div>
       </div>
     </div>
     <div class="tlg">
@@ -772,13 +783,13 @@
     </div>
     <div class="tlg">
       <div class="date"><b>12/31</b><span>목</span></div>
-      <div class="evs"><div class="ev"><b>12월 목표 5,000,000원</b> 마감일<small>하루 166,667원 · 12/12 기준 D-19</small></div></div>
+      <div class="evs"><div class="ev"><b>12월 목표 5,000,000원</b> 마감일<small>하루 166,667원 · 12/13 기준 D-18</small></div></div>
     </div>
     <div class="tlg">
       <div class="date"><b>01/15</b><span>금</span></div>
       <div class="evs"><div class="ev">세이브택스 환급 <b>10,000원</b> 입금 예정<small>1월 입금 · 12월 목표에는 미포함</small></div></div>
     </div>
-    <p class="ck-note">2026.12.12 기준 확인된 일정만 담았어요</p>
+    <p class="ck-note">2026.12.13 기준 확인된 일정만 담았어요</p>
   </div>
 </div>
 
@@ -786,36 +797,33 @@
 <div class="view" id="view-check">
   <div class="view-hd"><h2>✅ 오늘 체크</h2><button class="close" data-close-view="1">홈으로</button></div>
   <div class="view-body" id="checkBody">
-    <p class="sec-title">오늘 할 일 · 12/12</p>
-    <label class="ck"><input type="checkbox" data-k="d1212-adpost" checked><span class="txt"><b>애드포스트 17,300원 입금 완료</b><span>네이버 블로그 광고 수익 환급 · 12/12 입금 확인</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-apptech"><span class="txt"><b>10:00 헤이폴·두잇서베이 출석·설문</b><span>헤이폴 프로파일 서베이 3일차 15P · 매일 10:00 자동 점검</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-autoapply"><span class="txt"><b>10:34 매일 체험단·기자단 자동 신청</b><span>전 플랫폼 신청 · 신청 뒤 발표 확인</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-bublog"><span class="txt"><b>14:00 부블로그 글 작성</b><span>초안 먼저 전달 · 사진·서식은 푸딩이</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-youtube"><span class="txt"><b>16:00 유튜브 8채널 관리</b><span>구독 78명 · 영상 159편 · 미답변 댓글 확인</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-wincheck"><span class="txt"><b>18:00 당첨 확인</b><span>리뷰플레이스·레뷰·링블 발표 확인</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-miniapp"><span class="txt"><b>미니앱 16종 전체 점검</b><span>21:30 자동 점검</span></span></label>
-
-    <p class="sec-title" style="margin-top:14px;">오늘 준비 · 내일이 마감</p>
-    <label class="ck"><input type="checkbox" data-k="d1212-pix"><span class="txt"><b>인스타 픽스하이 스르르깨 릴스</b><span>12/13 마감 · 촬영본 주시면 15~30초로 편집</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-realreview"><span class="txt"><b>리얼리뷰 동성제약 비오틴정 초안</b><span>공고 초안 12/13 · 리뷰 마감 12/14 · 원고료 2만 원</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-playlist"><span class="txt"><b>레뷰 플레이리스트 플랫폼 기자단 가이드 확인</b><span>12/11 선정 · 앱에서 가이드·마감일 확인 · 캠페인 1449490</span></span></label>
+    <p class="sec-title">오늘 할 일 · 12/13</p>
+    <label class="ck"><input type="checkbox" data-k="d1213-realreview"><span class="txt"><b>📝 리얼리뷰 동성제약 비오틴정 초안 공유</b><span>공고 기준 오늘(12/13) 제출 · 선정 메일 기준 리뷰 마감 12/14 · 원고료 2만 원</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-pix"><span class="txt"><b>🎬 인스타 픽스하이 스르르깨 릴스</b><span>12/13 마감 · 숙취해소제 · 촬영본 주시면 15~30초로 편집</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-apptech"><span class="txt"><b>10:00 헤이폴·두잇서베이 출석·설문</b><span>헤이폴 프로파일 서베이 완료 시 15P · 매일 10:00 자동 점검</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-autoapply"><span class="txt"><b>10:34 매일 체험단·기자단 자동 신청</b><span>전 플랫폼 신청 · 신청 뒤 발표 확인</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-bublog"><span class="txt"><b>14:00 부블로그 글 작성</b><span>초안 먼저 전달 · 사진·서식은 푸딩이</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-youtube"><span class="txt"><b>16:00 유튜브 8채널 관리</b><span>구독 78명 · 영상 159편 · 미답변 댓글 확인</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-wincheck"><span class="txt"><b>18:00 당첨 확인</b><span>리뷰플레이스·레뷰·링블 발표 확인</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-miniapp"><span class="txt"><b>미니앱 16종 전체 점검</b><span>21:30 자동 점검</span></span></label>
 
     <p class="sec-title" style="margin-top:14px;">오늘 확인</p>
-    <label class="ck"><input type="checkbox" data-k="d1212-vivid"><span class="txt"><b>VIVID 110크레딧 내일 만료</b><span>12/13 만료 · 춘천MBC 출품으로 소진 여부 결정 · 발표 12/23</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-relaxspa"><span class="txt"><b>릴렉스파 J230 쿠팡 수령 확인</b><span>마감 12/25 · 세로 숏폼 릴스 · 수수료 10%</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-assaview"><span class="txt"><b>아싸뷰 4,351원 입금 확인</b><span>4,500P 환급 신청분 · 3.3% 공제 · 12/11 예정이었어요</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-mixsoon"><span class="txt"><b>인스타 믹순 PDRN 업로드 확인</b><span>12/11 마감일 지남 · 올렸는지 확인 필요</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-kmong906704"><span class="txt"><b>크몽 #906704 로고 패키지 승인 결과</b><span>12/11 13:07 재제출 · 영업일 7일 이내 · 승인되면 판매 31건</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-domaeggook"><span class="txt"><b>도매꾹 위탁판매·KC 답변 18건 확인</b><span>유아동 5건·전기용품 2건은 KC 인증번호 확인 전 등록 불가</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-store"><span class="txt"><b>아뜰리에 달빛 · 네이버쇼핑 2차 검수</b><span>결과 메일 아직 없음 · 고객확인제도 이행해야 정산금 지급</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-catchbeauty"><span class="txt"><b>캐치뷰티 · 릴스 촬영 날짜 정하기</b><span>12/15 마감 · 얼굴 미노출 촬영 협의 필요</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-cluer"><span class="txt"><b>클루어 글렌시카 · 가이드라인 확인</b><span>구글 독스 가이드 · 원고 마감일은 메일에 없음</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-onen"><span class="txt"><b>오넨 · 배송 확인</b><span>우체국택배 6892017498300 · 도착 후 초안 공유</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1212-signup"><span class="txt"><b>위시켓 · 스터닝 가입 인증 메일 확인</b><span>12/10 00:27~00:28 도착 · 스터닝 코드 만료 · 직접 가입하신 건가요?</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-vivid"><span class="txt"><b>VIVID 110크레딧 오늘 만료</b><span>12/13 만료 · 춘천MBC 출품으로 소진 여부 결정 · 콘테스트 발표 12/23</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-playlist"><span class="txt"><b>레뷰 플레이리스트 플랫폼 기자단 가이드 확인</b><span>12/11 선정 · 앱에서 가이드·마감일 확인 · 캠페인 1449490</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-assaview"><span class="txt"><b>아싸뷰 4,351원 입금 확인</b><span>4,500P 환급 신청분 · 3.3% 공제 · 12/11 예정이었어요</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-mixsoon"><span class="txt"><b>인스타 믹순 PDRN 업로드 확인</b><span>12/11 마감일 지남 · 올렸는지 확인 필요</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-kmong906704"><span class="txt"><b>크몽 #906704 로고 패키지 승인 결과</b><span>12/11 13:07 재제출 · 영업일 7일 이내 · 승인되면 판매 31건</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-domaeggook"><span class="txt"><b>도매꾹 위탁판매·KC 답변 2건 신규 확인</b><span>12/12 20:17 실리콘턱받이 · 23:56 아기수면조끼 · 답변 본문은 사이트에서만 · 누적 20건</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-store"><span class="txt"><b>아뜰리에 달빛 · 네이버쇼핑 2차 검수</b><span>결과 메일 아직 없음 · 고객확인제도 이행해야 정산금 지급</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-catchbeauty"><span class="txt"><b>캐치뷰티 · 릴스 촬영 날짜 정하기</b><span>12/15 마감 · 얼굴 미노출 촬영 협의 필요</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-cluer"><span class="txt"><b>클루어 글렌시카 · 가이드라인 확인</b><span>구글 독스 가이드 · 원고 마감일은 메일에 없음</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-onen"><span class="txt"><b>오넨 · 배송 확인</b><span>우체국택배 6892017498300 · 도착 후 초안 공유</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1213-signup"><span class="txt"><b>위시켓 · 스터닝 가입 인증 메일 확인</b><span>12/10 00:27~00:28 도착 · 스터닝 코드 만료 · 직접 가입하신 건가요?</span></span></label>
 
+    <p class="sec-title" style="margin-top:14px;">오늘의 자산 · 바로가기</p>
+    <label class="ck"><input type="checkbox" data-k="d1213-benefit" checked><span class="txt"><b>🎁 2026 청년·자취생 지원금 30초 자가진단기</b><span>지원금 12종 자격·예상 금액 계산 · 12/12 밤 공개 · <a href="/benefit/" target="_blank" rel="noopener">dandankong.github.io/benefit</a></span></span></label>
 
     <p class="sec-title" style="margin-top:14px;">12월 중순 이후 포스팅</p>
-    <label class="ck"><input type="checkbox" data-k="d1213-pix"><span class="txt"><b>인스타 · 픽스하이 스르르깨 숙취해소제</b><span>12/13 마감</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1214-castella"><span class="txt"><b>강남맛집 · 보들해카스테라</b><span>12/14 포스팅</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1215-bon"><span class="txt"><b>리뷰플레이스 · 본(BON) 홀리데이</b><span>12/15 마감 · 10,000P · 원고형</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1215-catch"><span class="txt"><b>인스타 · 캐치뷰티 캐치티 스틱</b><span>12/15 마감 · 1박스(7g×10포)</span></span></label>
@@ -831,19 +839,11 @@
     <label class="ck"><input type="checkbox" data-k="d1227-agaewoon"><span class="txt"><b>리뷰플레이스 · 아개운 칫솔&치약</b><span>12/27 마감 · 배송형</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1231-juurin"><span class="txt"><b>진우린 한끼지기 1기 후기</b><span>12/05 14:29 배송 완료 · 마감일 미확인</span></span></label>
 
-    <p class="sec-title" style="margin-top:14px;">어제 · 12/11</p>
-    <label class="ck"><input type="checkbox" data-k="d1211-castella" checked><span class="txt"><b>10:00 보들해카스테라 방문 완료</b><span>강남맛집 기자단 · 포스팅 12/14</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1211-galbi" checked><span class="txt"><b>20:00 풍향쪽갈비 방문 완료</b><span>부천 심곡동 · 데일리뷰 방문형 · 캠페인 마감 12/16</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1211-samchorong" checked><span class="txt"><b>샘초롱 까르보나라 꽃볶이 발행 + 링크 회신</b><span>18:47 hs@brandingshop.co.kr 회신 완료 · 답장 대기</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1211-kmong2" checked><span class="txt"><b>크몽 2건 승인 → 판매 30건</b><span>16:40 2027 만년형 가계부 플래너 7종 · 16:58 숏폼 5편 패키지</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1211-playlist" checked><span class="txt"><b>레뷰 [기자단] 플레이리스트 플랫폼 선정</b><span>10:56 선정 메일 · 캠페인 1449490 · 가이드 확인 남음</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1211-realreview" checked><span class="txt"><b>리얼리뷰 동성제약 비오틴정 선정 발표</b><span>원고료 2만 원 · 초안 12/13 · 리뷰 12/14</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1211-apptech" checked><span class="txt"><b>헤이폴·두잇서베이 출석</b><span>매일 10:00 자동 점검</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1211-autoapply" checked><span class="txt"><b>10:34 매일 체험단·기자단 자동 신청</b><span>전 플랫폼 신청</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1211-bublog" checked><span class="txt"><b>14:00 부블로그 글 작성</b><span>공개 27편 유지</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1211-youtube" checked><span class="txt"><b>16:00 유튜브 8채널 관리</b><span>구독 78명 · 영상 159편</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1211-wincheck" checked><span class="txt"><b>18:00 당첨 확인</b><span>리뷰플레이스·레뷰·링블 발표 확인</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1211-miniapp" checked><span class="txt"><b>미니앱 16종 전체 점검</b><span>21:30 자동 점검</span></span></label>
+    <p class="sec-title" style="margin-top:14px;">어제 · 12/12</p>
+    <label class="ck"><input type="checkbox" data-k="d1212-adpost" checked><span class="txt"><b>애드포스트 17,300원 입금 완료</b><span>네이버 블로그 광고 수익 환급 · 12/12 입금 확인</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1212-benefit" checked><span class="txt"><b>지원금 자가진단기(/benefit) 공개</b><span>23:02 커밋 · 12종 지원금 30초 진단 · 절약 아이템 2×2 정리</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1212-shorts2" checked><span class="txt"><b>AI 숏드라마 2편 「마지막 지하철」 완성</b><span>29초 · 마지막 2컷은 스틸 줌 · 업로드 문구까지</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="d1212-gumroad" checked><span class="txt"><b>Gumroad 가입 · $7 플래너 등록</b><span>이메일 인증 완료 · Publish는 PayPal 연결 대기</span></span></label>
 
     <p class="ck-note">체크한 항목은 이 기기에 저장돼요</p>
   </div>
@@ -875,11 +875,12 @@
       <p class="ap-note">출금 <b>10,000원부터</b> 수수료 500원 · 매월 1~25일 신청</p>
     </article>
 
-    <p class="ap-sec">오늘의 쌀먹 루틴 · 12/12</p>
-    <label class="ck"><input type="checkbox" data-k="ap-1212-heypoll"><span class="txt"><b>헤이폴 출석체크</b><span>매일 09:00 오픈 · 하루 한 번 · 1P</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="ap-1212-survey"><span class="txt"><b>헤이폴 프로파일 서베이 3일차</b><span>5분 · 완료 시 15P · 12/11 10:02 안내</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="ap-1212-dooit"><span class="txt"><b>두잇서베이 유료설문</b><span>포인트리서치 목록 확인 · 새 설문 참여</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="ap-1212-check"><span class="txt"><b>환급 가능 확인</b><span>2사 잔액·전환 가능 여부 점검</span></span></label>
+    <p class="ap-sec">오늘의 쌀먹 루틴 · 12/13</p>
+    <label class="ck"><input type="checkbox" data-k="ap-1213-heypoll"><span class="txt"><b>헤이폴 출석체크</b><span>매일 09:00 오픈 · 하루 한 번 · 1P</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="ap-1213-survey"><span class="txt"><b>헤이폴 프로파일 서베이 이어서</b><span>5분 · 완료 시 15P · 12/11 안내분</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="ap-1213-mn"><span class="txt"><b>헤이폴 해외 의견조사 600P 초대</b><span>12/12 20:17 안내 · MN718876-I-Hb · 참여 전 소요시간 확인</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="ap-1213-dooit"><span class="txt"><b>두잇서베이 유료설문</b><span>포인트리서치 목록 확인 · 새 설문 참여</span></span></label>
+    <label class="ck"><input type="checkbox" data-k="ap-1213-check"><span class="txt"><b>환급 가능 확인</b><span>2사 잔액·전환 가능 여부 점검</span></span></label>
 
     <p class="ap-sec">일자별 적립 메모</p>
     <form class="ap-add" id="apLogForm">
@@ -907,7 +908,7 @@
 (function(){
   var DATA = {
     goal: {title:"12월 500만 원 파이프라인", color:"#C4587D", items:[
-      {src:"목표", bd:"D-19", t:"12월 5,000,000원", d:"하루 <b>166,667원</b> × 31일 · 12/31 마감"},
+      {src:"목표", bd:"D-18", t:"12월 5,000,000원", d:"하루 <b>166,667원</b> × 31일 · 12/31 마감"},
       {src:"확정·예정", bd:"124,040원", done:1, t:"엠도씨 19,340 + 레뷰 19,340 + 레뷰 2차 14,972 + 포포몬 19,340 + 아싸뷰 4,351 + 애드포스트 17,300 + 서울오빠 10,057 + 리뷰플레이스 19,340", d:"실수령 기준 · 입금 완료 <b>75,320원</b> · 예정 48,720원 · 리뷰플레이스는 2만 원 재신청분으로 12/16 19,340원 · 아싸뷰 12/11 · 애드포스트 12/12 입금 완료 · 레뷰 2차 12/15 · 서울오빠 12/21"},
       {src:"지출", bd:"6,000원", loss:1, t:"체험단 제품 주문 6,000원", d:"12월 순수익 <b>+118,040원</b>"},
       {src:"엠도씨", bd:"입금 완료", done:1, t:"원고료 19,340원", d:"20,000원에서 3.3% 공제 · <b>12/01 입금</b>"},
@@ -933,7 +934,7 @@
     cheheomdan: {title:"체험단·기자단", color:"#C4587D", items:[
       {src:"리뷰플레이스", bd:"12/11 완료", done:1, t:"샘초롱 까르보나라 꽃볶이", d:"<b>12/11 발행 완료</b>(blog.naver.com/lovely_951012/224512745500) · 18:47 hs@brandingshop.co.kr로 링크 회신 · 답장 대기"},
       {src:"레뷰", bd:"12/11 선정", done:1, t:"[기자단] 플레이리스트 플랫폼", d:"12/11 10:56 선정 메일 · 캠페인 <b>1449490</b> · revu.net/campaign/1449490 · 앱에서 가이드·마감일 확인 필요"},
-      {src:"리얼리뷰", bd:"12/12 선정", done:1, t:"동성제약 비오틴정", d:"원고료 <b>20,000원</b> · 공고 초안 공유 12/13 · 선정 메일 기준 리뷰 마감 12/14"},
+      {src:"리얼리뷰", bd:"12/13 초안", done:1, t:"동성제약 비오틴정", d:"원고료 <b>20,000원</b> · 공고 기준 초안 공유 <b>오늘 12/13</b> · 선정 메일 기준 리뷰 마감 12/14 · 12/12 06:08 마감 안내(D-2) 수신"},
       {src:"강남맛집", bd:"12/11 방문", done:1, t:"보들해카스테라", d:"12/11 10:00 방문 완료 · <b>12/14 포스팅</b>"},
       {src:"링블", bd:"12/05 완료", done:1, t:"무브탑 25W 일체형 초고속 충전기", d:"12/05 리뷰 등록 완료 · blog.naver.com/lovely_951012/224505188300"},
       {src:"링블", bd:"12/06 완료", done:1, t:"[16차] 퍼플래빗 듀얼 모니터 받침대", d:"<b>12/06 포스팅·리뷰 등록 완료</b>(마감 12/07) · 필수 단어·사진 22장·영상 2개 통과 · blog.naver.com/lovely_951012/224505918949"},
@@ -952,7 +953,7 @@
       {src:"리뷰플레이스", bd:"제한 해제", done:1, t:"오가숲 입는오버나이트 등록 → 이용제한 해제", d:"등록 리뷰 <b>34건</b> · 리뷰지연 캠페인 <b>0건</b> · 페널티 없음 · 1:1 문의 #20 답변 완료 · 신청 차단 해제"},
       {src:"리뷰플레이스", bd:"11건 신청", done:1, t:"재택 기자단 9건 · 배송형 2건", d:"예스폼 3·싸트미디어·씽크존·페이즌·슬라이드멤버스·소녀폰·B2B컨설팅 + 아개운 칫솔·초시대 식초 · 신청 <b>194 → 205건</b> · 발표 12/08~12/10"},
       {src:"여수 유월드", bd:"제출 완료", done:1, t:"블로그 기자단 (재택형)", d:"12/07 10:00 발행 · 12:06 정산 정보 답장 · 13:05 루지 사진 재가공 요청(14MB 원본) · <b>12/9 원고료 입금 예정</b>((주)유심천레저산업) · 금액 미상"},
-      {src:"클루어", bd:"선정", done:1, t:"글렌시카 시리즈 블로그 체험단", d:"12/07 14:49 최종 선정 메일 · 오늘 제품 출고 · Google Docs 가이드라인 확인 필요"},
+      {src:"클루어", bd:"선정", done:1, t:"글렌시카 시리즈 블로그 체험단", d:"12/07 14:49 최종 선정 메일 · 12/08 제품 출고 · Google Docs 가이드라인 확인 필요"},
       {src:"릴렉스파", bd:"12/25 마감", done:1, t:"목어깨 마사지기 J230 무상 제공 협업", d:"12/10 협업 가이드·전용 구매 링크 수신 · 쿠팡 발송 → <b>12/11 도착 예정</b> · 세로 숏폼(릴스·쇼츠) · 도착 후 10일 내 업로드·링크 회신 · 수수료 10%"},
       {src:"오넨", bd:"발송 중", done:1, t:"레이어 세럼·필링 크림 2종 제품 협찬", d:"12/04 1안 수락 → <b>12/07 14:16 우체국택배 6892017498300 발송</b> · 도착 후 발행 전 초안 공유 · 발행 후 2주 조회·유입 기록 전달"},
       {src:"강남맛집", bd:"12/17", t:"왓더버거 기자단", d:"12/07 선정 · 마감 12/17 · 🎀 마감 캘린더 등록"},
@@ -984,11 +985,12 @@
       {src:"진우린", bd:"배송 완료", t:"한끼지기 1기 — 나주곰탕 3팩 + 소불고기 1+1", d:"12/05 14:29 배송 완료 · 후기 작성 남음(마감일 미확인)"},
       {src:"리뷰플레이스", bd:"12/11 완료", done:1, t:"샘초롱 까르보나라 꽃볶이", d:"12/11 발행·18:47 회신 완료 건 · 링크 회신 답장 대기"},
       {src:"리뷰플레이스", bd:"12/20 마감", done:1, t:"예스폼 스마트스토어 소개", d:"12/10 선정 · <b>10,000P + 자금관리 엑셀 파일</b> · 발신 전용 메일(회신 불가)"},
-      {src:"리얼리뷰", bd:"12/12 선정", done:1, t:"동성제약 미녹시딜·비오틴정·비가졸액 중 1종", d:"비오틴정 선정 · 원고료 <b>2만 원</b> · 초안 공유 12/13 · 리뷰 마감 12/14"},
+      {src:"리얼리뷰", bd:"12/13 초안", done:1, t:"동성제약 미녹시딜·비오틴정·비가졸액 중 1종", d:"비오틴정 선정 · 원고료 <b>2만 원</b> · 공고 초안 공유 <b>오늘 12/13</b> · 리뷰 마감 12/14"},
       {src:"마리나페이", bd:"12/10 완료", done:1, t:"본블로그 발행", d:"<b>12/10 본블로그 발행 완료</b> · 리뷰 링크 제출까지 마무리"},
       {src:"인스타", bd:"12/13 마감", t:"픽스하이 스르르깨 숙취해소제", d:"릴스 마감 12/13"}
     ]},
     store: {title:"스토어·수익", color:"#4A7FC0", items:[
+      {src:"지원금 진단기", bd:"공개", done:1, t:"<a href=\"/benefit/\" target=\"_blank\" rel=\"noopener\">2026 청년·자취생 맞춤 지원금 30초 자가진단기</a>", d:"5문항으로 12종 지원금 자격·예상 금액 계산 · 12/12 23:02 공개 · dandankong.github.io/benefit · 모바일 390×844 확인"},
       {src:"크몽", bd:"판매 중", done:1, t:"#884798 블로그·인스타 월 관리 대행", d:"250,000원~ · 12/01 승인"},
       {src:"크몽", bd:"판매 중", done:1, t:"#884359 부모님 결혼기념일 스토리북", d:"39,000원~ · 12/01 승인"},
       {src:"크몽", bd:"판매 중", done:1, t:"#884827 온라인 스토어 상세페이지 카피·카드뉴스", d:"50,000원~ · 12/01 승인"},
@@ -1042,7 +1044,7 @@
       {src:"공모전", bd:"3건", t:"FiPA 3S", d:"3건 접수 완료"},
       {src:"B2B 영업", bd:"9/10곳", t:"1차 영업 메일", d:"10곳 중 9곳 발송 완료 · 6번 룸스파이브 휴면 반송"},
       {src:"B2B 영업", bd:"35/35 완료", done:1, t:"2차 35통 발송 마무리", d:"12/03~12/09 7일차까지 전부 발송 · <b>도달 33 · 반송 2</b>(홍루이젠·디그헤어) · 회신 0건"},
-      {src:"VIVID", bd:"12/13 만료", t:"보유 110크레딧 · 「패트와 매트」 심사 통과", d:"<b>D-1</b> · 2026-12-13 만료 · 12/09 08:58 심사 통과 메일 · 콘테스트 발표 12/23 · 춘천MBC 출품에 쓰면 만료 전 소진"},
+      {src:"VIVID", bd:"12/13 만료", t:"보유 110크레딧 · 「패트와 매트」 심사 통과", d:"<b>오늘 만료</b>(2026-12-13) · 12/09 08:58 심사 통과 메일 · 콘테스트 발표 12/23 · 춘천MBC 출품에 쓰면 만료 전 소진"},
       {src:"오넨", bd:"발송 중", done:1, t:"레이어 세럼·필링 크림 2종 제품 협찬", d:"12/03 1안 수락 · <b>12/07 우체국택배 6892017498300 발송</b> · 도착 후 초안 공유 → 발행 후 2주 조회·유입 기록"},
       {src:"직접 협찬", bd:"14곳", t:"브랜드 직접 협찬 메일", d:"14곳 발송 완료"},
       {src:"바이애드", bd:"완료", done:1, t:"코코넛워터 협찬", d:"산책·러닝 연출 승인 · <b>12/01 완료</b>"}
