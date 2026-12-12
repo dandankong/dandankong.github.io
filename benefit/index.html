@@ -290,6 +290,9 @@
     .steps span{display:block;font-size:12.5px;color:var(--ink2);margin-top:4px;}
   }
   @media (min-width:880px){
+    #s-intro.is-active{display:flex;flex-direction:column;justify-content:center;min-height:100vh;padding-top:40px;padding-bottom:40px;}
+  }
+  @media (min-width:880px){
     .hero{padding:56px 0 6px;}
     .lead{font-size:16px;}
     .btn-primary{max-width:360px;}
@@ -646,7 +649,7 @@ function diagnose(a) {
       cond: "만 15~34세 청년 · 가구 중위소득 120% 이하 · 재산 5억원 이하 (2026년 4월부터 취업경험 부족 청년도 Ⅰ유형 가능) · 재학생은 상급학교 진학·자격증 목적이면 제외",
       how: "고용24 또는 가까운 고용센터에서 구직등록 후 취업지원 신청. 수급자격 인정 후 취업활동계획을 세우면 1회차가 지급되고, 이후 구직활동 이행 보고서를 내야 계속 받아요.",
       src: "고용노동부 · 고용24 2026 국민취업지원제도",
-      note: a.status === "student" ? "학교에 다니는 중이면 Ⅰ유형 대상에서 빠질 수 있어요. 졸업·휴학 후 신청하는 게 일반적이에요." : "Ⅱ유형은 소득과 무관하게 취업활동비용(최대 35만원)을 받을 수 있어요."
+      note: a.status === "student" ? "학교에 다니는 중이면 Ⅰ유형 대상에서 빠질 수 있어요. 졸업·휴학 후 신청하는 게 일반적이에요." : "주 30시간 이상 일하면 참여가 어려워요. Ⅱ유형은 소득과 무관하게 취업활동비용(최대 35만원)을 받을 수 있어요."
     });
   }
 
