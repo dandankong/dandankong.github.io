@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026 청년·자취생 지원금 30초 자가진단 · 나한테 맞는 지원금만</title>
+<meta name="description" content="나이·거주형태·소득 5가지만 고르면 2026년 청년월세·K-패스·월세 세액공제·근로장려금까지 내가 챙길 지원금과 예상 금액을 30초에 정리해 드려요.">
+<meta name="theme-color" content="#FFF3F7">
+<link rel="canonical" href="https://dandankong.github.io/benefit/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="단단한 지원금 15초">
+<meta property="og:title" content="2026 청년·자취생 지원금 30초 자가진단">
+<meta property="og:description" content="다섯 가지만 고르면, 내가 챙길 수 있는 지원금과 예상 금액이 카드로 정리돼요. 청년월세·K-패스·월세 세액공제·근로장려금·청년미래적금.">
+<meta property="og:url" content="https://dandankong.github.io/benefit/">
+<meta property="og:image" content="https://dandankong.github.io/benefit/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2026 청년·자취생 지원금 30초 자가진단">
+<meta name="twitter:description" content="나이·집·소득만 고르면 내 지원금이 카드로. 30초면 끝나요.">
+<meta name="twitter:image" content="https://dandankong.github.io/benefit/og.png">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FFE3EC'/%3E%3Cpath d='M20 34c0-8 6-14 14-14 6 0 10 3 10 8 0 4-3 6-7 6h-5c-3 0-4 2-4 4 0 3 3 5 7 5 3 0 6-1 8-3' fill='none' stroke='%23C9517C' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --rose:#E8799B;
+    --rose-deep:#C9517C;
+    --rose-soft:#FFE1EA;
+    --rose-mist:#FFF3F7;
+    --peach:#FFD9C2;
+    --ink:#43323B;
+    --ink2:#6B5560;
+    --muted:#A08A94;
+    --line:rgba(205,130,158,.20);
+    --card:#FFFFFF;
+    --serif:"Gowun Batang","Nanum Myeongjo","Apple SD Gothic Neo",serif;
+    --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    --shadow:0 10px 28px rgba(196,120,150,.10);
+    --shadow-sm:0 4px 14px rgba(196,120,150,.08);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:var(--sans);
+    color:var(--ink);
+    background:#FFF8FA;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    line-height:1.55;
+    min-height:100vh;
+    overflow-x:hidden;
+    word-break:keep-all;
+  }
+  button{font-family:inherit;color:inherit;border:0;background:none;cursor:pointer;}
+  a{color:inherit;}
+  ::selection{background:var(--rose-soft);}
+
+  /* ── 배경 ───────────────────────────── */
+  .bg{position:fixed;inset:0;z-index:0;overflow:hidden;background:
+      radial-gradient(120% 80% at 50% -10%, #FFF0F5 0%, #FFF8FA 46%, #FFFCF8 100%);}
+  .bg i{position:absolute;display:block;border-radius:50%;filter:blur(52px);opacity:.32;}
+  .bg .b1{width:360px;height:360px;left:-170px;top:-150px;background:#FFD3E0;}
+  .bg .b2{width:320px;height:320px;right:-130px;top:60px;background:#FFE7D6;}
+  .bg .b3{width:340px;height:340px;left:22%;bottom:-190px;background:#F1DDFB;opacity:.32;}
+  .bg .grain{position:absolute;inset:0;opacity:.28;background-image:radial-gradient(rgba(200,120,150,.12) 1px, transparent 1px);background-size:22px 22px;}
+
+  /* ── 레이아웃 ───────────────────────── */
+  .app{position:relative;z-index:1;width:100%;max-width:520px;margin:0 auto;padding:0 20px;min-height:100vh;}
+  @media (min-width:880px){ .app{max-width:760px;padding:0 32px;} }
+
+  .screen{display:none;padding:22px 0 56px;}
+  .screen.is-active{display:block;animation:rise .5s cubic-bezier(.2,.7,.3,1) both;}
+  @keyframes rise{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+  @media (prefers-reduced-motion:reduce){
+    .screen.is-active{animation:none;}
+    *{transition:none!important;}
+  }
+
+  /* ── 인트로 ─────────────────────────── */
+  .brand{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.02em;color:var(--rose-deep);}
+  .brand .mark{width:22px;height:22px;border-radius:8px;background:linear-gradient(140deg,#FFD6E3,#FFEBD3);display:grid;place-items:center;font-size:12px;box-shadow:var(--shadow-sm);}
+  .hero{padding:30px 0 6px;}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--rose);text-transform:uppercase;margin:0 0 12px;}
+  .hero h1{
+    font-family:var(--serif);font-weight:700;margin:0;letter-spacing:-.02em;
+    font-size:clamp(31px,8.6vw,42px);line-height:1.28;color:#3E2C35;
+  }
+  .hero h1 em{font-style:normal;position:relative;color:var(--rose-deep);}
+  .hero h1 em::after{content:"";position:absolute;left:-2px;right:-2px;bottom:2px;height:10px;background:var(--rose-soft);z-index:-1;border-radius:4px;}
+  .lead{color:var(--ink2);font-size:15px;line-height:1.7;margin:16px 0 0;}
+  .lead b{color:var(--rose-deep);font-weight:700;}
+
+  .btn-primary{
+    margin-top:26px;width:100%;height:58px;border-radius:18px;
+    background:linear-gradient(135deg,#F58CAF 0%,#E8799B 55%,#DE6A90 100%);
+    color:#fff;font-size:16.5px;font-weight:800;letter-spacing:-.01em;
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    box-shadow:0 12px 26px rgba(222,106,144,.32), inset 0 1px 0 rgba(255,255,255,.35);
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .btn-primary:hover{transform:translateY(-1px);box-shadow:0 16px 30px rgba(222,106,144,.36), inset 0 1px 0 rgba(255,255,255,.35);}
+  .btn-primary:active{transform:translateY(1px) scale(.995);}
+  .btn-primary .arrow{font-size:18px;transform:translateY(-1px);}
+  .micro{text-align:center;font-size:12px;color:var(--muted);margin:12px 0 0;}
+
+  .preview{
+    margin-top:26px;background:rgba(255,255,255,.78);backdrop-filter:blur(8px);
+    border:1px solid var(--line);border-radius:22px;padding:16px 16px 8px;box-shadow:var(--shadow);
+  }
+  .preview .cap{display:flex;align-items:center;justify-content:space-between;margin:0 2px 8px;font-size:12px;font-weight:700;color:var(--ink2);}
+  .preview .cap span:last-child{color:var(--muted);font-weight:600;}
+  .pv{display:flex;align-items:center;gap:12px;padding:11px 2px;border-top:1px dashed rgba(205,130,158,.20);}
+  .pv:first-of-type{border-top:0;}
+  .pv .ic{width:36px;height:36px;flex:0 0 36px;border-radius:12px;display:grid;place-items:center;font-size:17px;background:#FFF0F5;}
+  .pv .t{flex:1;min-width:0;}
+  .pv .t b{display:block;font-size:13.5px;font-weight:700;color:#45333C;}
+  .pv .t small{display:block;font-size:11.5px;color:var(--muted);margin-top:1px;}
+  .pv .v{font-size:12px;font-weight:800;color:var(--rose-deep);white-space:nowrap;background:#FFF0F5;padding:5px 9px;border-radius:9px;}
+
+  .note-strip{
+    margin-top:18px;display:flex;gap:9px;align-items:flex-start;
+    font-size:11.5px;color:var(--muted);line-height:1.6;
+  }
+  .note-strip .dot{width:5px;height:5px;border-radius:50%;background:var(--rose);margin-top:7px;flex:0 0 5px;}
+
+  /* ── 퀴즈 ───────────────────────────── */
+  .qtop{display:flex;align-items:center;gap:12px;}
+  .icon-btn{width:38px;height:38px;border-radius:12px;background:rgba(255,255,255,.85);border:1px solid var(--line);display:grid;place-items:center;font-size:16px;color:var(--ink2);box-shadow:var(--shadow-sm);}
+  .icon-btn:active{transform:scale(.96);}
+  .qcount{margin-left:auto;font-size:12px;font-weight:800;color:var(--rose-deep);letter-spacing:.04em;}
+  .bar{height:6px;border-radius:99px;background:rgba(205,130,158,.16);margin:16px 0 0;overflow:hidden;}
+  .bar i{display:block;height:100%;width:20%;border-radius:99px;background:linear-gradient(90deg,#F9A8C2,#E8799B);transition:width .35s cubic-bezier(.2,.7,.3,1);}
+
+  .qwrap{padding-top:26px;}
+  .qtitle{font-family:var(--serif);font-size:25px;line-height:1.4;font-weight:700;letter-spacing:-.02em;margin:0;}
+  .qhint{font-size:13px;color:var(--muted);margin:9px 0 0;}
+  .opts{display:flex;flex-direction:column;gap:10px;margin-top:22px;}
+  .opt{
+    display:flex;align-items:center;gap:13px;width:100%;text-align:left;
+    background:rgba(255,255,255,.9);border:1.5px solid rgba(205,130,158,.18);
+    border-radius:17px;padding:14px 15px;box-shadow:var(--shadow-sm);
+    transition:border-color .16s, transform .16s, background .16s;
+  }
+  .opt:hover{border-color:rgba(232,121,155,.45);transform:translateY(-1px);}
+  .opt:active{transform:scale(.99);}
+  .opt.sel{border-color:var(--rose);background:#FFF6F9;box-shadow:0 8px 20px rgba(222,106,144,.16);}
+  .opt .e{width:40px;height:40px;flex:0 0 40px;border-radius:13px;display:grid;place-items:center;font-size:19px;background:#FFF0F5;}
+  .opt .tx{flex:1;min-width:0;}
+  .opt .tx b{display:block;font-size:15px;font-weight:700;letter-spacing:-.01em;}
+  .opt .tx small{display:block;font-size:12px;color:var(--muted);margin-top:2px;}
+  .opt .chk{width:22px;height:22px;flex:0 0 22px;border-radius:50%;border:1.5px solid rgba(205,130,158,.35);display:grid;place-items:center;color:#fff;font-size:12px;}
+  .opt.sel .chk{background:var(--rose);border-color:var(--rose);}
+  .opt .chk span{opacity:0;transform:scale(.6);transition:.16s;}
+  .opt.sel .chk span{opacity:1;transform:none;}
+
+  /* ── 로딩 ───────────────────────────── */
+  #s-loading{display:none;}
+  #s-loading.is-active{display:flex;min-height:70vh;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;}
+  .spinner{width:54px;height:54px;border-radius:50%;border:3px solid rgba(232,121,155,.18);border-top-color:var(--rose);animation:spin .9s linear infinite;}
+  @keyframes spin{to{transform:rotate(360deg);}}
+  .load-t{font-family:var(--serif);font-size:19px;font-weight:700;}
+  .load-s{font-size:12.5px;color:var(--muted);margin-top:-8px;}
+
+  /* ── 결과 ───────────────────────────── */
+  .res-head{
+    background:linear-gradient(160deg,#FFFFFF 0%,#FFF4F8 58%,#FFF0F4 100%);
+    border:1px solid var(--line);border-radius:26px;padding:22px 20px 20px;
+    box-shadow:var(--shadow);position:relative;overflow:hidden;
+  }
+  .res-head::after{content:"";position:absolute;width:180px;height:180px;right:-70px;top:-90px;border-radius:50%;background:radial-gradient(circle,#FFD9E6,transparent 70%);opacity:.8;}
+  .res-head .eyebrow{margin-bottom:9px;}
+  .res-title{font-family:var(--serif);font-size:20px;font-weight:700;margin:0;letter-spacing:-.02em;line-height:1.45;position:relative;}
+  .res-title small{display:block;font-family:var(--sans);font-size:12px;color:var(--muted);font-weight:600;margin-top:6px;letter-spacing:0;}
+  .res-amount{margin:15px 0 2px;position:relative;}
+  .res-amount .pre{display:block;font-size:11.5px;font-weight:800;color:var(--muted);letter-spacing:.02em;margin-bottom:5px;}
+  .res-amount .amt{display:flex;align-items:baseline;gap:4px;}
+  .res-amount b{font-family:var(--serif);font-size:clamp(34px,9.6vw,42px);font-weight:700;letter-spacing:-.03em;color:var(--rose-deep);line-height:1;}
+  .res-amount .amt span{font-size:15px;font-weight:700;color:var(--rose-deep);}
+  .res-sub{font-size:12.5px;color:var(--ink2);margin:8px 0 0;position:relative;}
+  .res-sub b{color:var(--rose-deep);}
+  .res-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:13px;position:relative;}
+  .res-tags span{font-size:11px;font-weight:700;color:var(--rose-deep);background:#fff;border:1px solid rgba(232,121,155,.25);padding:5px 9px;border-radius:99px;}
+
+  .sec{margin-top:30px;}
+  .sec-h{display:flex;align-items:center;gap:9px;margin:0 0 12px 2px;}
+  .sec-h h3{font-size:13px;font-weight:800;letter-spacing:.02em;margin:0;color:var(--ink);}
+  .sec-h em{font-style:normal;font-size:11px;font-weight:700;color:var(--muted);margin-left:auto;}
+  .sec-h .ln{flex:1;height:1px;background:rgba(205,130,158,.18);}
+
+  .bcard{
+    background:var(--card);border:1px solid rgba(205,130,158,.16);border-radius:19px;
+    margin-bottom:10px;box-shadow:var(--shadow-sm);overflow:hidden;
+    transition:box-shadow .2s, border-color .2s;
+  }
+  .bcard[open]{box-shadow:var(--shadow);border-color:rgba(232,121,155,.3);}
+  .bcard summary{
+    list-style:none;display:grid;grid-template-columns:42px minmax(0,1fr) auto 12px;
+    align-items:center;gap:11px;padding:14px 15px;cursor:pointer;
+  }
+  .bcard summary::-webkit-details-marker{display:none;}
+  .bcard .bi{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:19px;background:#FFF0F5;}
+  .bcard .bm{min-width:0;}
+  .bcard .bm b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;font-weight:800;letter-spacing:-.01em;line-height:1.34;}
+  .bcard .bm small{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .bcard .bv{text-align:right;max-width:112px;}
+  .bcard .bv b{display:block;font-size:13.5px;font-weight:800;color:var(--rose-deep);letter-spacing:-.01em;white-space:nowrap;}
+  .bcard .bv i{display:block;font-style:normal;font-size:10.5px;color:var(--muted);margin-top:3px;white-space:nowrap;}
+  .bcard .arw{color:#C9AEB8;font-size:11px;transition:transform .2s;text-align:center;}
+  .bcard[open] .arw{transform:rotate(180deg);}
+  .bdetail{padding:0 15px 16px 69px;font-size:12.5px;color:var(--ink2);line-height:1.75;word-break:keep-all;}
+  @media (max-width:520px){ .bdetail{padding-left:15px;} }
+  .bdetail .state-row{margin:0 0 9px;}
+  .bdetail p{margin:0 0 8px;}
+  .bdetail p:last-child{margin:0;}
+  .bdetail .k{display:inline-block;font-size:10.5px;font-weight:800;color:var(--rose-deep);background:#FFF0F5;padding:3px 7px;border-radius:6px;margin-right:6px;transform:translateY(-1px);}
+  .bdetail .src{font-size:10.5px;color:#B7A2AB;margin-top:10px;}
+
+  .tag-ok{font-size:10px;font-weight:800;color:#4C8F72;background:#EAF7F0;padding:3px 7px;border-radius:6px;}
+  .tag-check{font-size:10px;font-weight:800;color:#B27B3F;background:#FFF5E6;padding:3px 7px;border-radius:6px;}
+
+  /* 카테고리 색 */
+  .c-house .bi{background:#FFF0F4;}
+  .c-transit .bi{background:#EAF3FF;}
+  .c-tax .bi{background:#FFF6E6;}
+  .c-job .bi{background:#ECF8F1;}
+  .c-save .bi{background:#EFFAF7;}
+  .c-energy .bi{background:#FFF1E8;}
+  .c-culture .bi{background:#F6F0FF;}
+  .c-mind .bi{background:#EEF8FC;}
+
+  .items{margin-top:30px;}
+  .items-h{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:11px;}
+  .items-h h3{font-family:var(--serif);font-size:17px;margin:0;letter-spacing:-.02em;}
+  .items-h small{font-size:11px;color:var(--muted);}
+  .items-row{display:flex;gap:10px;overflow-x:auto;padding:2px 0 8px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(90deg,#000 0,#000 86%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,#000 0,#000 86%,transparent 100%);}
+  .items-row::-webkit-scrollbar{height:0;}
+  .item{
+    flex:0 0 132px;scroll-snap-align:start;background:#fff;border:1px solid rgba(205,130,158,.16);
+    border-radius:18px;padding:13px 13px 12px;box-shadow:var(--shadow-sm);text-decoration:none;
+    display:flex;flex-direction:column;gap:3px;transition:transform .16s, box-shadow .16s;
+  }
+  .item:hover{transform:translateY(-2px);box-shadow:var(--shadow);}
+  .item .e{font-size:24px;line-height:1;margin-bottom:6px;}
+  .item b{font-size:12.5px;font-weight:800;letter-spacing:-.01em;color:#45333C;}
+  .item small{font-size:11px;color:var(--muted);line-height:1.5;}
+  .item .go{margin-top:8px;font-size:10.5px;font-weight:800;color:var(--rose-deep);}
+  .affi{font-size:10.5px;color:var(--muted);margin:8px 2px 0;line-height:1.6;}
+
+  .tipcard{margin-top:26px;background:rgba(255,255,255,.8);border:1px dashed rgba(205,130,158,.35);border-radius:18px;padding:16px 17px;}
+  .tipcard h4{margin:0 0 9px;font-size:13px;font-weight:800;color:var(--ink);}
+  .tipcard ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:7px;}
+  .tipcard li{position:relative;padding-left:15px;font-size:12px;color:var(--ink2);line-height:1.6;}
+  .tipcard li::before{content:"";position:absolute;left:0;top:7px;width:5px;height:5px;border-radius:50%;background:var(--rose);}
+
+  .res-actions{display:flex;gap:9px;margin-top:22px;}
+  .btn-ghost{
+    flex:1;height:52px;border-radius:15px;border:1.5px solid rgba(232,121,155,.35);
+    background:#fff;color:var(--rose-deep);font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:7px;
+    transition:transform .15s, background .15s;
+  }
+  .btn-ghost:hover{background:#FFF6F9;}
+  .btn-ghost:active{transform:scale(.99);}
+
+  footer{margin-top:34px;padding-top:20px;border-top:1px solid rgba(205,130,158,.18);}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;}
+  .links a{
+    display:flex;align-items:center;gap:6px;text-decoration:none;font-size:11.5px;font-weight:700;color:var(--ink2);
+    background:#fff;border:1px solid rgba(205,130,158,.18);padding:8px 11px;border-radius:11px;box-shadow:var(--shadow-sm);
+  }
+  .links a:hover{border-color:rgba(232,121,155,.5);color:var(--rose-deep);}
+  .disc{font-size:10.5px;color:var(--muted);line-height:1.75;margin:0;}
+  .disc b{color:var(--ink2);}
+
+  #toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:rgba(62,44,53,.94);color:#fff;font-size:12.5px;font-weight:600;
+    padding:11px 17px;border-radius:12px;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:88vw;text-align:center;
+  }
+  #toast.on{opacity:1;transform:translate(-50%,0);}
+
+  /* ── PC 반응형 ──────────────────────── */
+  /* 인트로 3단계 (PC에서만) */
+  .steps{display:none;}
+  @media (min-width:880px){
+    .steps{display:flex;gap:10px;margin-top:34px;}
+    .steps div{flex:1;background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:14px;padding:13px 14px;}
+    .steps b{display:block;font-size:11px;font-weight:800;color:var(--rose);letter-spacing:.08em;}
+    .steps span{display:block;font-size:12.5px;color:var(--ink2);margin-top:4px;}
+  }
+  @media (min-width:880px){
+    .hero{padding:56px 0 6px;}
+    .lead{font-size:16px;}
+    .btn-primary{max-width:360px;}
+    .micro{text-align:left;padding-left:2px;}
+    .intro-body{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:start;}
+    .preview{margin-top:36px;}
+    .qwrap{max-width:620px;margin:0 auto;padding-top:40px;}
+    .qtitle{font-size:30px;text-align:center;}
+    .qhint{text-align:center;}
+    .opts{margin-top:28px;}
+    .bcard summary{padding:16px 18px;}
+    .bdetail{padding:0 18px 18px 72px;}
+    .items-row{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;mask-image:none;-webkit-mask-image:none;}
+    .item{flex:none;}
+    .res-head{padding:28px 26px 24px;}
+  }
+  @media (min-width:880px){
+    #s-result .res-body{display:block;}
+  }
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><span class="grain"></span></div>
+
+<main class="app">
+
+  <!-- ══════════ 인트로 ══════════ -->
+  <section id="s-intro" class="screen is-active">
+    <div class="brand"><span class="mark">🍑</span> 단단한 지원금 15초</div>
+
+    <div class="intro-body">
+      <div class="hero">
+        <p class="eyebrow">2026 지원금 자가진단</p>
+        <h1>나한테 맞는<br><em>지원금</em>만 골라 담기</h1>
+        <p class="lead">나이, 사는 집, 소득까지 <b>다섯 가지만</b> 고르면<br>내가 챙길 수 있는 제도와 <b>예상 금액</b>을<br>30초 만에 정리해 드려요.</p>
+        <button id="btn-start" class="btn-primary">30초 자가진단 시작 <span class="arrow">→</span></button>
+        <p class="micro">2026년 12월 기준 · 개인정보 입력 없음</p>
+        <div class="steps">
+          <div><b>STEP 1</b><span>질문 5개 고르기</span></div>
+          <div><b>STEP 2</b><span>12개 제도 자동 매칭</span></div>
+          <div><b>STEP 3</b><span>예상 금액 카드로 확인</span></div>
+        </div>
+      </div>
+
+      <div class="preview">
+        <p class="cap"><span>이런 걸 찾아드려요</span><span>조건 충족 시</span></p>
+        <div class="pv"><span class="ic">🏠</span><span class="t"><b>청년월세 지원</b><small>부모와 따로 사는 무주택 청년</small></span><span class="v">월 20만원</span></div>
+        <div class="pv"><span class="ic">🚇</span><span class="t"><b>K-패스 교통비 환급</b><small>월 15회 이상 대중교통 이용</small></span><span class="v">청년 30%</span></div>
+        <div class="pv"><span class="ic">💳</span><span class="t"><b>월세 세액공제</b><small>총급여 8,000만원 이하 근로자</small></span><span class="v">최대 17%</span></div>
+        <div class="pv"><span class="ic">🌱</span><span class="t"><b>청년미래적금</b><small>만 19~34세 · 3년 만기</small></span><span class="v">기여금 12%</span></div>
+      </div>
+    </div>
+
+    <p class="note-strip"><span class="dot"></span><span>정부·공공기관 공개 자료를 2026년 12월 기준으로 정리했어요. 실제 자격과 금액은 신청 기관의 심사로 결정돼요.</span></p>
+  </section>
+
+  <!-- ══════════ 퀴즈 ══════════ -->
+  <section id="s-quiz" class="screen">
+    <div class="qtop">
+      <button class="icon-btn" id="btn-back" aria-label="이전 질문">←</button>
+      <span class="qcount" id="qcount">Q1 / 5</span>
+    </div>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="qwrap">
+      <h2 class="qtitle" id="qtitle">나이가 어떻게 되세요?</h2>
+      <p class="qhint" id="qhint"></p>
+      <div class="opts" id="opts" role="group" aria-labelledby="qtitle"></div>
+    </div>
+  </section>
+
+  <!-- ══════════ 로딩 ══════════ -->
+  <section id="s-loading" class="screen">
+    <div class="spinner"></div>
+    <p class="load-t">내 조건에 맞는 제도를 찾는 중…</p>
+    <p class="load-s">2026년 기준 12개 제도를 하나씩 맞춰 보고 있어요</p>
+  </section>
+
+  <!-- ══════════ 결과 ══════════ -->
+  <section id="s-result" class="screen">
+    <div class="res-head">
+      <p class="eyebrow">진단 결과</p>
+      <h2 class="res-title" id="res-title">내 조건에 맞는 혜택</h2>
+      <div class="res-amount"><span class="pre">1년 최대</span><div class="amt"><b id="res-won">0</b><span>원</span></div></div>
+      <p class="res-sub" id="res-sub"></p>
+      <div class="res-tags" id="res-tags"></div>
+    </div>
+
+    <div class="res-body">
+      <div id="res-main"></div>
+      <div id="res-check"></div>
+      <div id="res-growth"></div>
+
+      <section class="items">
+        <div class="items-h">
+          <h3>같이 챙기면 좋은 절약 아이템</h3>
+          <small>자취방 고정비 줄이기</small>
+        </div>
+        <div class="items-row" id="items"></div>
+        <p class="affi" id="disclosure"></p>
+      </section>
+
+      <div class="tipcard">
+        <h4>신청 전에 3분만 확인하세요</h4>
+        <ul>
+          <li><b>전입신고 + 확정일자</b> — 월세·전세 모두 보증금을 지키는 기본이에요. 청년월세 지원도 전입신고가 필수예요.</li>
+          <li><b>월세는 계좌이체로</b> — 이체 내역이 곧 증빙이 돼요. 청년월세 지원은 최근 3개월 이체 내역을 냅니다.</li>
+          <li><b>연말정산 때 임대차계약서·월세 영수증</b> — 월세 세액공제는 회사에 서류를 내야 받을 수 있어요.</li>
+          <li><b>신청은 대부분 무료</b> — 복지로(bokjiro.go.kr)·정부24·고용24·홈택스에서 직접 신청해요. 수수료를 받는 대행은 없어요.</li>
+        </ul>
+      </div>
+
+      <div class="res-actions">
+        <button class="btn-ghost" id="btn-share">🔗 결과 공유하기</button>
+        <button class="btn-ghost" id="btn-again">↻ 다시 진단</button>
+      </div>
+
+      <footer>
+        <div class="links">
+          <a href="https://www.youtube.com/@dandan_support15" target="_blank" rel="noopener">▶ 단단한 지원금 15초</a>
+          <a href="https://www.youtube.com/@jachwi_3min" target="_blank" rel="noopener">▶ 자취생 3분 레시피</a>
+          <a href="https://blog.naver.com/honeydandan" target="_blank" rel="noopener">✎ 단단한 일상 꿀머니</a>
+        </div>
+        <p class="disc">
+          <b>참고용 안내예요.</b> 이 페이지는 국토교통부·보건복지부·국세청·고용노동부·금융위원회·한국에너지공단 등 공개 자료를 2026년 12월 기준으로 정리한 것이며, 법령·예산·모집 일정에 따라 달라질 수 있어요. 최종 자격과 금액은 각 기관의 심사로 결정되니 신청 전 공식 누리집에서 한 번 더 확인해 주세요. 이 페이지는 개인정보를 수집하지 않아요.<br>
+          제작 · 단단한 일상 꿀머니
+        </p>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="position:fixed;inset:0;display:grid;place-items:center;padding:40px;text-align:center;font-size:14px;line-height:1.8;color:#6B5560;background:#FFF8FA;z-index:99">이 자가진단은 자바스크립트가 필요해요.<br>브라우저 설정에서 스크립트를 허용한 뒤 다시 열어 주세요.</p></noscript>
+
+<script>
+/* ══════════════════════════════════════════════════════════════
+   CONFIG — 링크는 전부 이 객체 한 곳에서 바꿉니다.
+   ══════════════════════════════════════════════════════════════ */
+const CONFIG = {
+  // 함께 보여 줄 채널·블로그
+  youtubeSupport: "https://www.youtube.com/@dandan_support15",
+  youtubeRecipe: "https://www.youtube.com/@jachwi_3min",
+  blog: "https://blog.naver.com/honeydandan",
+
+  // 절약 아이템 기본 링크 — 쿠팡 파트너스 링크가 없을 때 쓰는 임시 링크
+  luckyItemDefault: "https://link.inpock.co.kr/dandankong",
+
+  // 쿠팡 파트너스 개별 링크 (승인 후 아래 key에 링크만 넣으면 바로 교체됩니다)
+  // key: cooker(미니 멀티쿠커) · dryer(접이식 건조대) · dehumidifier(미니 제습기) · weatherstrip(문풍지·단열시트)
+  luckyItems: {
+    // cooker:        "https://link.coupang.com/a/________",
+    // dryer:         "https://link.coupang.com/a/________",
+    // dehumidifier:  "https://link.coupang.com/a/________",
+    // weatherstrip:  "https://link.coupang.com/a/________"
+  },
+
+  // 대가성 문구 — 쿠팡 파트너스 링크를 넣은 뒤 enabled:true 로 바꾸면 하단에 자동 표시됩니다.
+  affiliate: {
+    enabled: false,
+    disclosure: "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+  }
+};
+
+/* ══════════════════════════════════════════════════════════════
+   공통 유틸
+   ══════════════════════════════════════════════════════════════ */
+const $ = (s) => document.querySelector(s);
+const fmt = (n) => Math.round(n).toLocaleString("ko-KR");
+const manwon = (n) => {
+  if (n >= 10000) {
+    const v = n / 10000;
+    return (Number.isInteger(v) ? v : v.toFixed(1)) + "만원";
+  }
+  return fmt(n) + "원";
+};
+const wonText = (n) => fmt(n) + "원";
+
+const state = { step: 0, a: {}, results: null };
+
+/* ══════════════════════════════════════════════════════════════
+   질문
+   ══════════════════════════════════════════════════════════════ */
+const QUESTIONS = [
+  {
+    id: "age",
+    title: "나이가 어떻게 되세요?",
+    hint: "청년 지원금은 대부분 만 19~34세를 기준으로 해요.",
+    opts: [
+      { v: 19, e: "🌱", label: "만 19~24세", desc: "대학생·첫 자취" },
+      { v: 25, e: "🌿", label: "만 25~29세", desc: "사회초년생" },
+      { v: 30, e: "🌳", label: "만 30~34세", desc: "청년 혜택 마지막 구간" },
+      { v: 35, e: "🍃", label: "만 35~39세", desc: "성인 대상 제도로 안내" },
+      { v: 40, e: "🍂", label: "만 40세 이상", desc: "성인 대상 제도로 안내" }
+    ]
+  },
+  {
+    id: "housing",
+    title: "지금 사는 집은요?",
+    hint: "월세인지 전세인지에 따라 받을 수 있는 제도가 달라져요.",
+    opts: [
+      { v: "monthly", e: "🏠", label: "월세·반전세", desc: "보증금 + 매달 월세" },
+      { v: "jeonse", e: "🔑", label: "전세", desc: "보증금만, 월세는 없어요" },
+      { v: "parents", e: "🏡", label: "부모님·친척 집", desc: "월세 부담 없음" },
+      { v: "dorm", e: "🛏️", label: "기숙사·고시원·쉐어", desc: "1인실 계약이 아닐 수 있어요" }
+    ]
+  },
+  {
+    id: "rent",
+    title: "한 달 월세는 얼마예요?",
+    hint: "관리비를 뺀 순수 월세로 골라 주세요. 예상 금액 계산에 쓰여요.",
+    opts: [
+      { v: 0, e: "🙅", label: "월세 안 냄", desc: "전세·부모님 집·기숙사" },
+      { v: 25, e: "🪙", label: "30만원 미만", desc: "" },
+      { v: 40, e: "💵", label: "30~50만원", desc: "" },
+      { v: 60, e: "💸", label: "50~70만원", desc: "" },
+      { v: 80, e: "🧾", label: "70만원 이상", desc: "" }
+    ]
+  },
+  {
+    id: "status",
+    title: "지금 뭐 하고 있나요?",
+    hint: "소득 종류에 따라 신청할 수 있는 제도가 갈려요.",
+    opts: [
+      { v: "student", e: "📚", label: "학생·구직 준비", desc: "재학 중이거나 취업 준비 중" },
+      { v: "parttime", e: "🕐", label: "아르바이트·단기근로", desc: "주 30시간 미만도 포함" },
+      { v: "worker", e: "💼", label: "직장인", desc: "정규·계약직 근로" },
+      { v: "freelance", e: "🧑‍💻", label: "프리랜서·자영업", desc: "사업소득·3.3% 원천징수" },
+      { v: "welfare", e: "🤝", label: "수급자·차상위", desc: "기초생활·차상위계층" }
+    ]
+  },
+  {
+    id: "income",
+    title: "본인 월 소득은요?",
+    hint: "세전 기준, 내 소득만 골라 주세요. 부모님 소득은 따로 확인해요.",
+    opts: [
+      { v: 0, e: "🌙", label: "거의 없음", desc: "부모 지원·저축으로 생활" },
+      { v: 80, e: "🪙", label: "100만원 미만", desc: "" },
+      { v: 180, e: "💵", label: "100~250만원", desc: "" },
+      { v: 320, e: "💳", label: "250~400만원", desc: "" },
+      { v: 450, e: "🏦", label: "400만원 이상", desc: "" }
+    ]
+  }
+];
+
+/* ══════════════════════════════════════════════════════════════
+   제도 데이터 · 판정 로직
+   ══════════════════════════════════════════════════════════════ */
+function diagnose(a) {
+  const youth = a.age <= 34;
+  const rentWon = a.rent * 10000;
+  const hasRent = rentWon > 0;
+  const isWorker = a.status === "worker";
+  const isWelfare = a.status === "welfare";
+  const annualMan = a.income * 12; // 만원
+  const out = [];
+
+  /* 1. 청년월세 지원 */
+  if (youth && (a.housing === "monthly" || a.housing === "dorm") && hasRent && a.income <= 320) {
+    const monthly = Math.min(rentWon, 200000);
+    const ok = a.income <= 180;
+    out.push({
+      id: "youth-rent", cat: "house", e: "🏠", group: "cash",
+      name: "청년월세 지원",
+      sub: "부모와 따로 사는 무주택 청년",
+      amount: `월 ${manwon(monthly)}`,
+      amountNote: "최대 24개월",
+      won: monthly * 12,
+      state: ok && a.housing === "monthly" ? "ok" : "check",
+      why: `실제로 내는 월세를 월 20만원까지, 생애 1회 24개월 동안 현금으로 지원해요. 지금 월세라면 2년 동안 <b>${manwon(monthly * 24)}</b>을 받는 셈이에요.`,
+      cond: "만 19~34세(2026년 기준 1991~2007년생) · 부모와 별도 거주 무주택 · 청년가구 중위소득 60% 이하(1인 월 1,538,543원) · 원가구 중위소득 100% 이하 · 재산 1억 2,200만원 이하",
+      how: "복지로 온라인 또는 주민등록상 주소지 주민센터. 2026년 접수는 3월 30일~5월 29일로 마감됐고, 다음 모집은 2027년 3월경(2026년 일정 기준)이에요. 임대차계약서와 최근 3개월 월세 이체 내역, 가족관계증명서가 필요해요.",
+      src: "국토교통부 · 복지로 2026년 청년월세 지원 안내",
+      note: a.housing === "dorm" ? "기숙사·고시원은 입실서나 기숙사비 납부 영수증으로도 신청할 수 있어요(임대인·임차인 인적사항과 월세액이 적혀 있어야 해요)." : ""
+    });
+  }
+
+  /* 2. 월세 세액공제 */
+  if (hasRent && isWorker) {
+    const base = Math.min(rentWon * 12, 10000000);
+    const rate = a.income <= 180 ? 0.17 : 0.15;
+    const refund = base * rate;
+    out.push({
+      id: "wolse-credit", cat: "tax", e: "💳", group: "cash",
+      name: "월세 세액공제",
+      sub: "연말정산 때 돌려받는 세금",
+      amount: `연 ${manwon(refund)}`,
+      amountNote: "환급",
+      won: refund,
+      state: "ok",
+      why: `1년에 낸 월세 <b>${manwon(base)}</b>의 ${rate === 0.17 ? "17" : "15"}%를 세금에서 빼 줘요. 월세 50만원이면 1년에 <b>${manwon(refund)}</b>을 돌려받는 셈이에요.`,
+      cond: "총급여 8,000만원 이하 근로자(종합소득 7,000만원 초과 제외) · 무주택 세대주(세대주가 공제를 안 받으면 세대원도 가능) · 국민주택규모 또는 기준시가 4억원 이하 주택 · 주민등록 주소와 계약서 주소 일치",
+      how: "연말정산 때 회사에 주민등록등본, 임대차계약서 사본, 계좌이체 내역을 제출해요. 공제 한도는 연 1,000만원이에요.",
+      src: "국세청 연말정산 안내 · 조세특례제한법 제95조의2",
+      note: "세액공제라서 실제 환급액은 내 산출세액에 따라 달라져요. 소득이 적어 낸 세금이 없으면 돌려받을 세금도 없어요."
+    });
+  }
+
+  /* 3. K-패스 */
+  {
+    const rate = youth ? 0.30 : 0.20;
+    const spend = 60000;
+    const refund = spend * rate;
+    out.push({
+      id: "kpass", cat: "transit", e: "🚇", group: "cash",
+      name: "K-패스 교통비 환급",
+      sub: youth ? "만 19~34세 청년 30% 환급" : "일반 20% 환급",
+      amount: `월 ${manwon(refund)}`,
+      amountNote: "환급",
+      won: refund * 12,
+      state: "ok",
+      why: `한 달에 버스·지하철을 15회 이상 타면 쓴 교통비의 ${rate === 0.30 ? "30" : "20"}%를 돌려받아요. 월 6만원을 쓴다면 1년에 <b>${manwon(refund * 12)}</b>이에요.`,
+      cond: "만 19세 이상 · 월 15회 이상 이용(월 60회까지 인정) · 시내·광역버스, 지하철, GTX 등. KTX·시외버스는 제외",
+      how: "K-패스 카드(제휴 카드사)를 발급받고 korea-pass.kr 또는 앱에서 회원가입 후 카드를 등록해요. 2026년부터는 '모두의 카드' 방식(기준금액 초과분 환급)과 비교해 더 유리한 쪽이 자동 적용돼요.",
+      src: "국토교통부 · K-패스(모두의 카드) 2026 안내",
+      note: "카드를 만들고 회원가입·등록을 해야 환급돼요. 등록 전 이용분은 소급되지 않을 수 있어요."
+    });
+  }
+
+  /* 4. 근로장려금 */
+  if (!isWelfare && annualMan > 0 && annualMan < 2200 && ["parttime", "worker", "freelance"].includes(a.status)) {
+    let amt;
+    if (annualMan < 400) amt = annualMan * 165 / 400;
+    else if (annualMan <= 900) amt = 165;
+    else amt = 165 - (annualMan - 900) * 165 / 1300;
+    const won = Math.max(0, Math.round(amt * 10000));
+    out.push({
+      id: "eitc", cat: "tax", e: "🧾", group: "cash",
+      name: "근로장려금",
+      sub: "일은 하지만 소득이 적은 단독가구",
+      amount: `약 ${manwon(won)}`,
+      amountNote: "연 1회",
+      won,
+      state: "ok",
+      why: `연 소득이 2,200만원 미만인 단독가구는 최대 165만원까지 받아요. 지금 소득 기준이면 <b>약 ${manwon(won)}</b> 정도로 계산돼요.`,
+      cond: "2025년 귀속 기준 단독가구 총소득 2,200만원 미만 · 가구원 재산 2억 4,000만원 미만 · 배우자·부양자녀·70세 이상 직계존속이 없는 단독가구",
+      how: "홈택스·손택스 또는 ARS(1544-9944). 정기신청은 5월 1일~6월 1일, 기한 후 신청은 12월 1일까지(95% 지급)예요. 다음 정기신청은 2027년 5월, 반기신청은 2027년 3월이에요.",
+      src: "국세청 2026년 근로·자녀장려금 안내",
+      note: "소득 구간에 따라 금액이 크게 달라져요. 홈택스 모의계산으로 정확한 금액을 확인해 보세요."
+    });
+  }
+
+  /* 5. 국민취업지원제도 */
+  if (youth && ["student", "parttime"].includes(a.status) && a.income <= 320) {
+    out.push({
+      id: "kua", cat: "job", e: "🎯", group: "cash",
+      name: "국민취업지원제도",
+      sub: "구직촉진수당 월 60만원 × 6개월",
+      amount: "월 60만원",
+      amountNote: "최대 6개월",
+      won: 3600000,
+      state: a.status === "parttime" ? "ok" : "check",
+      why: "취업을 준비하는 저소득 청년에게 6개월 동안 매달 60만원을 주고, 직업훈련·일경험·취업알선까지 함께 지원해요. 최대 <b>360만원</b>이에요.",
+      cond: "만 15~34세 청년 · 가구 중위소득 120% 이하 · 재산 5억원 이하 (2026년 4월부터 취업경험 부족 청년도 Ⅰ유형 가능) · 재학생은 상급학교 진학·자격증 목적이면 제외",
+      how: "고용24 또는 가까운 고용센터에서 구직등록 후 취업지원 신청. 수급자격 인정 후 취업활동계획을 세우면 1회차가 지급되고, 이후 구직활동 이행 보고서를 내야 계속 받아요.",
+      src: "고용노동부 · 고용24 2026 국민취업지원제도",
+      note: a.status === "student" ? "학교에 다니는 중이면 Ⅰ유형 대상에서 빠질 수 있어요. 졸업·휴학 후 신청하는 게 일반적이에요." : "Ⅱ유형은 소득과 무관하게 취업활동비용(최대 35만원)을 받을 수 있어요."
+    });
+  }
+
+  /* 6. 국민내일배움카드 */
+  if (["student", "parttime", "freelance", "welfare", "worker"].includes(a.status)) {
+    out.push({
+      id: "naeil", cat: "job", e: "🎓", group: "growth",
+      name: "국민내일배움카드",
+      sub: "5년 동안 300만원 훈련비",
+      amount: "300만원",
+      amountNote: "5년 한도",
+      won: 3000000,
+      state: a.status === "worker" ? "check" : "ok",
+      why: "디자인·코딩·자격증·외국어까지 정부가 인정한 훈련과정을 5년 동안 300만원까지 들을 수 있어요. 취업 준비나 부업 기술 배울 때 유용해요.",
+      cond: "국민 누구나(공무원·사립학교 교직원, 일부 재학생, 만 75세 이상 등 제외). 기간제·단시간 근로자, 기초수급자·차상위, 한부모 등은 200만원 추가 지원으로 최대 500만원",
+      how: "고용24 또는 가까운 고용센터에서 발급 신청 → 훈련상담 → 카드 발급 → 수강 신청. 훈련과정에 따라 본인부담이 0~55% 있어요.",
+      src: "고용노동부 · 국민내일배움카드 운영규정(2026.5.11 시행)",
+      note: a.status === "worker" ? "대규모기업에 다니면서 만 45세 미만이고 월 임금 300만원 이상이면 제외될 수 있어요." : ""
+    });
+  }
+
+  /* 7. 청년미래적금 */
+  if (youth) {
+    out.push({
+      id: "future", cat: "save", e: "🌱", group: "growth",
+      name: "청년미래적금",
+      sub: "3년 만기 · 기여금 6~12%",
+      amount: "기여금 108만원",
+      amountNote: "3년 · 월 50만원 납입 시",
+      won: 1080000,
+      state: a.income === 0 ? "check" : "ok",
+      why: "매달 50만원까지 자유롭게 넣으면 정부가 납입액의 6%(우대형 12%)를 더해 줘요. 월 50만원씩 3년이면 기여금만 <b>108만원</b>, 이자소득은 비과세예요.",
+      cond: "만 19~34세(병역 이행 기간 최대 6년 차감) · 총급여 7,500만원 이하 또는 연매출 3억원 이하 소상공인 · 가구 중위소득 200% 이하",
+      how: "은행 앱에서 가입신청 → 심사 → 계좌개설. 2026년 1·2차 모집은 끝났고, 3차 모집은 2027년 1분기 예정이에요. 기존 청년도약계좌 가입자는 갈아타기가 가능해요.",
+      src: "금융위원회 · 서민금융진흥원 2026 청년미래적금",
+      note: a.income === 0 ? "소득이 확인되지 않으면 가입 심사에서 걸릴 수 있어요. 아르바이트 소득이라도 신고돼 있으면 유리해요." : "청년도약계좌와 중복 가입은 안 돼요."
+    });
+  }
+
+  /* 8. 청년 버팀목 전세자금대출 */
+  if (youth && a.housing === "jeonse" && a.income <= 450) {
+    out.push({
+      id: "jeonse", cat: "house", e: "🏦", group: "growth",
+      name: "청년 버팀목 전세대출",
+      sub: "최대 1억 5천만원 · 연 2.2~3.3%",
+      amount: "연 이자 약 200만원 절감",
+      amountNote: "1억 대출 가정",
+      won: 2000000,
+      state: a.income <= 320 ? "ok" : "check",
+      why: "전세보증금의 80%까지, 최대 1억 5,000만원을 연 2.2~3.3%로 빌려요. 시중 전세대출(연 4%대)과 비교하면 1억원에 연 <b>200만원 안팎</b> 이자를 아낄 수 있어요.",
+      cond: "만 19~34세 무주택 세대주(예비 세대주 포함) · 부부합산 연소득 5,000만원 이하 · 순자산 3억 4,500만원 이하 · 임차보증금 3억원 이하 · 전용 85㎡ 이하",
+      how: "잔금일 또는 전입일 중 빠른 날부터 3개월 안에 수탁은행(우리·국민·신한·하나 등)에서 신청해요. 계약서와 계약금 5% 이상 납부 증빙이 필요해요.",
+      src: "주택도시기금 청년전용 버팀목전세자금 상품안내(2026)",
+      note: a.income > 320 ? "연소득 5,000만원을 넘으면 대상에서 빠져요. 부부합산 기준이라 배우자 소득도 함께 봐요." : "만 25세 미만 단독세대주는 한도 1억 2,000만원, 전용 60㎡ 이하 조건이에요."
+    });
+  }
+
+  /* 9~11. 수급자·차상위 */
+  if (isWelfare) {
+    out.push({
+      id: "power", cat: "energy", e: "💡", group: "cash",
+      name: "전기요금 복지할인",
+      sub: "생계·의료급여 가구",
+      amount: "월 1만 6,000원",
+      amountNote: "감면",
+      won: 192000,
+      state: "ok",
+      why: "생계·의료급여 수급자는 매달 전기요금 1만 6,000원(여름철 2만원)까지, 주거·교육급여는 1만원, 차상위는 8,000원까지 깎여요. 1년이면 <b>19만원 안팎</b>이에요.",
+      cond: "기초생활수급자(생계·의료·주거·교육) · 차상위계층 · 장애인 · 다자녀·대가족·출산 가구 등",
+      how: "한전 고객센터(123) 또는 한전ON(online.kepco.co.kr), 주민센터·한전사업소에서 신청해요. 자격이 확인되면 다음 달부터 적용돼요.",
+      src: "한국전력 전기요금 복지할인(2026)",
+      note: "주거·교육급여 수급자는 월 1만원, 차상위계층은 월 8,000원이에요."
+    });
+    out.push({
+      id: "energy", cat: "energy", e: "🔥", group: "cash",
+      name: "에너지바우처",
+      sub: "1인 세대 29만 5,200원",
+      amount: "29만 5,200원",
+      amountNote: "1인 세대",
+      won: 295200,
+      state: "check",
+      why: "겨울 난방비·여름 전기요금으로 쓸 수 있는 이용권이에요. 1인 세대 <b>29만 5,200원</b>, 4인 이상은 70만 1,300원까지 나와요.",
+      cond: "기초생활수급자이면서 세대원이 노인·영유아·장애인·임산부·중증질환자·한부모·소년소녀가정·다자녀 중 하나에 해당해야 해요",
+      how: "주민센터 방문 또는 복지로 온라인 신청. 2026년 신청은 6월 15일~12월 31일이고, 사용 기간은 2026년 7월 1일~2027년 5월 31일이에요.",
+      src: "한국에너지공단 · 에너지바우처 2026",
+      note: "세대원 특성 기준을 못 채우면 받을 수 없어요. 해당된다면 12월 31일 전에 꼭 신청하세요."
+    });
+    out.push({
+      id: "mnuri", cat: "culture", e: "🎬", group: "cash",
+      name: "문화누리카드",
+      sub: "연 15만원 · 문화·여행·체육",
+      amount: "연 15만원",
+      amountNote: "카드 충전",
+      won: 150000,
+      state: "ok",
+      why: "영화·공연·전시·국내여행·체육시설에 쓸 수 있는 <b>연 15만원</b>이 카드로 들어와요. 청소년기(13~18세)와 60~64세는 1만원이 더 붙어요.",
+      cond: "6세 이상 기초생활수급자·차상위계층(2020년 12월 31일 이전 출생)",
+      how: "주민센터 또는 문화누리카드 누리집(mnuri.kr)·앱에서 신청. 2026년 발급은 11월 30일 마감, 사용은 12월 31일까지예요. 지난해 3만원 이상 썼다면 자동 충전돼요.",
+      src: "문화체육관광부 · 한국문화예술위원회 2026 문화누리카드",
+      note: "올해 발급이 끝났다면 카드에 남은 잔액부터 확인해 보세요. 12월 31일에 소멸돼요."
+    });
+  }
+
+  /* 12. 정신건강 심리상담 바우처 */
+  out.push({
+    id: "mind", cat: "mind", e: "🫧", group: "growth",
+    name: "정신건강 심리상담 바우처",
+    sub: "우울·불안 상담 8회",
+    amount: "8회",
+    amountNote: "최대 64만원 상당",
+    won: 640000,
+    state: "check",
+    why: "우울·불안이 있을 때 전문가 상담을 8회 받을 수 있어요. 1급 유형은 회당 8만원, 총 <b>64만원</b> 상당이고 소득에 따라 본인부담이 0~50%로 나뉘어요.",
+    cond: "정신건강복지센터·대학상담센터 의뢰서, 정신건강의학과 소견서, 또는 건강검진 우울증 선별검사(PHQ-9) 10점 이상 중 하나",
+    how: "주민센터 방문 또는 복지로 온라인 신청(만 19세 이상 본인). 바우처 생성일로부터 120일 안에 8회를 쓰면 돼요.",
+    src: "보건복지부 2026년 정신건강 심리상담 바우처사업",
+    note: "나이·소득 기준은 없지만 의뢰서나 검사 결과가 있어야 해요. 가까운 정신건강복지센터에서 상담 후 의뢰서를 받을 수 있어요."
+  });
+
+  return out;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   화면 전환
+   ══════════════════════════════════════════════════════════════ */
+function show(id) {
+  document.querySelectorAll(".screen").forEach((s) => s.classList.remove("is-active"));
+  const el = document.getElementById(id);
+  el.classList.add("is-active");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  return el;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   퀴즈 렌더
+   ══════════════════════════════════════════════════════════════ */
+function renderQuestion() {
+  const q = QUESTIONS[state.step];
+  $("#qcount").textContent = `Q${state.step + 1} / ${QUESTIONS.length}`;
+  $("#bar").style.width = `${((state.step + 1) / QUESTIONS.length) * 100}%`;
+  $("#qtitle").textContent = q.title;
+  $("#qhint").textContent = q.hint || "";
+
+  const host = $("#opts");
+  host.innerHTML = "";
+  q.opts.forEach((o) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "opt" + (state.a[q.id] === o.v ? " sel" : "");
+    b.innerHTML = `
+      <span class="e">${o.e}</span>
+      <span class="tx"><b>${o.label}</b>${o.desc ? `<small>${o.desc}</small>` : ""}</span>
+      <span class="chk"><span>✓</span></span>`;
+    b.addEventListener("click", () => pick(q.id, o.v, b));
+    host.appendChild(b);
+  });
+}
+
+let picking = false;
+function pick(id, value, btn) {
+  if (picking) return;
+  picking = true;
+  state.a[id] = value;
+  document.querySelectorAll(".opt").forEach((x) => x.classList.remove("sel"));
+  btn.classList.add("sel");
+
+  setTimeout(() => {
+    picking = false;
+    if (id === "rent") {
+      // 월세를 안 낸다고 답하면 주거형태를 자동 보정
+      if (value === 0 && state.a.housing === "monthly") state.a.housing = "jeonse";
+      if (value > 0 && (state.a.housing === "jeonse" || state.a.housing === "parents")) state.a.housing = "monthly";
+    }
+    if (state.step < QUESTIONS.length - 1) {
+      state.step += 1;
+      renderQuestion();
+    } else {
+      finish();
+    }
+  }, 170);
+}
+
+function finish() {
+  const el = show("s-loading");
+  el.classList.add("is-active");
+  setTimeout(() => {
+    state.results = diagnose(state.a);
+    renderResult();
+    show("s-result");
+  }, 850);
+}
+
+/* ══════════════════════════════════════════════════════════════
+   결과 렌더
+   ══════════════════════════════════════════════════════════════ */
+const AGE_LABEL = { 19: "만 19~24세", 25: "만 25~29세", 30: "만 30~34세", 35: "만 35~39세", 40: "만 40세 이상" };
+const HOUSE_LABEL = { monthly: "월세", jeonse: "전세", parents: "부모님 집", dorm: "기숙사·고시원" };
+
+function countUp(el, target) {
+  const dur = 700;
+  const t0 = performance.now();
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce) { el.textContent = fmt(target); return; }
+  (function step(t) {
+    const p = Math.min(1, (t - t0) / dur);
+    const e = 1 - Math.pow(1 - p, 3);
+    el.textContent = fmt(target * e);
+    if (p < 1) requestAnimationFrame(step);
+  })(t0);
+}
+
+function cardHTML(c) {
+  const stateTag = c.state === "ok"
+    ? `<span class="tag-ok">지금 조건에 맞아요</span>`
+    : `<span class="tag-check">조건 확인 필요</span>`;
+  return `
+  <details class="bcard c-${c.cat}">
+    <summary>
+      <span class="bi">${c.e}</span>
+      <span class="bm"><b>${c.name}</b><small>${c.sub}</small></span>
+      <span class="bv"><b>${c.amount}</b><i>${c.amountNote || ""}</i></span>
+      <span class="arw">▾</span>
+    </summary>
+    <div class="bdetail">
+      <div class="state-row">${stateTag}</div>
+      <p>${c.why}</p>
+      <p><span class="k">자격</span>${c.cond}</p>
+      <p><span class="k">신청</span>${c.how}</p>
+      ${c.note ? `<p><span class="k">참고</span>${c.note}</p>` : ""}
+      <p class="src">출처 · ${c.src}</p>
+    </div>
+  </details>`;
+}
+
+function renderResult() {
+  const rs = state.results || [];
+  const cashOk = rs.filter((c) => c.group === "cash" && c.state === "ok").sort((a, b) => b.won - a.won);
+  const cashCheck = rs.filter((c) => c.group === "cash" && c.state === "check").sort((a, b) => b.won - a.won);
+  const growth = rs.filter((c) => c.group === "growth").sort((a, b) => b.won - a.won);
+
+  const totalOk = cashOk.reduce((s, c) => s + c.won, 0);
+  const totalAll = totalOk + cashCheck.reduce((s, c) => s + c.won, 0);
+
+  const youth = state.a.age <= 34;
+  $("#res-title").innerHTML = youth
+    ? "지금 조건에서 챙길 수 있는 혜택이에요"
+    : "지금 조건에서 챙길 수 있는 혜택이에요<small>청년 지원금은 만 34세까지예요. 성인 대상 제도만 담았어요.</small>";
+
+  countUp($("#res-won"), totalOk);
+
+  const sub = [];
+  if (cashOk.length) sub.push(`지금 조건으로 <b>${cashOk.length}개</b>를 신청할 수 있어요.`);
+  if (cashCheck.length) sub.push(`조건을 확인하면 최대 <b>${fmt(totalAll)}원</b>까지 늘어나요.`);
+  if (!cashOk.length && !cashCheck.length) sub.push("현금성 혜택은 적지만, 아래 준비형 혜택을 보세요.");
+  $("#res-sub").innerHTML = sub.join(" ");
+
+  const rentTag = state.a.housing === "monthly" && state.a.rent > 0
+    ? `월세 ${state.a.rent === 80 ? "70만원 이상" : state.a.rent < 30 ? "30만원 미만" : `${state.a.rent - 10}~${state.a.rent + 10}만원`}`
+    : HOUSE_LABEL[state.a.housing];
+
+  $("#res-tags").innerHTML = [
+    AGE_LABEL[state.a.age],
+    rentTag,
+    `총 ${rs.length}개 제도`
+  ].map((t) => `<span>${t}</span>`).join("");
+
+  const sections = [];
+  if (cashOk.length) {
+    sections.push(`<section class="sec"><div class="sec-h"><h3>바로 신청할 수 있어요</h3><em>${cashOk.length}개</em><span class="ln"></span></div>${cashOk.map(cardHTML).join("")}</section>`);
+  }
+  if (cashCheck.length) {
+    sections.push(`<section class="sec"><div class="sec-h"><h3>조건만 맞으면 더 받아요</h3><em>${cashCheck.length}개</em><span class="ln"></span></div>${cashCheck.map(cardHTML).join("")}</section>`);
+  }
+  if (growth.length) {
+    sections.push(`<section class="sec"><div class="sec-h"><h3>준비해 두면 커지는 혜택</h3><em>${growth.length}개</em><span class="ln"></span></div>${growth.map(cardHTML).join("")}</section>`);
+  }
+  $("#res-main").innerHTML = sections.join("");
+  $("#res-check").innerHTML = "";
+  $("#res-growth").innerHTML = "";
+
+  renderItems();
+}
+
+/* ══════════════════════════════════════════════════════════════
+   절약 아이템
+   ══════════════════════════════════════════════════════════════ */
+const ITEMS = [
+  { key: "cooker", e: "🍲", name: "미니 멀티쿠커", desc: "1인분 조리로 배달·외식 줄이기" },
+  { key: "dryer", e: "🧺", name: "접이식 빨래건조대", desc: "보일러 건조 대신 자연건조" },
+  { key: "dehumidifier", e: "💧", name: "미니 제습기", desc: "겨울 결로·곰팡이 예방" },
+  { key: "weatherstrip", e: "🚪", name: "문풍지·단열시트", desc: "새는 바람 막아 난방비 절약" }
+];
+
+function renderItems() {
+  const host = $("#items");
+  host.innerHTML = ITEMS.map((it) => {
+    const href = (CONFIG.luckyItems && CONFIG.luckyItems[it.key]) || CONFIG.luckyItemDefault;
+    return `<a class="item" href="${href}" target="_blank" rel="noopener sponsored">
+      <span class="e">${it.e}</span>
+      <b>${it.name}</b>
+      <small>${it.desc}</small>
+      <span class="go">보러가기 →</span>
+    </a>`;
+  }).join("");
+
+  const disc = $("#disclosure");
+  if (CONFIG.affiliate.enabled) {
+    disc.textContent = CONFIG.affiliate.disclosure;
+    disc.style.display = "";
+  } else {
+    disc.textContent = "지금은 제휴 링크가 아닌 참고 링크로 연결돼요.";
+    disc.style.display = "";
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   공유
+   ══════════════════════════════════════════════════════════════ */
+function shareText() {
+  const rs = state.results || [];
+  const top = rs.filter((c) => c.group === "cash" && c.state === "ok").sort((a, b) => b.won - a.won).slice(0, 3);
+  const total = top.reduce((s, c) => s + c.won, 0);
+  const lines = [
+    "🧾 2026 내 지원금 30초 진단",
+    "",
+    `1년 최대 ${fmt(total)}원`,
+    ...top.map((c) => `· ${c.name} — ${c.amount}`),
+    "",
+    "나도 30초 진단 👉 https://dandankong.github.io/benefit/"
+  ];
+  return lines.join("\n");
+}
+
+async function copyText(txt) {
+  try {
+    await navigator.clipboard.writeText(txt);
+    return true;
+  } catch (e) {
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = txt;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand("copy");
+      ta.remove();
+      return ok;
+    } catch (err) { return false; }
+  }
+}
+
+let toastTimer;
+function toast(msg) {
+  const t = $("#toast");
+  t.textContent = msg;
+  t.classList.add("on");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("on"), 2400);
+}
+
+/* ══════════════════════════════════════════════════════════════
+   이벤트
+   ══════════════════════════════════════════════════════════════ */
+$("#btn-start").addEventListener("click", () => {
+  state.step = 0;
+  state.a = {};
+  renderQuestion();
+  show("s-quiz");
+});
+
+$("#btn-back").addEventListener("click", () => {
+  if (state.step > 0) {
+    state.step -= 1;
+    renderQuestion();
+  } else {
+    show("s-intro");
+  }
+});
+
+$("#btn-again").addEventListener("click", () => {
+  state.step = 0;
+  state.a = {};
+  renderQuestion();
+  show("s-quiz");
+});
+
+$("#btn-share").addEventListener("click", async () => {
+  const data = {
+    title: "2026 청년·자취생 지원금 30초 자가진단",
+    text: shareText().replace("\n\n나도 30초 진단 👉 https://dandankong.github.io/benefit/", ""),
+    url: "https://dandankong.github.io/benefit/"
+  };
+  if (navigator.share) {
+    try { await navigator.share(data); return; }
+    catch (e) { if (e && e.name === "AbortError") return; }
+  }
+  const ok = await copyText(shareText());
+  toast(ok ? "결과를 복사했어요. 붙여넣기 해 주세요" : "복사가 안 됐어요. 길게 눌러 복사해 주세요");
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") show("s-intro");
+});
+
+/* CONFIG 링크 반영 */
+(function applyConfig() {
+  const links = document.querySelectorAll(".links a");
+  if (links[0]) links[0].href = CONFIG.youtubeSupport;
+  if (links[1]) links[1].href = CONFIG.youtubeRecipe;
+  if (links[2]) links[2].href = CONFIG.blog;
+})();
+</script>
+</body>
+</html>
