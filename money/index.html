@@ -607,14 +607,14 @@
   var SEED = [
     {id:"s1", date:"2026-12-01", type:"income",  name:"엠도씨 원고료",          cat:"원고료",     amount:19340, done:true},
     {id:"s2", date:"2026-12-07", type:"income",  name:"레뷰 환급",              cat:"환급",       amount:19340, done:true},
-    {id:"s8", date:"2026-12-15", type:"income",  name:"레뷰 2차 정산",          cat:"환급",       amount:16000, done:false},
+    {id:"s8", date:"2026-12-15", type:"income",  name:"레뷰 2차 정산",          cat:"환급",       amount:14980, done:true},
     {id:"s3", date:"2026-12-09", type:"income",  name:"포포몬",                cat:"원고료",     amount:19340, done:false},
     {id:"s4", date:"2026-12-09", type:"income",  name:"리뷰플레이스",           cat:"원고료",     amount:9670,  done:false},
     {id:"s5", date:"2026-12-12", type:"income",  name:"애드포스트",             cat:"애드포스트", amount:17300, done:false},
     {id:"s6", date:"2026-12-21", type:"income",  name:"서울오빠",              cat:"캐시백",     amount:10057, done:false},
     {id:"s7", date:"2026-12-01", type:"expense", name:"진우린 한끼지기 주문",     cat:"식비·체험",  amount:6000}
   ];
-  var LATE_SEED = ["s8"];  // 12/15 레뷰 2차 16,000원(12/04 재신청) — 나중에 추가된 확정 정산
+  var LATE_SEED = ["s8"];  // 12/15 레뷰 2차 16,000원 신청 → 실수령 14,980원(12/15 입금 완료)
   var CATS = {
     income:  [{k:"원고료",e:"📝"},{k:"환급",e:"↩️"},{k:"애드포스트",e:"📰"},{k:"캐시백",e:"💳"},{k:"기타수입",e:"✨"}],
     expense: [{k:"식비·체험",e:"🍽️"},{k:"생활",e:"🧺"},{k:"교통",e:"🚌"},{k:"쇼핑",e:"🛍️"},{k:"기타지출",e:"📦"}]
@@ -638,8 +638,13 @@
         for (var i=0;i<list.length;i++){ if (list[i] && list[i].id === s.id){ found = true; break; } }
         if (!found) list.push({id:s.id, date:s.date, type:s.type, name:s.name, cat:s.cat, amount:s.amount, done:!!s.done});
       });
-      // 2026-12-04 레뷰 2차 재신청(6,000 → 16,000원): 저장된 옛 금액을 고쳐 준다
-      list.forEach(function(e){ if (e && e.id === "s8" && Number(e.amount) === 6000) e.amount = 16000; });
+      // 2026-12-15 레뷰 2차 입금 완료: 신청 16,000원(옛 6,000원) → 실수령 14,980원으로 고치고 입금 완료로 표시
+      list.forEach(function(e){
+        if (!e || e.id !== "s8") return;
+        if (Number(e.amount) !== 14980) e.amount = 14980;
+        e.done = true;
+        e.date = "2026-12-15";
+      });
       // 2026-12-07 레뷰 원고료 실수령(20,000원 신청 → 3.3% 공제 19,340원 · 12/07 입금): 저장된 값을 고쳐 준다
       list.forEach(function(e){
         if (!e || e.id !== "s2") return;
