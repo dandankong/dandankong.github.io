@@ -671,12 +671,14 @@
       var p = JSON.parse(raw);
       if (!p || !Array.isArray(p.entries)) return seedList();
       var list = p.entries;
-      var ver = Number(p.v) || 1;
-      if (ver < SEED_VERSION){
-        // 12월 정산 현황(124,048원)에 맞춰 한 번만 맞춘다 — 이후 슬아님이 고친 값은 그대로 둔다
-        for (var i=0;i<SYNC.length;i++) syncOne(list, SYNC[i]);
-        try { localStorage.setItem(LS_KEY, JSON.stringify({v:SEED_VERSION, entries:list})); } catch(e){}
-      }
+      try {
+        var ver = Number(p.v) || 1;
+        if (ver < SEED_VERSION){
+          // 12월 정산 현황(124,048원)에 맞춰 한 번만 맞춘다 — 이후 슬아님이 고친 값은 그대로 둔다
+          for (var i=0;i<SYNC.length;i++) syncOne(list, SYNC[i]);
+          try { localStorage.setItem(LS_KEY, JSON.stringify({v:SEED_VERSION, entries:list})); } catch(e){}
+        }
+      } catch(e){ /* 맞추다 문제가 생기면 저장된 목록을 그대로 보여 준다(내역을 잃지 않게) */ }
       return list;
     } catch(e){ return seedList(); }
   }

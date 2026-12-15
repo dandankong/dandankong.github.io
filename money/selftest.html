@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>가계부 마이그레이션 자체 점검</title>
+<meta name="robots" content="noindex, nofollow">
+<style>body{font-family:sans-serif;padding:24px;line-height:1.7}</style>
+</head>
+<body>
+<p id="msg">옛 저장 데이터를 심는 중…</p>
+<script>
+// 옛 판(v1)으로 저장돼 있던 상태를 그대로 심는다 — 자체 점검용 임시 페이지
+var OLD = {v:1, entries:[
+  {id:"s1", date:"2026-12-01", type:"income",  name:"엠도씨 원고료",       cat:"원고료",     amount:19340, done:true},
+  {id:"s2", date:"2026-12-07", type:"income",  name:"레뷰 환급",           cat:"환급",       amount:19340, done:true},
+  {id:"s8", date:"2026-12-15", type:"income",  name:"레뷰 2차 정산",        cat:"환급",       amount:14980, done:true},
+  {id:"s3", date:"2026-12-09", type:"income",  name:"포포몬",             cat:"원고료",     amount:19340, done:false},
+  {id:"s4", date:"2026-12-09", type:"income",  name:"리뷰플레이스",         cat:"원고료",     amount:9670,  done:false},
+  {id:"s5", date:"2026-12-12", type:"income",  name:"애드포스트",           cat:"애드포스트", amount:17300, done:false},
+  {id:"s6", date:"2026-12-21", type:"income",  name:"서울오빠",            cat:"캐시백",     amount:10057, done:false},
+  {id:"s7", date:"2026-12-01", type:"expense", name:"진우린 한끼지기 주문",   cat:"식비·체험",  amount:6000},
+  {id:"utest1", date:"2026-12-13", type:"expense", name:"직접 추가한 커피",  cat:"식비·체험",  amount:4500}
+]};
+try{
+  localStorage.setItem("ddk-money-v1", JSON.stringify(OLD));
+  document.getElementById("msg").textContent = "옛 데이터(직접 추가 1건 포함)를 심었어요. 잠시 뒤 가계부로 이동합니다.";
+}catch(e){ document.getElementById("msg").textContent = "저장 실패: " + e; }
+setTimeout(function(){ location.replace("./"); }, 1200);
+</script>
+</body>
+</html>
