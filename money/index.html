@@ -441,18 +441,18 @@
 
   <section class="hero">
     <div class="hero-top">
-      <span class="kicker" id="heroKicker">💰 12월 수입 7건</span>
-      <span class="kicker2" id="heroChip">예정 5건</span>
+      <span class="kicker" id="heroKicker">💰 12월 수입 8건</span>
+      <span class="kicker2" id="heroChip">예정 3건</span>
     </div>
     <div class="hero-cat"><img src="../assets/office-cute-cat.webp" alt=""></div>
     <p class="hero-label">순수익</p>
     <div class="hero-net" id="heroNet">
-      <span class="sign">+</span><b id="netNum">105,047</b><i>원</i>
+      <span class="sign">+</span><b id="netNum">118,048</b><i>원</i>
     </div>
     <div class="split">
       <div>
         <span>수입 <em>예정 포함</em></span>
-        <b><span class="num" id="incNum">111,047</span><i>원</i></b>
+        <b><span class="num" id="incNum">124,048</span><i>원</i></b>
       </div>
       <div class="exp">
         <span>지출</span>
@@ -460,10 +460,10 @@
       </div>
     </div>
     <div class="hero-bar">
-      <div class="barline"><i id="barFill" style="width:35%"></i></div>
+      <div class="barline"><i id="barFill" style="width:73%"></i></div>
       <div class="bar-legend">
-        <span>입금 완료 <b id="doneNum">38,680원</b></span>
-        <span>예정 <b id="planNum">72,367원</b></span>
+        <span>입금 완료 <b id="doneNum">90,300원</b></span>
+        <span>예정 <b id="planNum">33,748원</b></span>
       </div>
     </div>
   </section>
@@ -604,17 +604,57 @@
 
   /* ── 데이터 ─────────────────────────────── */
   var LS_KEY = "ddk-money-v1";
+  var SEED_VERSION = 2;               // 저장된 목록을 한 번 맞춰 준 뒤 이 값으로 올려 둔다
   var SEED = [
     {id:"s1", date:"2026-12-01", type:"income",  name:"엠도씨 원고료",          cat:"원고료",     amount:19340, done:true},
     {id:"s2", date:"2026-12-07", type:"income",  name:"레뷰 환급",              cat:"환급",       amount:19340, done:true},
+    {id:"s3", date:"2026-12-09", type:"income",  name:"포포몬",                cat:"원고료",     amount:19340, done:true},
+    {id:"s9", date:"2026-12-11", type:"income",  name:"아싸뷰",                cat:"환급",       amount:4351,  done:false},
+    {id:"s5", date:"2026-12-12", type:"income",  name:"애드포스트",             cat:"애드포스트", amount:17300, done:true},
     {id:"s8", date:"2026-12-15", type:"income",  name:"레뷰 2차 정산",          cat:"환급",       amount:14980, done:true},
-    {id:"s3", date:"2026-12-09", type:"income",  name:"포포몬",                cat:"원고료",     amount:19340, done:false},
-    {id:"s4", date:"2026-12-09", type:"income",  name:"리뷰플레이스",           cat:"원고료",     amount:9670,  done:false},
-    {id:"s5", date:"2026-12-12", type:"income",  name:"애드포스트",             cat:"애드포스트", amount:17300, done:false},
+    {id:"s4", date:"2026-12-16", type:"income",  name:"리뷰플레이스",           cat:"원고료",     amount:19340, done:false},
     {id:"s6", date:"2026-12-21", type:"income",  name:"서울오빠",              cat:"캐시백",     amount:10057, done:false},
     {id:"s7", date:"2026-12-01", type:"expense", name:"진우린 한끼지기 주문",     cat:"식비·체험",  amount:6000}
   ];
-  var LATE_SEED = ["s8"];  // 12/15 레뷰 2차 16,000원 신청 → 실수령 14,980원(12/15 입금 완료)
+  // 입금 완료 90,300원(엠도씨 19,340 · 레뷰 1차 19,340 · 포포몬 19,340 · 애드포스트 17,300 · 레뷰 2차 14,980)
+  // 예정 33,748원(리뷰플레이스 19,340 · 서울오빠 10,057 · 아싸뷰 4,351) → 총 수입 124,048원 · 지출 6,000원
+  function seedList(){
+    return SEED.map(function(s){
+      return {id:s.id, date:s.date, type:s.type, name:s.name, cat:s.cat, amount:s.amount, done:!!s.done};
+    });
+  }
+  function seedOf(id){
+    for (var i=0;i<SEED.length;i++) if (SEED[i].id === id) return SEED[i];
+    return null;
+  }
+  // 이미 이 폰에 저장된 목록도 12월 정산 현황과 어긋나지 않게 맞춰 준다.
+  // 손대는 것은 아래 정산 항목(id)뿐이고, 슬아님이 직접 추가·수정한 다른 내역은 그대로 둔다.
+  var SYNC = [
+    {id:"s2", v:{date:"2026-12-07", type:"income", amount:19340, done:true}},   // 레뷰 1차 실수령
+    {id:"s3", v:{date:"2026-12-09", type:"income", amount:19340, done:true}},   // 포포몬 입금 완료
+    {id:"s5", v:{date:"2026-12-12", type:"income", amount:17300, done:true}},   // 애드포스트 입금 완료
+    {id:"s8", v:{date:"2026-12-15", type:"income", amount:14980, done:true}, add:true},  // 레뷰 2차
+    {id:"s4", v:{date:"2026-12-16", type:"income", amount:19340, done:false}},  // 리뷰플레이스 2만 원 재신청분
+    {id:"s9", v:{}, add:true}                                                   // 아싸뷰 신규
+  ];
+  function syncOne(list, rule){
+    var hit = null;
+    for (var i=0;i<list.length;i++){ if (list[i] && list[i].id === rule.id){ hit = list[i]; break; } }
+    if (!hit){
+      if (!rule.add) return;                 // 지운 내역은 되살리지 않는다
+      var s = seedOf(rule.id);
+      if (!s) return;
+      hit = {id:s.id, date:s.date, type:s.type, name:s.name, cat:s.cat, amount:s.amount, done:!!s.done};
+      list.push(hit);
+    }
+    var p = rule.v || {};
+    for (var k in p){
+      if (!Object.prototype.hasOwnProperty.call(p, k)) continue;
+      if (k === "amount"){ if (Number(hit.amount) !== p[k]) hit.amount = p[k]; }
+      else if (k === "done"){ if (!!hit.done !== p[k]) hit.done = p[k]; }
+      else if (hit[k] !== p[k]){ hit[k] = p[k]; }
+    }
+  }
   var CATS = {
     income:  [{k:"원고료",e:"📝"},{k:"환급",e:"↩️"},{k:"애드포스트",e:"📰"},{k:"캐시백",e:"💳"},{k:"기타수입",e:"✨"}],
     expense: [{k:"식비·체험",e:"🍽️"},{k:"생활",e:"🧺"},{k:"교통",e:"🚌"},{k:"쇼핑",e:"🛍️"},{k:"기타지출",e:"📦"}]
@@ -627,36 +667,21 @@
   function load(){
     try {
       var raw = localStorage.getItem(LS_KEY);
-      if (!raw) return SEED.slice();
+      if (!raw) return seedList();
       var p = JSON.parse(raw);
-      if (!p || !Array.isArray(p.entries)) return SEED.slice();
+      if (!p || !Array.isArray(p.entries)) return seedList();
       var list = p.entries;
-      // 페이지 배포 뒤에 추가된 정산(s8 · 12/15 레뷰 2차)은 저장된 목록에도 한 번만 더해 준다
-      SEED.forEach(function(s){
-        if (LATE_SEED.indexOf(s.id) < 0) return;
-        var found = false;
-        for (var i=0;i<list.length;i++){ if (list[i] && list[i].id === s.id){ found = true; break; } }
-        if (!found) list.push({id:s.id, date:s.date, type:s.type, name:s.name, cat:s.cat, amount:s.amount, done:!!s.done});
-      });
-      // 2026-12-15 레뷰 2차 입금 완료: 신청 16,000원(옛 6,000원) → 실수령 14,980원으로 고치고 입금 완료로 표시
-      list.forEach(function(e){
-        if (!e || e.id !== "s8") return;
-        if (Number(e.amount) !== 14980) e.amount = 14980;
-        e.done = true;
-        e.date = "2026-12-15";
-      });
-      // 2026-12-07 레뷰 원고료 실수령(20,000원 신청 → 3.3% 공제 19,340원 · 12/07 입금): 저장된 값을 고쳐 준다
-      list.forEach(function(e){
-        if (!e || e.id !== "s2") return;
-        if (Number(e.amount) !== 19340) e.amount = 19340;
-        e.done = true;
-        e.date = "2026-12-07";
-      });
+      var ver = Number(p.v) || 1;
+      if (ver < SEED_VERSION){
+        // 12월 정산 현황(124,048원)에 맞춰 한 번만 맞춘다 — 이후 슬아님이 고친 값은 그대로 둔다
+        for (var i=0;i<SYNC.length;i++) syncOne(list, SYNC[i]);
+        try { localStorage.setItem(LS_KEY, JSON.stringify({v:SEED_VERSION, entries:list})); } catch(e){}
+      }
       return list;
-    } catch(e){ return SEED.slice(); }
+    } catch(e){ return seedList(); }
   }
   function save(){
-    try { localStorage.setItem(LS_KEY, JSON.stringify({v:1, entries:entries})); }
+    try { localStorage.setItem(LS_KEY, JSON.stringify({v:SEED_VERSION, entries:entries})); }
     catch(e){ toast("이 브라우저에는 저장할 수 없어요"); }
   }
   var entries = load();
@@ -969,7 +994,7 @@
   document.getElementById("fab").addEventListener("click", function(){ openSheet(null); });
   document.getElementById("resetBtn").addEventListener("click", function(){
     if (!window.confirm("가계부를 처음 내장된 12월 데이터로 되돌릴까요?\n직접 추가한 내역은 사라져요.")) return;
-    entries = SEED.slice(); save(); render(); toast("처음 데이터로 되돌렸어요");
+    entries = seedList(); save(); render(); toast("처음 데이터로 되돌렸어요");
   });
 
   /* ── 토스트 ─────────────────────────────── */
