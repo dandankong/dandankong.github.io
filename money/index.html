@@ -447,12 +447,12 @@
     <div class="hero-cat"><img src="../assets/office-cute-cat.webp" alt=""></div>
     <p class="hero-label">순수익</p>
     <div class="hero-net" id="heroNet">
-      <span class="sign">+</span><b id="netNum">127,718</b><i>원</i>
+      <span class="sign">+</span><b id="netNum">137,388</b><i>원</i>
     </div>
     <div class="split">
       <div>
         <span>수입 <em>예정 포함</em></span>
-        <b><span class="num" id="incNum">133,718</span><i>원</i></b>
+        <b><span class="num" id="incNum">143,388</span><i>원</i></b>
       </div>
       <div class="exp">
         <span>지출</span>
@@ -460,10 +460,10 @@
       </div>
     </div>
     <div class="hero-bar">
-      <div class="barline"><i id="barFill" style="width:88%"></i></div>
+      <div class="barline"><i id="barFill" style="width:76%"></i></div>
       <div class="bar-legend">
         <span>입금 완료 <b id="doneNum">109,640원</b></span>
-        <span>예정 <b id="planNum">24,078원</b></span>
+        <span>예정 <b id="planNum">33,748원</b></span>
       </div>
     </div>
   </section>
@@ -604,7 +604,7 @@
 
   /* ── 데이터 ─────────────────────────────── */
   var LS_KEY = "ddk-money-v1";
-  var SEED_VERSION = 4;               // v4: 12/23 리뷰플레이스 2차 9,670원 입금 예정 반영 — 저장된 목록을 한 번 맞춰 준 뒤 이 값으로 올려 둔다
+  var SEED_VERSION = 5;               // v5: 레뷰 3차 출금 10,000원 → 9,670원 12월 입금 예정 반영 — 저장된 목록을 한 번 맞춰 준 뒤 이 값으로 올려 둔다
   var SEED = [
     {id:"s1", date:"2026-12-01", type:"income",  name:"엠도씨 원고료",          cat:"원고료",     amount:19340, done:true},
     {id:"s2", date:"2026-12-07", type:"income",  name:"레뷰 환급",              cat:"환급",       amount:19340, done:true},
@@ -614,14 +614,17 @@
     {id:"s8", date:"2026-12-15", type:"income",  name:"레뷰 2차 정산",          cat:"환급",       amount:14980, done:true},
     {id:"s4", date:"2026-12-16", type:"income",  name:"리뷰플레이스",           cat:"원고료",     amount:19340, done:true},
     {id:"s10",date:"2026-12-23", type:"income",  name:"리뷰플레이스 2차 정산 (10,000P)", cat:"원고료", amount:9670, done:false},
+    {id:"s11",date:"2026-12-31", type:"income",  name:"레뷰 3차 예정",          cat:"환급",       amount:9670, done:false, dlabel:"12월 예정"},
     {id:"s6", date:"2026-12-21", type:"income",  name:"서울오빠",              cat:"캐시백",     amount:10057, done:false},
     {id:"s7", date:"2026-12-01", type:"expense", name:"진우린 한끼지기 주문",     cat:"식비·체험",  amount:6000}
   ];
   // 입금 완료 109,640원(엠도씨 19,340 · 레뷰 1차 19,340 · 포포몬 19,340 · 애드포스트 17,300 · 레뷰 2차 14,980 · 리뷰플레이스 19,340)
-  // 예정 24,078원(서울오빠 12/21 10,057 · 아싸뷰 4,351 · 리뷰플레이스 2차 12/23 9,670) → 총 수입 133,718원 · 지출 6,000원 · 순수익 127,718원
+  // 예정 33,748원(서울오빠 12/21 10,057 · 아싸뷰 4,351 · 리뷰플레이스 2차 12/23 9,670 · 레뷰 3차 12월 예정 9,670) → 총 수입 143,388원 · 지출 6,000원 · 순수익 137,388원
   function seedList(){
     return SEED.map(function(s){
-      return {id:s.id, date:s.date, type:s.type, name:s.name, cat:s.cat, amount:s.amount, done:!!s.done};
+      var o = {id:s.id, date:s.date, type:s.type, name:s.name, cat:s.cat, amount:s.amount, done:!!s.done};
+      if (s.dlabel) o.dlabel = s.dlabel;
+      return o;
     });
   }
   function seedOf(id){
@@ -637,7 +640,8 @@
     {id:"s8", v:{date:"2026-12-15", type:"income", amount:14980, done:true}, add:true},  // 레뷰 2차
     {id:"s4", v:{date:"2026-12-16", type:"income", amount:19340, done:true}},   // 리뷰플레이스 2만 원 재신청분 입금 완료(12/16)
     {id:"s9", v:{}, add:true},                                                   // 아싸뷰 신규
-    {id:"s10", v:{}, add:true}                                                   // 리뷰플레이스 2차 12/23 9,670원 신규
+    {id:"s10", v:{}, add:true},                                                  // 리뷰플레이스 2차 12/23 9,670원 신규
+    {id:"s11", v:{}, add:true}                                                   // 레뷰 3차 10,000원 출금 → 9,670원 12월 예정 신규
   ];
   function syncOne(list, rule){
     var hit = null;
@@ -647,6 +651,7 @@
       var s = seedOf(rule.id);
       if (!s) return;
       hit = {id:s.id, date:s.date, type:s.type, name:s.name, cat:s.cat, amount:s.amount, done:!!s.done};
+      if (s.dlabel) hit.dlabel = s.dlabel;
       list.push(hit);
     }
     var p = rule.v || {};
@@ -676,7 +681,7 @@
       try {
         var ver = Number(p.v) || 1;
         if (ver < SEED_VERSION){
-          // 12월 정산 현황(133,718원)에 맞춰 한 번만 맞춘다 — 이후 슬아님이 고친 값은 그대로 둔다
+          // 12월 정산 현황(143,388원)에 맞춰 한 번만 맞춘다 — 이후 슬아님이 고친 값은 그대로 둔다
           for (var i=0;i<SYNC.length;i++) syncOne(list, SYNC[i]);
           try { localStorage.setItem(LS_KEY, JSON.stringify({v:SEED_VERSION, entries:list})); } catch(e){}
         }
@@ -828,9 +833,10 @@
       else if (dayOut && !dayIn) daily = '<span class="dn out">−' + fmt(dayOut) + "</span>";
       else if (dayIn && dayOut) daily = '<span class="dn in">+' + fmt(dayIn) + '</span><span class="dn out">−' + fmt(dayOut) + "</span>";
 
+      var dl = byDate[d][0] && byDate[d][0].dlabel;
       html += '<div class="daygroup"><div class="daylab">'
-            + '<b>' + (dt.getMonth()+1) + "/" + dt.getDate() + '</b>'
-            + '<span>' + WD[dt.getDay()] + "요일</span><i></i>" + daily + "</div>";
+            + '<b>' + (dl || ((dt.getMonth()+1) + "/" + dt.getDate())) + '</b>'
+            + '<span>' + (dl ? "" : WD[dt.getDay()] + "요일") + '</span><i></i>' + daily + "</div>";
 
       byDate[d].forEach(function(e){
         var isIn = e.type === "income";
