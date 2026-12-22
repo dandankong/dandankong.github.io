@@ -1,7 +1,7 @@
 {
-  "name": "단단콩 비서실",
-  "short_name": "단단콩 비서실",
-  "description": "단단콩 AI 비서실 현황판 — 오늘 마감, 체험단, 스토어·수익, 공모전·협찬",
+  "name": "단단콩 주식회사",
+  "short_name": "단단콩 주식회사",
+  "description": "단단콩 주식회사 비서실 — CEO실·재무·정산팀·체험단·마케팅팀·콘텐츠·미디어팀·커머스·상품팀·디지털·IP팀·전략·공모전팀 7개 부서 현황판",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./",
@@ -11,9 +11,27 @@
   "background_color": "#FBF5EE",
   "theme_color": "#FBF5EE",
   "icons": [
-    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

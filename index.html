@@ -3,513 +3,546 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>단단콩 비서실</title>
+<title>단단콩 주식회사 | 비서실</title>
+<meta name="description" content="단단콩 주식회사 비서실 — CEO실·재무·정산팀·체험단·마케팅팀·콘텐츠·미디어팀·커머스·상품팀·디지털·IP팀·전략·공모전팀 7개 부서 현황판">
 <meta name="theme-color" content="#FBF5EE">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="단단콩 비서실">
+<meta name="apple-mobile-web-app-title" content="단단콩 주식회사">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-  :root{
-    --cream:#FBF5EE;
-    --card:#FFFFFF;
-    --ink:#2A241F;
-    --ink-2:#4A423A;
-    --sub:#948A7C;
-    --line:#EFE4D4;
-    --rose:#C4587D;
-    --rose-deep:#A8446A;
-    --peach:#F0A177;
-    --gold:#D9A441;
-    --green:#3E8F62;
-    --blue:#4A7FC0;
-    --violet:#7B6BC0;
-    --shadow-1:0 1px 2px rgba(150,120,95,.06), 0 10px 22px -14px rgba(150,110,95,.45);
-    --shadow-2:0 2px 4px rgba(150,120,95,.05), 0 14px 28px -16px rgba(150,110,95,.5);
-  }
-  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
-  html,body{margin:0;height:100%;}
-  body{
-    background:
-      radial-gradient(760px 420px at 88% -8%, #FFE9E1 0%, rgba(255,233,225,0) 62%),
-      radial-gradient(620px 380px at -12% 8%, #FFF3DD 0%, rgba(255,243,221,0) 60%),
-      radial-gradient(560px 380px at 50% 110%, #FBEFE4 0%, rgba(251,239,228,0) 60%),
-      var(--cream);
-    color:var(--ink);
-    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
-    -webkit-font-smoothing:antialiased;
-    text-rendering:optimizeLegibility;
-    overflow:hidden;
-  }
-  button{font-family:inherit;}
+:root{
+  --cream:#FBF5EE;
+  --card:#FFFFFF;
+  --ink:#2A241F;
+  --ink-2:#4A423A;
+  --sub:#948A7C;
+  --line:#EFE4D4;
+  --rose:#C4587D;
+  --rose-deep:#A8446A;
+  --peach:#F0A177;
+  --gold:#D9A441;
+  --green:#3E8F62;
+  --blue:#4A7FC0;
+  --violet:#7B6BC0;
+  --coral:#D2764B;
+  --shadow-1:0 1px 2px rgba(150,120,95,.06), 0 10px 22px -14px rgba(150,110,95,.45);
+  --shadow-2:0 2px 4px rgba(150,120,95,.05), 0 14px 28px -16px rgba(150,110,95,.5);
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+html,body{margin:0; height:100%;}
+body{
+  background:
+    radial-gradient(760px 420px at 88% -8%, #FFE9E1 0%, rgba(255,233,225,0) 62%),
+    radial-gradient(620px 380px at -12% 8%, #FFF3DD 0%, rgba(255,243,221,0) 60%),
+    radial-gradient(560px 380px at 50% 110%, #FBEFE4 0%, rgba(251,239,228,0) 60%),
+    var(--cream);
+  color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow:hidden;
+}
+button{font-family:inherit; color:inherit;}
+button, a{-webkit-tap-highlight-color:transparent;}
 
-  .app{
-    height:100dvh; max-width:480px; margin:0 auto;
-    display:flex; flex-direction:column;
-    padding:calc(10px + env(safe-area-inset-top)) 12px 0;
-    padding-bottom:calc(74px + env(safe-area-inset-bottom));
-    position:relative;
-  }
+/* ───────── 앱 껍데기 ───────── */
+.app{
+  height:100dvh; max-width:480px; margin:0 auto;
+  display:flex; flex-direction:column; position:relative;
+  padding:0 12px;
+}
 
-  /* ───────── 상단 바 ───────── */
-  .topbar{display:flex; align-items:center; gap:8px; height:34px; flex:0 0 auto;}
-  .logo{
-    width:28px; height:28px; border-radius:10px; flex:0 0 auto;
-    background:linear-gradient(150deg,#FFD9E4,#FFC7B6 70%,#FFE3B8);
-    color:#fff; font-size:13px; font-weight:900;
-    display:flex; align-items:center; justify-content:center;
-    box-shadow:0 4px 10px -3px rgba(214,124,140,.55), inset 0 1px 0 rgba(255,255,255,.75);
-    text-shadow:0 1px 1px rgba(170,80,100,.25);
-  }
-  .titles{display:flex; flex-direction:column; line-height:1.05; min-width:0;}
-  .titles h1{margin:0; font-size:15.5px; font-weight:900; letter-spacing:-.045em; color:#241E19; white-space:nowrap;}
-  .titles .sub{font-size:8.5px; font-weight:800; letter-spacing:.14em; color:#B6A493; margin-top:2px; white-space:nowrap;}
-  .jump{
-    margin-left:auto; flex:0 0 auto; display:inline-flex; align-items:center; gap:3px;
-    background:rgba(255,255,255,.80); border:1px solid rgba(255,255,255,.95);
-    border-radius:999px; padding:4px 8px;
-    font-size:9.2px; font-weight:800; color:#9E3054; letter-spacing:-.02em; white-space:nowrap;
-    text-decoration:none; box-shadow:0 2px 6px rgba(160,130,105,.12);
-    -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
-  }
-  .jump:active{transform:scale(.97);}
-  .live{
-    margin-left:6px; flex:0 0 auto; display:inline-flex; align-items:center; gap:4px;
-    background:rgba(255,255,255,.78); border:1px solid rgba(255,255,255,.9);
-    border-radius:999px; padding:4px 9px 4px 7px;
-    font-size:9.5px; font-weight:800; color:#6E6255; letter-spacing:.02em;
-    box-shadow:0 2px 6px rgba(160,130,105,.12);
-    -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
-  }
-  .live i{width:5px; height:5px; border-radius:50%; background:#3FA76F; box-shadow:0 0 0 3px rgba(63,167,111,.16); animation:pulse 2.4s ease-in-out infinite;}
-  @keyframes pulse{0%,100%{box-shadow:0 0 0 2px rgba(63,167,111,.18);}50%{box-shadow:0 0 0 4px rgba(63,167,111,.10);}}
+/* ───────── 상단 바 ───────── */
+.topbar{
+  flex:0 0 auto; display:flex; align-items:center; gap:8px;
+  padding-top:calc(10px + env(safe-area-inset-top)); min-height:calc(42px + env(safe-area-inset-top));
+}
+.logo{
+  width:30px; height:30px; border-radius:10px; flex:0 0 auto;
+  background:linear-gradient(150deg,#FFD9E4,#FFC7B6 70%,#FFE3B8);
+  font-size:15px; display:flex; align-items:center; justify-content:center;
+  box-shadow:0 4px 10px -3px rgba(214,124,140,.55), inset 0 1px 0 rgba(255,255,255,.75);
+}
+.titles{display:flex; flex-direction:column; line-height:1.05; min-width:0;}
+.titles h1{margin:0; font-size:16px; font-weight:900; letter-spacing:-.045em; color:#241E19; white-space:nowrap;}
+.titles .sub{font-size:8.2px; font-weight:800; letter-spacing:.14em; color:#B6A493; margin-top:3px; white-space:nowrap;}
+.live{
+  margin-left:auto; flex:0 0 auto; display:inline-flex; align-items:center; gap:4px;
+  background:rgba(255,255,255,.82); border:1px solid rgba(255,255,255,.95);
+  border-radius:999px; padding:4px 9px 4px 8px;
+  font-size:9px; font-weight:900; color:#5E7A62; letter-spacing:.06em;
+  box-shadow:0 2px 6px rgba(160,130,105,.12);
+  -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
+}
+.live i{width:6px; height:6px; border-radius:50%; background:#3FA76F; box-shadow:0 0 0 3px rgba(63,167,111,.16); animation:pulse 2.4s ease-in-out infinite;}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 2px rgba(63,167,111,.18);}50%{box-shadow:0 0 0 4px rgba(63,167,111,.10);}}
+.asof{
+  flex:0 0 auto; display:flex; align-items:center; gap:6px;
+  margin:3px 0 5px; font-size:9px; font-weight:800; color:#9C8F7E; letter-spacing:-.01em;
+}
+.asof .adot{width:5px; height:5px; border-radius:50%; background:#E08A9E;}
+.asof .dd{
+  display:inline-flex; align-items:center; gap:1px;
+  font-size:8.6px; font-weight:900; color:#A8446A;
+  background:rgba(255,255,255,.8); border-radius:99px; padding:2px 7px;
+  box-shadow:0 1px 3px rgba(160,120,100,.12);
+}
+.asof .dd b{font-size:9.4px; font-weight:900;}
+.asof .clk{margin-left:auto; font-size:8.6px; font-weight:900; color:#B0A292; font-feature-settings:"tnum";}
 
-  /* ───────── 히어로 (월 500 목표) ───────── */
-  .hero{
-    position:relative; margin-top:8px; flex:0 0 auto; height:184px;
-    border-radius:24px; overflow:hidden; cursor:pointer;
-    background:linear-gradient(135deg,#FFE9F1 0%,#FFDFD0 44%,#FFEFCB 100%);
-    border:1px solid rgba(255,255,255,.85);
-    box-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 12px 26px -14px rgba(203,112,132,.62), 0 3px 10px -4px rgba(190,140,110,.28);
-    isolation:isolate;
-  }
-  .hero:before{
-    content:""; position:absolute; right:-40px; top:-60px; width:240px; height:240px; border-radius:50%;
-    background:radial-gradient(circle,rgba(255,255,255,.75) 0%,rgba(255,255,255,0) 68%);
-  }
-  .hero:active{transform:scale(.995);}
-  .hero-photo{
-    position:absolute; right:13px; top:13px; width:110px; height:110px; z-index:1;
-    border-radius:24px; overflow:hidden; transform:rotate(-2.5deg);
-    border:3px solid rgba(255,255,255,.92);
-    box-shadow:0 10px 20px -9px rgba(170,95,95,.55), 0 2px 5px rgba(170,120,100,.18);
-  }
-  .hero-photo picture{display:block; width:100%; height:100%;}
-  .hero-photo img{width:100%; height:100%; object-fit:cover; object-position:50% 50%;}
-  .hero-photo:after{content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,220,205,.12));}
-  .hero-body{position:relative; z-index:2; padding:11px 0 0 13px; width:64%;}
-  .hero-row1{display:flex; align-items:center; gap:6px;}
-  .kicker{
-    display:inline-flex; align-items:center; gap:3px;
-    font-size:9.5px; font-weight:900; letter-spacing:-.01em; color:#8E3F60;
-    background:rgba(255,255,255,.72); border:1px solid rgba(255,255,255,.95);
-    padding:3px 7px; border-radius:999px;
-    -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
-    box-shadow:0 1px 3px rgba(170,110,110,.12);
-  }
-  .dday{
-    display:inline-flex; align-items:baseline; gap:1px;
-    font-size:10px; font-weight:900; color:#fff;
-    background:linear-gradient(135deg,#C4587D,#E38A6B);
-    padding:3px 8px; border-radius:999px; letter-spacing:-.02em;
-    box-shadow:0 3px 8px -2px rgba(196,88,125,.55);
-  }
-  .dday b{font-size:11.5px; font-weight:900;}
-  .goal{display:flex; align-items:baseline; gap:2px; margin-top:7px; color:#8C2F53; line-height:1;}
-  .goal .num{font-size:31px; font-weight:900; letter-spacing:-.055em; color:#7E2648; font-feature-settings:"tnum";}
-  .goal .won{font-size:13px; font-weight:900; margin-left:2px; color:#934264;}
-  .goal-sub{margin-top:4px; font-size:9.5px; font-weight:800; color:#9A6467; letter-spacing:-.02em;}
-  .goal-sub b{color:#B2405F;}
-  .bar{
-    position:relative; height:8px; border-radius:99px;
-    background:linear-gradient(90deg,#FBE3E4,#FCEBD8); overflow:hidden;
-    box-shadow:inset 0 1px 2px rgba(170,120,120,.18), 0 0 0 1px rgba(255,255,255,.75);
-  }
-  .bar:after{
-    content:""; position:absolute; inset:0; pointer-events:none;
-    background:repeating-linear-gradient(90deg,transparent 0,transparent calc(25% - 1px),rgba(255,255,255,.85) calc(25% - 1px),rgba(255,255,255,.85) 25%);
-    opacity:.85; border-radius:99px;
-  }
-  .bar .fill{
-    position:absolute; left:0; top:0; bottom:0; min-width:9px; border-radius:99px; z-index:1;
-    background:linear-gradient(90deg,#D2628A,#EE9A78 60%,#F2C05C);
-    box-shadow:0 0 8px rgba(226,138,120,.5);
-  }
-  .bar .fill:after{
-    content:""; position:absolute; inset:0; border-radius:99px;
-    background:linear-gradient(90deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.7) 50%,rgba(255,255,255,0) 100%);
-    background-size:60% 100%; background-repeat:no-repeat;
-    animation:shine 3.4s linear infinite;
-  }
-  @keyframes shine{0%{background-position:-60% 0;}100%{background-position:160% 0;}}
-  .bar-legend{display:flex; align-items:center; gap:6px; margin-top:5px; font-size:8.8px; font-weight:800; color:#9C6E70; letter-spacing:-.02em;}
-  .bar-legend b{color:#7E2648; font-weight:900;}
-  .bar-legend .pct{
-    font-size:8.8px; font-weight:900; color:#A8446A;
-    background:rgba(255,255,255,.78); border-radius:999px; padding:1.5px 6px;
-  }
-  .strip{display:flex; gap:4px; margin-top:8px; flex-wrap:nowrap;}
-  .strip span{
-    display:inline-flex; align-items:center; gap:2px; white-space:nowrap;
-    font-size:8.2px; font-weight:800; letter-spacing:-.04em; color:#7A6357;
-    background:rgba(255,255,255,.62); border:1px solid rgba(255,255,255,.9);
-    padding:3px 5px; border-radius:8px;
-    -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
-  }
-  .strip b{font-weight:900; color:#A8446A;}
+/* ───────── 페이지 스택 ───────── */
+.pages{flex:1 1 auto; min-height:0; position:relative;}
+.page{
+  position:absolute; inset:0; overflow-y:auto; -webkit-overflow-scrolling:touch;
+  padding:4px 1px calc(96px + env(safe-area-inset-bottom));
+  display:none; flex-direction:column;
+}
+.page.on{display:block;}
+.page-hd{display:flex; align-items:baseline; gap:8px; padding:2px 2px 8px;}
+.page-hd h2{margin:0; font-size:16px; font-weight:900; letter-spacing:-.045em; color:#2B241E;}
+.page-hd span{margin-left:auto; font-size:9px; font-weight:800; color:#A79C8E; letter-spacing:-.02em;}
+.sec-h{display:flex; align-items:center; gap:6px; margin:14px 2px 8px;}
+.sec-h h3{margin:0; font-size:12.5px; font-weight:900; letter-spacing:-.04em; color:#3B332C;}
+.sec-h button{
+  margin-left:auto; border:0; background:transparent; cursor:pointer;
+  font-size:9.5px; font-weight:900; color:#A8446A; letter-spacing:-.02em; padding:2px 0;
+}
+.sec-title{font-size:10px; font-weight:900; color:#A0917E; letter-spacing:.04em; margin:16px 2px 8px;}
+.sec-title:first-child{margin-top:4px;}
+.stamp{text-align:center; font-size:8.4px; font-weight:800; color:#B8AC9C; letter-spacing:-.02em; padding:14px 0 4px; line-height:1.5;}
 
-  .hero-foot{
-    position:absolute; left:13px; right:13px; bottom:10px; z-index:3;
-  }
-  .next{
-    display:inline-flex; align-items:center; gap:3px; margin-top:6px;
-    font-size:8.8px; font-weight:900; letter-spacing:-.03em; color:#9E3054;
-    background:rgba(255,255,255,.72); border:1px solid rgba(255,255,255,.95);
-    padding:3px 7px; border-radius:99px;
-    -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
-    box-shadow:0 2px 6px rgba(160,105,105,.14);
-  }
-  .hchip{
-    display:inline-flex; align-items:center; gap:2px;
-    font-size:8.6px; font-weight:900; letter-spacing:-.03em; color:#6B5A52;
-    background:rgba(255,255,255,.7); border:1px solid rgba(255,255,255,.92);
-    padding:3.5px 7px; border-radius:99px; white-space:nowrap;
-    -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
-    box-shadow:0 2px 6px rgba(150,105,100,.14);
-  }
-  .hchip .n{font-weight:900; color:#7E2648;}
+/* ───────── 로비 · 히어로 ───────── */
+.hero{
+  position:relative; flex:0 0 auto; margin-top:2px; cursor:pointer;
+  border-radius:24px; overflow:hidden; padding:12px 12px 11px;
+  background:linear-gradient(135deg,#FFE9F1 0%,#FFDFD0 44%,#FFEFCB 100%);
+  border:1px solid rgba(255,255,255,.85);
+  box-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 12px 26px -14px rgba(203,112,132,.62), 0 3px 10px -4px rgba(190,140,110,.28);
+  isolation:isolate;
+}
+.hero:before{
+  content:""; position:absolute; right:-40px; top:-60px; width:240px; height:240px; border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.75) 0%,rgba(255,255,255,0) 68%);
+}
+.hero-photo{
+  position:absolute; right:12px; top:12px; width:104px; height:104px; z-index:1;
+  border-radius:24px; overflow:hidden; transform:rotate(-2.5deg);
+  border:3px solid rgba(255,255,255,.92);
+  box-shadow:0 10px 20px -9px rgba(170,95,95,.55), 0 2px 5px rgba(170,120,100,.18);
+}
+.hero-photo picture{display:block; width:100%; height:100%;}
+.hero-photo img{width:100%; height:100%; object-fit:cover; object-position:50% 50%;}
+.hero-photo:after{content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,220,205,.12));}
+.hero-main{position:relative; z-index:2; width:calc(100% - 112px);}
+.hero-row1{display:flex; align-items:center; gap:5px; flex-wrap:nowrap;}
+.kicker{
+  display:inline-flex; align-items:center; gap:3px;
+  font-size:9.3px; font-weight:900; letter-spacing:-.01em; color:#8E3F60;
+  background:rgba(255,255,255,.72); border:1px solid rgba(255,255,255,.9);
+  padding:3px 7px; border-radius:99px; white-space:nowrap;
+}
+.dday{
+  display:inline-flex; align-items:center; gap:1px; flex:0 0 auto;
+  font-size:9.2px; font-weight:900; color:#fff; letter-spacing:-.02em;
+  background:linear-gradient(135deg,#C4587D,#E08A6C); padding:2.5px 7px; border-radius:99px;
+  box-shadow:0 4px 8px -4px rgba(196,88,125,.8);
+}
+.dday b{font-size:10.6px; font-weight:900;}
+.goal{display:flex; align-items:baseline; gap:3px; margin-top:7px;}
+.goal .num{font-size:29px; font-weight:900; letter-spacing:-.06em; line-height:1; color:#A8446A; font-feature-settings:"tnum";}
+.goal .won{font-size:12px; font-weight:900; color:#A8446A;}
+.goal-sub{font-size:9.2px; font-weight:800; color:#8D6F6C; letter-spacing:-.02em; margin-top:3px;}
+.goal-sub b{font-weight:900; color:#7E2648;}
+.hchips{display:flex; gap:4px; margin-top:7px; flex-wrap:wrap;}
+.hchip{
+  display:inline-flex; align-items:center; gap:2px;
+  font-size:8.4px; font-weight:900; letter-spacing:-.03em; color:#6B5A52;
+  background:rgba(255,255,255,.7); border:1px solid rgba(255,255,255,.92);
+  padding:3px 7px; border-radius:99px; white-space:nowrap;
+  box-shadow:0 2px 6px rgba(150,105,100,.12);
+}
+.hchip b{font-weight:900; color:#7E2648;}
+.hero-foot{position:relative; z-index:2; margin-top:10px;}
+.bar{height:8px; border-radius:99px; background:rgba(255,255,255,.8); overflow:hidden; box-shadow:inset 0 1px 2px rgba(160,110,110,.16);}
+.bar .fill{display:block; height:100%; min-width:8px; border-radius:99px; background:linear-gradient(90deg,#F3B5C8,#C4587D 70%,#B0496F); box-shadow:0 1px 3px rgba(168,68,106,.35);}
+.bar-legend{display:flex; align-items:center; gap:6px; margin-top:6px; font-size:8.8px; font-weight:800; color:#9C6E70; letter-spacing:-.02em;}
+.bar-legend b{color:#7E2648; font-weight:900;}
+.bar-legend .pct{margin-left:auto; font-size:9px; font-weight:900; color:#A8446A; background:rgba(255,255,255,.8); border-radius:999px; padding:1.5px 7px;}
+.bar-legend .net{font-weight:900; color:#2E8A5C;}
 
-  /* ───────── 4칸 요약 ───────── */
-  .stats{
-    margin-top:8px; flex:0 0 auto;
-    background:rgba(255,255,255,.9); border:1px solid rgba(255,255,255,.95);
-    border-radius:18px; display:grid; grid-template-columns:repeat(4,1fr);
-    padding:9px 2px 8px;
-    box-shadow:var(--shadow-1);
-    -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px);
-  }
-  .stats > div{position:relative; text-align:center; padding:0 1px;}
-  .stats > div + div:before{content:""; position:absolute; left:0; top:2px; bottom:2px; width:1px; background:linear-gradient(180deg,rgba(239,228,212,0),#EFE4D4 30%,#EFE4D4 70%,rgba(239,228,212,0));}
-  .stats b{display:flex; align-items:baseline; justify-content:center; gap:1px; font-size:16.5px; font-weight:900; letter-spacing:-.05em; line-height:1.1; font-feature-settings:"tnum";}
-  .stats b i{font-style:normal; font-size:9px; font-weight:900; margin-left:1px; letter-spacing:-.02em;}
-  .stats span{display:block; font-size:8.8px; color:var(--sub); margin-top:2px; letter-spacing:-.035em; white-space:nowrap; font-weight:800;}
-  .stats > div:after{content:""; display:block; width:14px; height:2px; border-radius:9px; margin:4px auto 0; opacity:.55;}
-  .s1 b{color:#C0504F;} .s1:after{background:#E8948E;}
-  .s2 b{color:#8A6FB8;} .s2:after{background:#B7A6E0;}
-  .s3 b{color:#3E7CA8;} .s3:after{background:#9CC4DE;}
-  .s4 b{color:#3F8A5F;} .s4:after{background:#A3CFB4;}
+/* ───────── 푸딩 말풍선 ───────── */
+.brief{display:flex; align-items:flex-start; gap:7px; margin-top:9px;}
+.pud{
+  flex:0 0 auto; width:32px; height:32px; border-radius:12px; display:grid; place-items:center;
+  background:linear-gradient(150deg,#FFF1DA,#FFE1C4);
+  border:1px solid rgba(255,255,255,.95); font-size:17px;
+  box-shadow:0 4px 10px -5px rgba(190,140,100,.6), inset 0 1px 0 #fff;
+}
+.bubble{
+  position:relative; flex:1 1 auto; min-width:0;
+  background:rgba(255,255,255,.9); border:1px solid rgba(255,255,255,.95);
+  border-radius:4px 16px 16px 16px; padding:8px 11px 9px;
+  box-shadow:var(--shadow-1); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px);
+}
+.bubble b.bh{display:block; font-size:9px; font-weight:900; color:#B0813A; letter-spacing:.02em; margin-bottom:2px;}
+.bubble p{margin:0; font-size:10.5px; font-weight:800; color:#4A423A; letter-spacing:-.03em; line-height:1.5;}
+.bubble p b{font-weight:900; color:#A8446A;}
+.bubble p .g{color:#2E8A5C; font-weight:900;}
 
-  /* ───────── 2×2 카드 ───────── */
-  .grid{
-    margin-top:8px; flex:1 1 auto; min-height:0;
-    display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:8px;
-  }
-  .card{
-    position:relative; display:flex; flex-direction:column; min-height:0;
-    border-radius:20px; padding:10px 10px 9px; overflow:hidden;
-    box-shadow:var(--shadow-1);
-    border:1px solid rgba(255,255,255,.9);
-  }
-  .card:before{
-    content:""; position:absolute; left:0; right:0; top:0; height:3px; opacity:.9;
-  }
-  .c1{background:linear-gradient(168deg,#FFF7FA 0%,#FFEFF4 100%);}
-  .c1:before{background:linear-gradient(90deg,#E9A2B6,#C4587D);}
-  .c2{background:linear-gradient(168deg,#F6FAFF 0%,#EAF2FD 100%);}
-  .c2:before{background:linear-gradient(90deg,#A9C8EC,#4A7FC0);}
-  .c3{background:linear-gradient(168deg,#F5FBF7 0%,#E8F5EC 100%);}
-  .c3:before{background:linear-gradient(90deg,#A7D6B8,#3E8F62);}
-  .c4{background:linear-gradient(168deg,#FFFBF3 0%,#FBF1DF 100%);}
-  .c4:before{background:linear-gradient(90deg,#EBCB96,#B98A45);}
+/* ───────── 4칸 요약 ───────── */
+.stats{
+  margin-top:9px;
+  background:rgba(255,255,255,.9); border:1px solid rgba(255,255,255,.95);
+  border-radius:18px; display:grid; grid-template-columns:repeat(4,1fr);
+  padding:9px 2px 8px;
+  box-shadow:var(--shadow-1);
+  -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px);
+}
+.stats > div{position:relative; text-align:center; padding:0 1px; min-width:0;}
+.stats > div + div:before{content:""; position:absolute; left:0; top:2px; bottom:2px; width:1px; background:linear-gradient(180deg,rgba(239,228,212,0),#EFE4D4 30%,#EFE4D4 70%,rgba(239,228,212,0));}
+.stats b{display:flex; align-items:baseline; justify-content:center; gap:1px; font-size:15.5px; font-weight:900; letter-spacing:-.055em; line-height:1.15; font-feature-settings:"tnum"; white-space:nowrap;}
+.stats b.mid{font-size:12.4px; letter-spacing:-.06em;}
+.stats b i{font-style:normal; font-size:9px; font-weight:900; margin-left:1px; letter-spacing:-.02em;}
+.stats span{display:block; font-size:8.4px; color:var(--sub); margin-top:2px; letter-spacing:-.035em; white-space:nowrap; font-weight:800;}
+.stats > div:after{content:""; display:block; width:14px; height:2px; border-radius:9px; margin:4px auto 0; opacity:.55;}
+.s1 b{color:#C0504F;} .s1:after{background:#E8948E;}
+.s2 b{color:#3E6FA8;} .s2:after{background:#9CC4DE;}
+.s3 b{color:#3F8A5F;} .s3:after{background:#A3CFB4;}
+.s4 b{color:#9A7034;} .s4:after{background:#E7C588;}
 
-  .card-top{display:flex; align-items:center; gap:5px; margin-bottom:7px;}
-  .card-top .ic{
-    width:19px; height:19px; border-radius:7px; flex:0 0 auto;
-    display:flex; align-items:center; justify-content:center; font-size:10.5px;
-    background:rgba(255,255,255,.85); box-shadow:0 1px 3px rgba(150,120,100,.14);
-  }
-  .card-top h3{margin:0; font-size:11.5px; font-weight:900; letter-spacing:-.05em; color:#2E2822; white-space:nowrap;}
-  .badge{
-    margin-left:auto; font-size:8.4px; font-weight:900; letter-spacing:-.03em;
-    padding:2.5px 6px; border-radius:99px; white-space:nowrap;
-  }
-  .c1 .badge{background:#FBE0E9; color:#A8446A;}
-  .c2 .badge{background:#DEEAF9; color:#3E6FA8;}
-  .c3 .badge{background:#DDF0E4; color:#357F55;}
-  .c4 .badge{background:#F7E8CE; color:#9A7034;}
+/* ───────── 부서 색 ───────── */
+.t-rose{--tc:#C4587D; --tc2:#A8446A; --tbg:linear-gradient(165deg,#FFF7FA,#FFE9F1); --tbd:#F8D9E4; --tsoft:#FBE0E9;}
+.t-gold{--tc:#B0813A; --tc2:#96692F; --tbg:linear-gradient(165deg,#FFFBF3,#FBEFD9); --tbd:#F1E2C4; --tsoft:#F7E8CE;}
+.t-pink{--tc:#D6537E; --tc2:#B54168; --tbg:linear-gradient(165deg,#FFF6F8,#FFE5EC); --tbd:#F9D2DD; --tsoft:#FCDDE7;}
+.t-blue{--tc:#4A7FC0; --tc2:#38659E; --tbg:linear-gradient(165deg,#F6FAFF,#E6F0FD); --tbd:#D3E3F7; --tsoft:#DEEAF9;}
+.t-green{--tc:#3E8F62; --tc2:#2F724E; --tbg:linear-gradient(165deg,#F5FBF7,#E4F4EA); --tbd:#CFE8D8; --tsoft:#DDF0E4;}
+.t-violet{--tc:#7B6BC0; --tc2:#5F50A3; --tbg:linear-gradient(165deg,#F8F6FF,#ECE8FB); --tbd:#DCD5F5; --tsoft:#E7E3F8;}
+.t-coral{--tc:#D2764B; --tc2:#B05C34; --tbg:linear-gradient(165deg,#FFF8F3,#FFEADF); --tbd:#F8D8C6; --tsoft:#FBE1D3;}
 
-  .metric{display:flex; align-items:baseline; gap:3px; margin-bottom:6px;}
-  .metric b{font-size:23px; font-weight:900; letter-spacing:-.06em; line-height:1; font-feature-settings:"tnum";}
-  .metric span{font-size:9px; font-weight:900; color:#8E8578; letter-spacing:-.03em;}
-  .c1 .metric b{color:#B2446C;}
-  .c2 .metric b{color:#3E6FA8;}
-  .c3 .metric b{color:#337A50;}
-  .c4 .metric b{color:#9A7034;}
+/* ───────── 로비 · 부서 미니 그리드 ───────── */
+.org-mini{display:grid; grid-template-columns:1fr 1fr; gap:7px;}
+.oc{
+  position:relative; display:flex; flex-direction:column; align-items:flex-start; text-align:left;
+  border-radius:17px; border:1px solid var(--tbd); background:var(--tbg);
+  padding:10px 10px 18px; cursor:pointer; overflow:hidden; min-width:0;
+  box-shadow:0 1px 2px rgba(150,120,95,.05), 0 8px 16px -12px rgba(150,110,95,.45);
+  transition:transform .12s ease, filter .12s ease;
+}
+.oc:active{transform:scale(.975); filter:brightness(1.02);}
+.oc:before{content:""; position:absolute; left:0; right:0; top:0; height:3px; background:linear-gradient(90deg,var(--tc),var(--tbd)); opacity:.92;}
+.oc .ohead{display:flex; align-items:center; gap:6px; width:100%;}
+.oc .oic{
+  width:24px; height:24px; border-radius:9px; flex:0 0 auto;
+  display:grid; place-items:center; font-size:13px;
+  background:rgba(255,255,255,.86); box-shadow:0 1px 3px rgba(150,120,100,.16);
+}
+.oc .oname{font-size:11.2px; font-weight:900; letter-spacing:-.05em; color:#2E2822; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.oc .okpi{margin-top:5px; font-size:8.9px; font-weight:800; color:#6E655A; letter-spacing:-.035em; line-height:1.35;}
+.oc .okpi b{font-weight:900; color:var(--tc2);}
+.oc .oar{position:absolute; right:8px; bottom:7px; font-size:10px; font-weight:900; color:var(--tc); opacity:.55;}
+.oc.ceo{grid-column:1 / -1; flex-direction:row; align-items:center; gap:8px; padding:11px 12px 10px;}
+.oc.ceo .oar{position:static; margin-left:2px;}
+.oc.ceo .ohead{width:auto; flex:1 1 auto; min-width:0;}
+.oc.ceo .okpi{margin-top:2px;}
+.oc.ceo .obody{flex:1 1 auto; min-width:0;}
 
-  .track{height:5px; border-radius:99px; background:rgba(255,255,255,.85); overflow:hidden; box-shadow:inset 0 1px 1.5px rgba(150,120,100,.14); margin-bottom:3px;}
-  .track i{display:block; height:100%; border-radius:99px;}
-  .c1 .track i{background:linear-gradient(90deg,#E79AB2,#C4587D);}
-  .c2 .track i{background:linear-gradient(90deg,#9BC0E9,#4A7FC0);}
-  .c3 .track i{background:linear-gradient(90deg,#9ACCAE,#3E8F62);}
-  .c4 .track i{background:linear-gradient(90deg,#E7C588,#B98A45);}
-  .track-note{font-size:7.8px; font-weight:800; color:#A79C8E; letter-spacing:-.03em; margin:0 0 6px; display:flex; justify-content:space-between;}
-  .track-note b{color:#7E7466;}
-  .mini2{display:grid; grid-template-columns:1fr 1fr; gap:4px; margin:2px 0 7px;}
-  .mini2 > div{background:rgba(255,255,255,.82); border-radius:9px; padding:3px 6px; display:flex; align-items:baseline; gap:3px; box-shadow:0 1px 2px rgba(150,120,95,.08);}
-  .mini2 b{font-size:11.5px; font-weight:900; color:#9A7034; letter-spacing:-.05em;}
-  .mini2 span{font-size:7.6px; font-weight:900; color:#A79C8E; letter-spacing:-.04em;}
+/* ───────── 로비 · 결재 미리보기 ───────── */
+.ap-prev{display:flex; flex-direction:column; gap:6px;}
+.ap-row{
+  display:flex; align-items:center; gap:8px; width:100%; text-align:left;
+  background:#fff; border:1px solid var(--line); border-radius:15px; padding:9px 10px;
+  box-shadow:0 1px 2px rgba(150,120,95,.05); cursor:pointer;
+}
+.ap-row:active{transform:scale(.99);}
+.ap-row .ai{width:26px; height:26px; border-radius:9px; flex:0 0 auto; display:grid; place-items:center; font-size:13px; background:#FFF1E4;}
+.ap-row .at{flex:1 1 auto; min-width:0;}
+.ap-row .at b{display:block; font-size:11px; font-weight:900; color:#332D28; letter-spacing:-.035em; line-height:1.3; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.ap-row .at small{display:block; font-size:8.6px; font-weight:800; color:#A79C8E; margin-top:1px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.ap-row .ar{flex:0 0 auto; font-size:11px; color:#D0A98F; font-weight:900;}
+.ap-more{
+  width:100%; margin-top:2px; border:0; border-radius:99px; height:32px; cursor:pointer;
+  background:linear-gradient(135deg,#C4587D,#A8446A); color:#fff; font-size:10.5px; font-weight:900; letter-spacing:-.02em;
+  display:flex; align-items:center; justify-content:center; gap:4px;
+  box-shadow:0 4px 10px -5px rgba(168,68,106,.7);
+}
+.ap-more:active{transform:scale(.98);}
 
-  .rows{flex:1 1 auto; min-height:0; overflow:hidden; display:flex; flex-direction:column; justify-content:space-evenly; gap:4px;}
-  .row{display:flex; align-items:center; gap:4px; font-size:9.8px; font-weight:700; color:#6E655A; letter-spacing:-.04em; line-height:1.2;}
-  .row .k{flex:0 0 auto; font-weight:900; font-size:8.6px; padding:1.5px 4.5px; border-radius:6px; background:rgba(255,255,255,.9); letter-spacing:-.02em;}
-  .c1 .row .k{color:#B2446C;}
-  .c2 .row .k{color:#3E6FA8;}
-  .c3 .row .k{color:#337A50;}
-  .c4 .row .k{color:#9A7034;}
-  .row .v{flex:1 1 auto; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
-  .row .v b{font-weight:900; color:#3B342D;}
-  .row .v em{font-style:normal; font-weight:900; color:#2E8A5C;}
+/* ───────── 부서 탭 · 조직도 ───────── */
+.org{padding-bottom:4px;}
+.org-ceo{
+  width:100%; display:flex; align-items:center; gap:10px; text-align:left;
+  border:1px solid rgba(255,255,255,.9); border-radius:22px; padding:12px 13px; cursor:pointer;
+  background:linear-gradient(135deg,#FFF0F5 0%,#FFE3D6 55%,#FFEFCB 100%);
+  box-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 10px 20px -14px rgba(203,112,132,.7);
+  position:relative; overflow:hidden;
+}
+.org-ceo:active{transform:scale(.99);}
+.org-ceo .crown{
+  width:42px; height:42px; border-radius:15px; flex:0 0 auto; display:grid; place-items:center; font-size:22px;
+  background:rgba(255,255,255,.86); border:1px solid rgba(255,255,255,.95);
+  box-shadow:0 4px 10px -5px rgba(190,130,120,.6);
+}
+.org-ceo .ct b{display:block; font-size:13.5px; font-weight:900; color:#7E2648; letter-spacing:-.04em;}
+.org-ceo .ct small{display:block; font-size:9px; font-weight:800; color:#9C6E70; letter-spacing:-.02em; margin-top:2px;}
+.org-ceo .ct em{display:block; font-style:normal; font-size:8.8px; font-weight:900; color:#A8446A; margin-top:3px; letter-spacing:-.02em;}
+.org-ceo .car{margin-left:auto; font-size:13px; font-weight:900; color:#C4587D; opacity:.7;}
+.org-trunk{display:flex; justify-content:center; height:14px; position:relative;}
+.org-trunk:before{content:""; width:2px; height:14px; background:linear-gradient(180deg,#E8B7C6,#F1D3C3); border-radius:2px;}
+.org-grid{position:relative; display:grid; grid-template-columns:1fr 1fr; gap:8px; padding-top:0;}
+.org-grid:before{content:""; position:absolute; left:25%; right:25%; top:-1px; height:2px; background:linear-gradient(90deg,#F1D3C3,#E8B7C6,#F1D3C3); border-radius:2px; opacity:.8;}
+.org-card{
+  position:relative; display:flex; flex-direction:column; text-align:left;
+  border-radius:19px; border:1px solid var(--tbd); background:var(--tbg);
+  padding:11px 11px 10px 12px; cursor:pointer; overflow:hidden; min-width:0;
+  box-shadow:0 1px 2px rgba(150,120,95,.05), 0 10px 18px -13px rgba(150,110,95,.5);
+  transition:transform .12s ease;
+}
+.org-card:active{transform:scale(.975);}
+.org-card:before{content:""; position:absolute; left:0; right:0; top:0; height:3px; background:linear-gradient(90deg,var(--tc),var(--tbd));}
+.org-card .ohead{display:flex; align-items:center; gap:6px;}
+.org-card .oic{width:28px; height:28px; border-radius:10px; flex:0 0 auto; display:grid; place-items:center; font-size:15px; background:rgba(255,255,255,.86); box-shadow:0 1px 3px rgba(150,120,100,.16);}
+.org-card .oname{font-size:12px; font-weight:900; letter-spacing:-.05em; color:#2E2822; line-height:1.2;}
+.org-card .orole{font-size:8.2px; font-weight:800; color:var(--tc2); opacity:.9; letter-spacing:-.02em; margin-top:1px;}
+.org-card .okpi{margin-top:7px; font-size:9.4px; font-weight:800; color:#6E655A; letter-spacing:-.035em; line-height:1.4;}
+.org-card .okpi b{font-weight:900; color:var(--tc2);}
+.org-card .ofoot{display:flex; align-items:center; margin-top:7px; padding-top:6px; border-top:1px dashed rgba(150,120,100,.25); font-size:8.4px; font-weight:900; color:var(--tc2); letter-spacing:-.02em;}
+.org-card .ofoot .ar{margin-left:auto; font-size:10px;}
+.org-note{font-size:9px; font-weight:800; color:#A79C8E; text-align:center; margin:12px 0 0; letter-spacing:-.02em;}
 
-  .more{
-    flex:0 0 auto; margin-top:auto; width:100%; height:29px; border:0; border-radius:99px;
-    color:#fff; font-size:10px; font-weight:900; letter-spacing:-.02em;
-    display:flex; align-items:center; justify-content:space-between; padding:0 11px;
-    cursor:pointer; transition:transform .12s ease, filter .12s ease;
-  }
-  .more:active{transform:scale(.97); filter:brightness(1.06);}
-  .more .ar{font-size:10px; opacity:.9;}
-  .c1 .more{background:linear-gradient(135deg,#C4587D,#A8446A); box-shadow:0 4px 10px -4px rgba(168,68,106,.7);}
-  .c2 .more{background:linear-gradient(135deg,#4A7FC0,#38659E); box-shadow:0 4px 10px -4px rgba(74,127,192,.7);}
-  .c3 .more{background:linear-gradient(135deg,#3E8F62,#2F724E); box-shadow:0 4px 10px -4px rgba(62,143,98,.7);}
-  .c4 .more{background:linear-gradient(135deg,#B98A45,#96692F); box-shadow:0 4px 10px -4px rgba(185,138,69,.7);}
+/* ───────── 부서 상세 (전체 화면) ───────── */
+.dept-view{position:fixed; inset:0; z-index:80; display:none;}
+.dept-view.open{display:block;}
+.dv-inner{
+  height:100%; max-width:480px; margin:0 auto; display:flex; flex-direction:column;
+  background:
+    radial-gradient(600px 340px at 90% -6%, #FFE9E1 0%, rgba(255,233,225,0) 62%),
+    radial-gradient(520px 320px at -10% 6%, #FFF3DD 0%, rgba(255,243,221,0) 60%),
+    linear-gradient(180deg,#FDF8F1,#FBF3E9);
+  padding:0 13px;
+  animation:dvIn .22s cubic-bezier(.22,1,.36,1);
+}
+@keyframes dvIn{from{transform:translateY(14px); opacity:.4;} to{transform:none; opacity:1;}}
+.dv-hd{
+  flex:0 0 auto; display:flex; align-items:center; gap:8px;
+  padding-top:calc(10px + env(safe-area-inset-top)); padding-bottom:8px;
+}
+.dv-back{
+  border:0; background:#F2E9DA; color:#7E7466; border-radius:99px; padding:6px 12px;
+  font-size:10.5px; font-weight:900; cursor:pointer; letter-spacing:-.02em;
+}
+.dv-back:active{transform:scale(.96);}
+.dv-crumb{margin-left:auto; font-size:8.6px; font-weight:800; color:#B0A292; letter-spacing:.01em;}
+.dv-scroll{flex:1 1 auto; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; padding:2px 0 calc(28px + env(safe-area-inset-bottom));}
 
-  .stamp{flex:0 0 auto; text-align:center; font-size:8.2px; font-weight:800; color:#B8AC9C; letter-spacing:-.02em; padding:4px 0 2px; line-height:1.45;}
-  .stamp .apptech{font-size:8.2px; font-weight:900; color:#A0793A; letter-spacing:-.02em;}
+.dv-hero{
+  position:relative; border-radius:24px; border:1px solid var(--tbd); background:var(--tbg);
+  padding:14px 14px 13px; overflow:hidden;
+  box-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 12px 24px -16px rgba(150,110,95,.6);
+}
+.dv-hero:before{content:""; position:absolute; left:0; right:0; top:0; height:4px; background:linear-gradient(90deg,var(--tc),var(--tbd));}
+.dv-id{display:flex; align-items:center; gap:10px;}
+.dv-ic{
+  width:46px; height:46px; border-radius:16px; flex:0 0 auto; display:grid; place-items:center; font-size:24px;
+  background:rgba(255,255,255,.9); box-shadow:0 4px 10px -5px rgba(150,110,95,.5);
+}
+.dv-id h2{margin:0; font-size:19px; font-weight:900; letter-spacing:-.05em; color:#2B241E; line-height:1.15;}
+.dv-id small{display:block; font-size:9.4px; font-weight:800; color:var(--tc2); letter-spacing:-.02em; margin-top:2px;}
+.dv-tag{margin:9px 0 0; font-size:10.8px; font-weight:800; color:#5E544A; letter-spacing:-.03em; line-height:1.5;}
+.dv-kpis{display:grid; grid-template-columns:repeat(4,1fr); gap:5px; margin-top:10px;}
+.dv-kpis > div{background:rgba(255,255,255,.86); border:1px solid rgba(255,255,255,.95); border-radius:13px; padding:7px 3px 6px; text-align:center; min-width:0;}
+.dv-kpis b{display:block; font-size:11px; font-weight:900; letter-spacing:-.05em; color:var(--tc2); line-height:1.2; white-space:nowrap; font-feature-settings:"tnum";}
+.dv-kpis span{display:block; font-size:7.6px; font-weight:800; color:#A79C8E; letter-spacing:-.03em; margin-top:2px; white-space:nowrap;}
 
-  /* 블로그·정산 카드: 미니 타일·행 간격 살짝 조정해 버튼과 겹치지 않게 */
-  .c4 .mini2{margin:1px 0 4px;}
-  .c4 .track-note{margin-bottom:4px;}
-  .c4 .rows{gap:1px;}
-  .c4 .row{font-size:9.3px; line-height:1.15;}
-  .c4 .row .k{padding:1px 4px;}
+.dv-sec{
+  margin:18px 2px 8px; font-size:11px; font-weight:900; color:#A0917E; letter-spacing:.01em;
+  display:flex; align-items:center; gap:6px;
+}
+.dv-sec:after{content:""; flex:1 1 auto; height:1px; background:linear-gradient(90deg,#EFE4D4,rgba(239,228,212,0));}
 
-  /* ───────── 하단 탭바 ───────── */
-  .tabbar{
-    position:fixed; left:12px; right:12px; bottom:calc(8px + env(safe-area-inset-bottom));
-    max-width:456px; margin:0 auto; z-index:40;
-    background:rgba(255,255,255,.78);
-    border:1px solid rgba(255,255,255,.95);
-    border-radius:22px;
-    display:grid; grid-template-columns:repeat(5,1fr); padding:5px; gap:2px;
-    box-shadow:0 8px 26px -12px rgba(150,110,95,.55), 0 1px 0 rgba(255,255,255,.9) inset;
-    -webkit-backdrop-filter:blur(18px) saturate(160%); backdrop-filter:blur(18px) saturate(160%);
-  }
-  .tabbar button, .tabbar a{
-    border:0; background:transparent; cursor:pointer; text-decoration:none;
-    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px;
-    height:42px; border-radius:17px; color:#A29684; transition:background .18s ease, color .18s ease, transform .12s ease;
-  }
-  .tabbar button:active{transform:scale(.96);}
-  .tabbar .ti{font-size:14px; line-height:1.05; filter:grayscale(.35); opacity:.8;}
-  .tabbar .tl{font-size:8.4px; font-weight:900; letter-spacing:-.03em;}
-  .tabbar button.on{
-    background:linear-gradient(150deg,#FFF0F5,#FFE6D8);
-    color:#A8446A;
-    box-shadow:0 3px 10px -5px rgba(196,88,125,.8), inset 0 1px 0 #fff;
-  }
-  .tabbar button.on .ti{filter:none; opacity:1;}
-  .tabbar button.on .tl{color:#A8446A;}
+.dv-goal{background:#fff; border:1px solid var(--line); border-radius:18px; padding:12px 13px; box-shadow:var(--shadow-1);}
+.dv-goal .g-row{display:flex; align-items:center; gap:6px;}
+.dv-goal .g-k{font-size:10px; font-weight:900; color:#8E3F60; background:#FBE7EE; border-radius:99px; padding:2px 8px;}
+.dv-goal .g-dday{margin-left:auto; font-size:9px; font-weight:900; color:#fff; background:linear-gradient(135deg,#C4587D,#E08A6C); border-radius:99px; padding:2.5px 8px;}
+.dv-goal .g-num{font-size:30px; font-weight:900; color:#A8446A; letter-spacing:-.06em; line-height:1.1; margin-top:6px; font-feature-settings:"tnum";}
+.dv-goal .g-num span{font-size:12px; margin-left:2px;}
+.dv-goal .g-bar{height:8px; border-radius:99px; background:#FDEFE3; overflow:hidden; margin-top:7px;}
+.dv-goal .g-bar i{display:block; height:100%; min-width:8px; border-radius:99px; background:linear-gradient(90deg,#F3B5C8,#C4587D 70%,#B0496F);}
+.dv-goal .g-legend{display:flex; justify-content:space-between; gap:6px; font-size:9px; font-weight:800; color:#9C7A72; margin-top:6px; letter-spacing:-.02em;}
+.dv-goal .g-legend b{color:#7E2648; font-weight:900;}
+.dv-goal .g-foot{font-size:8.8px; font-weight:800; color:#8E867A; margin-top:6px; padding-top:6px; border-top:1px dashed var(--line); letter-spacing:-.02em; line-height:1.5;}
+.dv-goal .g-foot b{color:#2E8A5C; font-weight:900;}
 
-  /* 타로 바로가기 (외부 페이지 /tarot/) */
-  .tabbar .go-tarot{
-    background:linear-gradient(150deg,#241C4A,#191333 62%,#120E28);
-    box-shadow:0 3px 10px -5px rgba(36,28,74,.9), inset 0 1px 0 rgba(255,255,255,.10);
-  }
-  .tabbar .go-tarot .ti{filter:none; opacity:1;}
-  .tabbar .go-tarot .tl{color:#F0DCAE; font-weight:900;}
-  .tabbar .go-tarot:active{transform:scale(.96);}
+.dv-note{background:linear-gradient(135deg,#FFF7EC,#FFF1F3); border:1px solid rgba(255,255,255,.95); border-radius:16px; padding:10px 12px; box-shadow:var(--shadow-1);}
+.dv-note b{display:block; font-size:11px; font-weight:900; color:#8E5A63; letter-spacing:-.03em;}
+.dv-note span{display:block; font-size:9.4px; font-weight:800; color:#8E867A; letter-spacing:-.02em; line-height:1.5; margin-top:2px;}
 
-  /* ───────── 쌀먹·앱테크 탭 ───────── */
-  .ap-sum{display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-bottom:2px;}
-  .ap-sum > div{background:#fff; border:1px solid var(--line); border-radius:15px; padding:8px 4px 7px; text-align:center; box-shadow:var(--shadow-1);}
-  .ap-sum b{display:block; font-size:17px; font-weight:900; letter-spacing:-.055em; line-height:1.1; color:#B2446C; font-feature-settings:"tnum";}
-  .ap-sum b i{font-style:normal; font-size:9px; font-weight:900; margin-left:1px; color:#A79C8E; letter-spacing:-.02em;}
-  .ap-sum span{display:block; font-size:8.4px; font-weight:800; color:var(--sub); margin-top:2px; letter-spacing:-.035em; white-space:nowrap;}
-  .ap-sec{font-size:10px; font-weight:900; color:#A0917E; letter-spacing:.04em; margin:14px 2px 8px;}
+.dv-stats{display:grid; grid-template-columns:1fr 1fr; gap:7px;}
+.dv-stats > div{background:#fff; border:1px solid var(--line); border-radius:15px; padding:10px 11px; box-shadow:var(--shadow-1); min-width:0;}
+.dv-stats b{display:block; font-size:15.5px; font-weight:900; letter-spacing:-.05em; color:#B2446C; line-height:1.2; white-space:nowrap; font-feature-settings:"tnum";}
+.dv-stats span{display:block; font-size:8.6px; font-weight:800; color:#A79C8E; letter-spacing:-.02em; margin-top:2px;}
+.dv-stats .ts-blue b{color:#3E6FA8;} .dv-stats .ts-green b{color:#337A50;} .dv-stats .ts-gold b{color:#9A7034;}
 
-  .ap-card{position:relative; overflow:hidden; background:#fff; border:1px solid var(--line); border-radius:16px; padding:9px 11px 9px 14px; margin-bottom:6px; box-shadow:var(--shadow-1);}
-  .ap-card:before{content:""; position:absolute; left:0; top:0; bottom:0; width:3px;}
-  .ap-h:before{background:linear-gradient(180deg,#F0A326,#E1547D);}
-  .ap-d:before{background:linear-gradient(180deg,#9A8CE6,#5B8BD0);}
-  .ap-e:before{background:linear-gradient(180deg,#8AD8B9,#2F8B6A);}
-  .ap-top{display:flex; align-items:center; gap:7px;}
-  .ap-ic{width:26px; height:26px; border-radius:9px; flex:0 0 auto; display:grid; place-items:center; font-size:13px; background:#FFF1E4; box-shadow:0 1px 3px rgba(150,120,100,.14);}
-  .ap-d .ap-ic{background:#EDEAFA;}
-  .ap-e .ap-ic{background:#E4F5EE;}
-  .ap-nm{flex:1 1 auto; min-width:0;}
-  .ap-nm b{display:block; font-size:11.5px; font-weight:900; letter-spacing:-.04em; color:#2E2822; line-height:1.25;}
-  .ap-nm small{display:block; font-size:8.2px; font-weight:800; color:#A79C8E; letter-spacing:-.01em;}
-  .ap-bd{flex:0 0 auto; font-size:8px; font-weight:900; padding:2.5px 6px; border-radius:99px; background:#E3F3E9; color:#357F55; white-space:nowrap;}
-  .ap-bd.wait{background:#F7E8CE; color:#9A7034;}
-  .ap-bal{display:flex; align-items:baseline; gap:2px; margin-top:6px;}
-  .ap-bal b{font-size:22px; font-weight:900; letter-spacing:-.06em; line-height:1; color:#B2446C; font-feature-settings:"tnum";}
-  .ap-d .ap-bal b{color:#6E62C4;}
-  .ap-e .ap-bal b{color:#2F8B6A;}
-  .ap-bal i{font-style:normal; font-size:9px; font-weight:900; color:#A79C8E;}
-  .ap-bal span{margin-left:auto; font-size:8.6px; font-weight:800; color:#A79C8E; letter-spacing:-.02em;}
-  .ap-gauge{height:6px; border-radius:99px; background:#FBF2E7; overflow:hidden; margin-top:5px; box-shadow:inset 0 1px 1.5px rgba(150,120,100,.10);}
-  .ap-gauge i{display:block; height:100%; min-width:6px; border-radius:99px;}
-  .ap-h .ap-gauge i{background:linear-gradient(90deg,#F3C765,#E1547D);}
-  .ap-d .ap-gauge i{background:linear-gradient(90deg,#C3BAF2,#6E62C4);}
-  .ap-e .ap-gauge i{background:linear-gradient(90deg,#9FE0C6,#2F8B6A);}
-  .ap-note{margin:6px 0 0; font-size:9px; font-weight:800; color:#8E867A; letter-spacing:-.03em; line-height:1.4;}
-  .ap-note b{color:#B2405F;}
+.dv-list{display:flex; flex-direction:column; gap:6px;}
+.dv-item{background:#fff; border:1px solid var(--line); border-radius:15px; padding:9px 11px; box-shadow:0 1px 2px rgba(150,120,95,.05);}
+.dv-item .it{display:flex; align-items:flex-start; gap:6px;}
+.dv-item .it b{flex:1 1 auto; min-width:0; font-size:11px; font-weight:900; color:#332D28; letter-spacing:-.035em; line-height:1.4;}
+.dv-item .tag{
+  flex:0 0 auto; font-size:8.2px; font-weight:900; letter-spacing:-.02em;
+  padding:2px 6px; border-radius:99px; white-space:nowrap;
+  background:#F7EEE1; color:#A0784A; margin-top:1px;
+}
+.dv-item .tag.done{background:#E3F3E9; color:#3F7F58;}
+.dv-item .tag.new{background:#FBE0E9; color:#A8446A;}
+.dv-item .tag.loss{background:#F5E5E5; color:#A85F5F;}
+.dv-item p{margin:3px 0 0; font-size:9.4px; font-weight:800; color:#8E867A; letter-spacing:-.02em; line-height:1.5;}
+.dv-item p b{color:#BE5A76; font-weight:900;}
+.dv-item.isdone{background:#FBFAF5;}
 
-  .ap-add{display:block; margin-bottom:7px;}
-  .ap-add .row{display:flex; gap:4px; margin-bottom:4px;}
-  .ap-add .row:last-child{margin-bottom:0;}
-  .ap-add input, .ap-add select{font-family:inherit; font-size:10.5px; font-weight:800; color:#4A423A; background:#fff; border:1px solid var(--line); border-radius:10px; padding:7px; min-width:0;}
-  .ap-add input[type=date]{flex:0 0 120px; width:120px;}
-  .ap-add select{flex:1 1 auto;}
-  .ap-add input[type=number]{flex:0 0 52px; width:52px; text-align:right;}
-  .ap-add input[type=text]{flex:1 1 auto;}
-  .ap-add button{flex:0 0 auto; border:0; border-radius:10px; padding:7px 14px; font-family:inherit; font-size:10.5px; font-weight:900; color:#fff; background:linear-gradient(135deg,#C4587D,#A8446A); box-shadow:0 4px 9px -5px rgba(168,68,106,.9); cursor:pointer;}
-  .ap-entry{display:flex; align-items:center; gap:6px; padding:6px 1px; border-bottom:1px solid #F6F0E6; font-size:10.5px;}
-  .ap-entry:last-child{border-bottom:0;}
-  .ap-entry .d{flex:0 0 30px; font-size:8.6px; font-weight:900; color:#A79C8E; letter-spacing:-.02em;}
-  .ap-entry .w{flex:0 0 auto; font-size:8px; font-weight:900; padding:1.5px 5px; border-radius:6px; background:#FBE0E9; color:#A8446A;}
-  .ap-entry .w.d{background:#E7E3F8; color:#5C4FB0;}
-  .ap-entry .w.e{background:#DDF0E4; color:#357F55;}
-  .ap-entry .m{flex:1 1 auto; min-width:0; font-weight:700; color:#6E655A; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; letter-spacing:-.02em;}
-  .ap-entry .p{flex:0 0 auto; font-weight:900; color:#9A7034; font-feature-settings:"tnum";}
-  .ap-entry .x{flex:0 0 auto; border:0; background:transparent; color:#B8AC9C; font-size:11px; cursor:pointer; padding:1px 2px; font-family:inherit;}
-  .ap-foot{display:flex; justify-content:space-between; font-size:9px; font-weight:800; color:#A79C8E; padding-top:7px; border-top:1px dashed var(--line); margin-top:3px; letter-spacing:-.02em;}
-  .ap-foot b{color:#9A7034; font-weight:900;}
-  .ap-tip{margin-top:9px; display:flex; align-items:center; gap:6px; background:linear-gradient(135deg,#FFF2E2,#FFE9F0); border:1px solid rgba(255,255,255,.9); border-radius:13px; padding:8px 11px; font-size:10px; font-weight:800; color:#8E5A63; letter-spacing:-.02em; box-shadow:0 1px 4px rgba(180,120,110,.10);}
-  .ap-tip b{color:#A8446A; font-weight:900;}
-  .ap-tip .g{margin-left:auto; font-size:9px; font-weight:900; color:#A8446A; white-space:nowrap;}
+.dv-rows{display:flex; flex-direction:column; gap:5px;}
+.dv-row{background:#fff; border:1px solid var(--line); border-radius:14px; padding:8px 11px; box-shadow:0 1px 2px rgba(150,120,95,.05);}
+.dv-row .rt{display:flex; align-items:baseline; gap:7px;}
+.dv-row .rk{flex:0 0 auto; font-size:8.8px; font-weight:900; color:#A0784A; background:#F7EEE1; border-radius:7px; padding:1.5px 6px; letter-spacing:-.02em;}
+.dv-row .rv{margin-left:auto; font-size:12.5px; font-weight:900; color:#9A7034; font-feature-settings:"tnum"; letter-spacing:-.03em;}
+.dv-row small{display:block; font-size:8.8px; font-weight:800; color:#A79C8E; letter-spacing:-.02em; margin-top:2px; line-height:1.4;}
 
-  /* ───────── 상세 시트 ───────── */
-  .sheet-wrap{position:fixed; inset:0; z-index:60; display:none;}
-  .sheet-wrap.open{display:block;}
-  .scrim{position:absolute; inset:0; background:rgba(40,28,22,.38); -webkit-backdrop-filter:blur(3px); backdrop-filter:blur(3px); animation:fade .18s ease;}
-  @keyframes fade{from{opacity:0}to{opacity:1}}
-  .sheet{
-    position:absolute; left:0; right:0; bottom:0; max-width:480px; margin:0 auto;
-    background:#FFFCF7; border-radius:26px 26px 0 0; max-height:86dvh;
-    display:flex; flex-direction:column; padding:8px 14px calc(16px + env(safe-area-inset-bottom));
-    animation:up .24s cubic-bezier(.22,1,.36,1);
-    box-shadow:0 -10px 40px -20px rgba(120,80,60,.6);
-  }
-  @keyframes up{from{transform:translateY(24px); opacity:.5} to{transform:none; opacity:1}}
-  .handle{width:34px; height:4px; border-radius:99px; background:#E8DDCC; margin:0 auto 8px;}
-  .sheet-hd{display:flex; align-items:center; gap:8px; padding-bottom:9px; border-bottom:1px solid #F2E9DA;}
-  .sheet-hd .dot{width:9px; height:9px; border-radius:50%;}
-  .sheet-hd h2{margin:0; font-size:14.5px; font-weight:900; letter-spacing:-.04em;}
-  .sheet-hd .x{margin-left:auto; border:0; background:#F4EDE1; color:#8E867A; width:26px; height:26px; border-radius:50%; font-size:13px; cursor:pointer; line-height:1;}
-  .sheet-body{overflow-y:auto; -webkit-overflow-scrolling:touch; padding:9px 0 2px;}
-  .sitem{padding:8px 0; border-bottom:1px solid #F6F0E6;}
-  .sitem:last-child{border-bottom:0;}
-  .sitem .st{display:flex; align-items:center; gap:6px; margin-bottom:2px;}
-  .sitem .st .src{font-size:9px; font-weight:900; color:#AD9F8B; letter-spacing:.01em;}
-  .sitem .st .bd{margin-left:auto; font-size:8.5px; font-weight:900; padding:1.5px 6px; border-radius:99px; background:#F7EEE1; color:#A0784A; white-space:nowrap;}
-  .sitem .st .bd.done{background:#E3F3E9; color:#3F7F58;}
-  .sitem .st .bd.loss{background:#F5E5E5; color:#A85F5F;}
-  .sitem p{margin:0; font-size:12px; font-weight:800; color:#332D28; letter-spacing:-.03em; line-height:1.35;}
-  .sitem p a{color:inherit; text-decoration:underline; text-underline-offset:2px; text-decoration-color:#D9B79A;}
-  .sitem small{display:block; font-size:10px; color:#8E867A; margin-top:2px; letter-spacing:-.03em; line-height:1.45;}
-  .sitem small b{color:#BE5A76;}
+.yt-card{background:#fff; border:1px solid var(--line); border-radius:16px; padding:8px 10px 9px; box-shadow:var(--shadow-1);}
+.yt-row{display:grid; grid-template-columns:1fr 34px 34px 58px; gap:3px; align-items:center; padding:5.5px 2px; border-bottom:1px solid #F6F0E6; font-size:9px;}
+.yt-row:last-child{border-bottom:0;}
+.yt-row .nm{font-weight:900; color:#3A342E; letter-spacing:-.035em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.yt-row span.n{text-align:right; font-weight:800; color:#6E655A; font-feature-settings:"tnum"; font-size:8.8px;}
+.yt-row .vw{text-align:right; font-weight:900; color:#3E6FA8; font-feature-settings:"tnum"; font-size:9.2px;}
+.yt-row.yt-head{font-size:7.8px; color:#B0A292; border-bottom:1px solid var(--line); padding-bottom:4px;}
+.yt-row.yt-head span{font-weight:900; letter-spacing:.02em; color:#B0A292; font-size:7.8px;}
+.yt-row.yt-total{border-top:1px dashed var(--line); border-bottom:0; margin-top:1px; padding-top:6px;}
+.yt-row.yt-total .nm{color:#3E6FA8; font-weight:900;}
+.yt-row.yt-total b{text-align:right; font-weight:900; color:#3E6FA8; font-size:9.6px; font-feature-settings:"tnum";}
+.yt-note{margin:7px 0 0; font-size:8.8px; font-weight:800; color:#8E867A; letter-spacing:-.02em; line-height:1.5;}
+.yt-note b{color:#3E6FA8; font-weight:900;}
 
-  /* ───────── 일정 · 체크 화면 ───────── */
-  .view{position:fixed; inset:0; bottom:calc(64px + env(safe-area-inset-bottom)); z-index:20;
-        background:linear-gradient(180deg,#FDF8F1,#FBF3E9); display:none; flex-direction:column;
-        max-width:480px; margin:0 auto; padding:calc(8px + env(safe-area-inset-top)) 13px 0;}
-  .view.open{display:flex;}
-  .view-hd{display:flex; align-items:center; gap:8px; height:34px; flex:0 0 auto;}
-  .view-hd h2{margin:0; font-size:15.5px; font-weight:900; letter-spacing:-.045em;}
-  .view-hd .close{margin-left:auto; border:0; background:#F2E9DA; color:#7E7466; border-radius:99px; padding:5px 11px; font-size:10px; font-weight:900; cursor:pointer;}
-  .view-body{flex:1 1 auto; overflow-y:auto; -webkit-overflow-scrolling:touch; padding:10px 1px calc(18px + env(safe-area-inset-bottom));}
+.dv-links{display:flex; flex-direction:column; gap:6px;}
+.dv-link{
+  display:flex; align-items:center; gap:9px; text-decoration:none;
+  background:#fff; border:1px solid var(--line); border-radius:15px; padding:9px 11px;
+  box-shadow:0 1px 2px rgba(150,120,95,.05);
+}
+.dv-link:active{transform:scale(.99);}
+.dv-link .li{width:28px; height:28px; border-radius:10px; flex:0 0 auto; display:grid; place-items:center; font-size:14px; background:#FFF1E4;}
+.dv-link .lt{flex:1 1 auto; min-width:0;}
+.dv-link .lt b{display:block; font-size:11px; font-weight:900; color:#332D28; letter-spacing:-.03em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.dv-link .lt small{display:block; font-size:8.4px; font-weight:800; color:#A79C8E; letter-spacing:-.01em; margin-top:1px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.dv-link .ar{flex:0 0 auto; font-size:11px; font-weight:900; color:#D0A98F;}
 
-  .tlg{display:flex; gap:9px; margin-bottom:9px;}
-  .tlg .date{
-    flex:0 0 48px; text-align:center; background:#fff; border:1px solid var(--line);
-    border-radius:13px; padding:6px 0; height:fit-content; box-shadow:var(--shadow-1);
-  }
-  .tlg .date b{display:block; font-size:12.5px; font-weight:900; letter-spacing:-.04em; color:#2B2722;}
-  .tlg .date span{display:block; font-size:8px; color:#A79C8E; font-weight:900; margin-top:1px;}
-  .tlg.today .date{background:linear-gradient(150deg,#C4587D,#E08A6C); border-color:transparent; box-shadow:0 6px 14px -8px rgba(196,88,125,.9);}
-  .tlg.today .date b, .tlg.today .date span{color:#fff;}
-  .tlg .evs{flex:1 1 auto; display:flex; flex-direction:column; gap:5px;}
-  .ev{background:#fff; border:1px solid var(--line); border-radius:13px; padding:7px 10px; font-size:11px; font-weight:700; color:#3A342E; letter-spacing:-.03em; line-height:1.4; box-shadow:0 1px 2px rgba(150,120,95,.05);}
-  .ev b{font-weight:900;}
-  .ev small{display:block; font-size:9px; color:#A79C8E; margin-top:1px; font-weight:800;}
-  .ev.isdone{opacity:.62; background:#FBF9F3;}
+.dv-ap{display:flex; flex-direction:column; gap:6px;}
+.dv-ap button{
+  display:flex; align-items:center; gap:8px; width:100%; text-align:left; cursor:pointer;
+  background:#fff; border:1px solid var(--line); border-radius:15px; padding:9px 10px;
+  box-shadow:0 1px 2px rgba(150,120,95,.05);
+}
+.dv-ap button:active{transform:scale(.99);}
+.dv-ap .ai{width:24px; height:24px; border-radius:9px; flex:0 0 auto; display:grid; place-items:center; font-size:12px; background:#FFF1E4;}
+.dv-ap .at{flex:1 1 auto; min-width:0;}
+.dv-ap .at b{display:block; font-size:10.6px; font-weight:900; color:#332D28; letter-spacing:-.03em; line-height:1.3; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.dv-ap .at small{display:block; font-size:8.2px; font-weight:800; color:#A79C8E; margin-top:1px;}
+.dv-ap .ar{flex:0 0 auto; font-size:10px; color:#D0A98F; font-weight:900;}
 
-  .ck{display:flex; align-items:flex-start; gap:9px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:10px 11px; margin-bottom:7px; box-shadow:0 1px 2px rgba(150,120,95,.05);}
-  .ck input{appearance:none; -webkit-appearance:none; width:18px; height:18px; border-radius:7px; border:1.5px solid #DCD2C0; flex:0 0 auto; margin:1px 0 0; position:relative; cursor:pointer; background:#fff;}
-  .ck input:checked{background:linear-gradient(150deg,#4E9A6B,#3E8F62); border-color:#3E8F62;}
-  .ck input:checked:after{content:"✓"; position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:#fff; font-size:11px; font-weight:900;}
-  .ck .txt{flex:1 1 auto; min-width:0;}
-  .ck .txt b{display:block; font-size:11.5px; font-weight:800; color:#332D28; letter-spacing:-.03em; line-height:1.3;}
-  .ck .txt span{display:block; font-size:9px; color:#A79C8E; margin-top:1px; font-weight:800;}
-  .ck .txt a{color:#B2446C; font-weight:900; text-decoration:underline; text-underline-offset:2px; text-decoration-color:#E7B9C9;}
-  .ck input:checked ~ .txt b{text-decoration:line-through; color:#A79F92;}
-  .ck-note{font-size:9.5px; color:#A79F92; text-align:center; margin:12px 0 0; letter-spacing:-.02em;}
-  .sec-title{font-size:10px; font-weight:900; color:#A0917E; letter-spacing:.04em; margin:4px 2px 8px;}
+/* ───────── 일정 타임라인 ───────── */
+.nextup{display:flex; gap:5px; overflow-x:auto; padding:0 0 6px; -webkit-overflow-scrolling:touch; scrollbar-width:none;}
+.nextup::-webkit-scrollbar{display:none;}
+.nextup span{
+  flex:0 0 auto; display:inline-flex; align-items:center; gap:3px; white-space:nowrap;
+  font-size:8.6px; font-weight:900; color:#7A6357; letter-spacing:-.03em;
+  background:rgba(255,255,255,.86); border:1px solid rgba(255,255,255,.95);
+  padding:4px 8px; border-radius:99px; box-shadow:0 2px 5px rgba(160,130,105,.10);
+}
+.nextup span b{color:#A8446A; font-weight:900;}
+.tlg{display:flex; gap:9px; margin-bottom:9px;}
+.tlg .date{
+  flex:0 0 48px; text-align:center; background:#fff; border:1px solid var(--line);
+  border-radius:13px; padding:6px 0; height:fit-content; box-shadow:var(--shadow-1);
+}
+.tlg .date b{display:block; font-size:12.5px; font-weight:900; letter-spacing:-.04em; color:#2B2722;}
+.tlg .date span{display:block; font-size:8px; color:#A79C8E; font-weight:900; margin-top:1px;}
+.tlg.today .date{background:linear-gradient(150deg,#C4587D,#E08A6C); border-color:transparent; box-shadow:0 6px 14px -8px rgba(196,88,125,.9);}
+.tlg.today .date b, .tlg.today .date span{color:#fff;}
+.tlg .evs{flex:1 1 auto; min-width:0; display:flex; flex-direction:column; gap:5px;}
+.ev{background:#fff; border:1px solid var(--line); border-radius:13px; padding:7px 10px; font-size:11px; font-weight:700; color:#3A342E; letter-spacing:-.03em; line-height:1.4; box-shadow:0 1px 2px rgba(150,120,95,.05);}
+.ev b{font-weight:900;}
+.ev small{display:block; font-size:9px; color:#A79C8E; margin-top:1px; font-weight:800;}
+.ev.isdone{opacity:.62; background:#FBF9F3;}
 
-  @media (prefers-reduced-motion: reduce){
-    *{animation:none !important; transition:none !important;}
-  }
-  @media (max-height:780px){
-    .hero{height:164px;}
-    .hero-photo{width:96px; height:96px; right:11px; top:11px; border-radius:20px;}
-    .goal .num{font-size:27px;}
-    .goal-sub{font-size:9px;}
-    .next{margin-top:5px;}
-    .strip{display:none;}
-    .stats{padding:7px 2px 6px;}
-    .stats b{font-size:15px;}
-    .card{padding:9px 9px 8px;}
-    .metric b{font-size:20px;}
-    .rows .row:nth-child(n+3){display:none;}
-  }
-  @media (max-height:720px){
-    .hero{height:150px;}
-    .hero-photo{width:86px; height:86px;}
-    .goal .num{font-size:24px;}
-    .kicker{font-size:8.6px; padding:2.5px 6px;}
-    .dday{font-size:9px; padding:2.5px 7px;}
-    .dday b{font-size:10.5px;}
-    .stats b{font-size:14px;}
-    .stats span{font-size:8.2px;}
-    .card-top h3{font-size:10.8px;}
-    .card-top{margin-bottom:5px;}
-    .metric{margin-bottom:4px;}
-    .metric b{font-size:19px;}
-    .track-note{display:none;}
-    .mini2{display:flex; gap:3px; margin:0 0 3px;}
-    .mini2 > div{flex:1 1 0; padding:1.5px 5px;}
-    .mini2 b{font-size:10px;}
-    .mini2 span{font-size:7px;}
-    .rows{gap:3px;}
-    .more{height:27px; font-size:9.6px;}
-    .stamp{font-size:7.6px; padding:3px 0 1px;}
-  }
+details.past{margin-top:3px; border-radius:16px; border:1px solid var(--line); background:rgba(255,255,255,.6); padding:0 9px;}
+details.past > summary{
+  list-style:none; cursor:pointer; display:flex; align-items:center; gap:6px; padding:11px 2px;
+  font-size:10.5px; font-weight:900; color:#8E7F6C; letter-spacing:-.02em;
+}
+details.past > summary::-webkit-details-marker{display:none;}
+details.past > summary small{margin-left:auto; font-size:8.6px; font-weight:800; color:#B0A292;}
+details.past > summary .chev{font-size:9px; color:#C2B4A0; transition:transform .18s ease;}
+details.past[open] > summary .chev{transform:rotate(90deg);}
+details.past .past-body{padding:2px 0 9px;}
+details.past .tlg{margin-bottom:7px;}
+details.past .ev{padding:6px 9px;}
+.ck-note{font-size:9.5px; color:#A79F92; text-align:center; margin:12px 0 0; letter-spacing:-.02em;}
+
+/* ───────── 결재 체크리스트 ───────── */
+.ck{display:flex; align-items:flex-start; gap:9px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:10px 11px; margin-bottom:7px; box-shadow:0 1px 2px rgba(150,120,95,.05);}
+.ck input{appearance:none; -webkit-appearance:none; width:18px; height:18px; border-radius:7px; border:1.5px solid #DCD2C0; flex:0 0 auto; margin:1px 0 0; position:relative; cursor:pointer; background:#fff;}
+.ck input:checked{background:linear-gradient(150deg,#4E9A6B,#3E8F62); border-color:#3E8F62;}
+.ck input:checked:after{content:"✓"; position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:#fff; font-size:11px; font-weight:900;}
+.ck .txt{flex:1 1 auto; min-width:0;}
+.ck .txt b{display:block; font-size:11.5px; font-weight:800; color:#332D28; letter-spacing:-.03em; line-height:1.3;}
+.ck .txt span{display:block; font-size:9px; color:#A79C8E; margin-top:1px; font-weight:800; line-height:1.45;}
+.ck .txt a{color:#B2446C; font-weight:900; text-decoration:underline; text-underline-offset:2px; text-decoration-color:#E7B9C9;}
+.ck input:checked ~ .txt b{text-decoration:line-through; color:#A79F92;}
+.ck.ap{background:linear-gradient(160deg,#FFFCF8,#FFF7F3); border-color:#F3E1D6;}
+.ck .txt b .who{display:inline-block; font-size:8px; font-weight:900; color:#A0784A; background:#F7EEE1; border-radius:6px; padding:1.5px 5px; margin-left:5px; letter-spacing:-.02em; vertical-align:1px; line-height:1.4; white-space:nowrap;}
+
+/* ───────── 하단 탭바 ───────── */
+.tabbar{
+  position:fixed; left:12px; right:12px; bottom:calc(8px + env(safe-area-inset-bottom));
+  max-width:456px; margin:0 auto; z-index:40;
+  background:rgba(255,255,255,.82);
+  border:1px solid rgba(255,255,255,.95);
+  border-radius:22px;
+  display:grid; grid-template-columns:repeat(4,1fr); padding:5px; gap:2px;
+  box-shadow:0 8px 26px -12px rgba(150,110,95,.55), 0 1px 0 rgba(255,255,255,.9) inset;
+  -webkit-backdrop-filter:blur(18px) saturate(160%); backdrop-filter:blur(18px) saturate(160%);
+}
+.tabbar button{
+  border:0; background:transparent; cursor:pointer;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px;
+  height:42px; border-radius:17px; color:#A29684; transition:background .18s ease, color .18s ease, transform .12s ease;
+}
+.tabbar button:active{transform:scale(.96);}
+.tabbar .ti{font-size:14px; line-height:1.05; filter:grayscale(.35); opacity:.8;}
+.tabbar .tl{font-size:8.6px; font-weight:900; letter-spacing:-.03em;}
+.tabbar button.on{
+  background:linear-gradient(150deg,#FFF0F5,#FFE6D8);
+  color:#A8446A;
+  box-shadow:0 3px 10px -5px rgba(196,88,125,.8), inset 0 1px 0 #fff;
+}
+.tabbar button.on .ti{filter:none; opacity:1;}
+.tabbar button.on .tl{color:#A8446A;}
+.tabbar .tbadge{
+  margin-left:3px; font-size:7.6px; font-weight:900; color:#fff; background:#C4587D; border-radius:99px; padding:0 4px; line-height:1.45;
+  font-feature-settings:"tnum";
+}
+
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important; transition:none !important;}
+}
+@media (max-height:740px){
+  .hero-photo{width:92px; height:92px;}
+  .hero-main{width:calc(100% - 98px);}
+  .goal .num{font-size:26px;}
+}
+
 </style>
 </head>
 <body>
@@ -517,325 +550,136 @@
 <div class="app">
 
   <!-- 상단 바 -->
-  <div class="topbar">
-    <div class="logo">ㅊ</div>
+  <header class="topbar">
+    <div class="logo" aria-hidden="true">🏢</div>
     <div class="titles">
-      <h1>단단콩 비서실</h1>
-      <span class="sub">DANDANKONG OFFICE</span>
+      <h1>단단콩 주식회사</h1>
+      <span class="sub">DANDANKONG CO., LTD.</span>
     </div>
-    <a class="jump" href="/benefit/" target="_blank" rel="noopener" aria-label="2026 청년·자취생 지원금 자가진단기 열기">🎁 지원금</a>
-    <span class="live"><i></i><span id="clock">09:30</span></span>
+    <span class="live"><i></i>LIVE</span>
+  </header>
+  <div class="asof">
+    <span class="adot"></span>
+    <span>2026.12.22 17:15 기준</span>
+    <span class="dd">D-<b>9</b></span>
+    <span class="clk" id="clock">17:15</span>
   </div>
 
-  <!-- 히어로: 12월 500만 원 목표 -->
-  <section class="hero" id="hero" data-sheet="goal">
-    <div class="hero-photo"><picture><source srcset="assets/office-cute-cat.webp" type="image/webp"><img src="assets/office-cute-cat.png" alt="안경 쓴 아기 고양이 CEO가 딸기라떼와 금화 곁에서 일하는 모습"></picture></div>
-    <div class="hero-body">
-      <div class="hero-row1">
-        <span class="kicker">🎯 12월 수익 목표</span>
-        <span class="dday">D-<b id="ddayNum">9</b></span>
-      </div>
-      <div class="goal"><span class="num">5,000,000</span><span class="won">원</span></div>
-      <div class="goal-sub">월 500만 · 하루 <b>166,667원</b>씩</div>
-      <span class="next">11:00 부크크/공모전 · 14:00 부블로그 · B2B 2일차</span>
-      <div class="strip">
-        <span><b>12/22</b> B2B 3차 2일차</span>
-        <span><b>12/24</b> 중기부 숏폼 마감</span>
-        <span><b>12/24</b> 도매꾹 3,000P</span>
-      </div>
-    </div>
-    <div class="hero-foot">
-      <div class="bar"><span class="fill" id="goalFill" style="width:3.8%"></span></div>
-      <div class="bar-legend">
-        <span>확정·예정 <b>191,721원</b></span>
-        <span class="pct" id="goalPct">3.8%</span>
-      </div>
-    </div>
-  </section>
+  <main class="pages">
 
-  <!-- 4칸 요약 -->
-  <div class="stats">
-    <div class="s1"><b>42<i>건</i></b><span>크몽 판매중</span></div>
-    <div class="s2"><b>1<i>건</i></b><span>아뜰리에 달빛</span></div>
-    <div class="s3"><b>18<i>건</i></b><span>공모전 접수</span></div>
-    <div class="s4"><b>11<i>건</i></b><span>체험단 진행</span></div>
-  </div>
+    <!-- ════════ 로비 ════════ -->
+    <section class="page on" id="page-lobby" aria-label="로비">
 
-  <!-- 2×2 카드 -->
-  <div class="grid">
+      <section class="hero" data-dept="ceo" role="button" tabindex="0" aria-label="CEO실 상세 보기 — 12월 500만 원 목표">
+        <div class="hero-photo"><picture><source srcset="assets/office-cute-cat.webp" type="image/webp"><img src="assets/office-cute-cat.png" alt="안경 쓴 아기 고양이 CEO가 딸기라떼와 금화 곁에서 일하는 모습"></picture></div>
+        <div class="hero-main">
+          <div class="hero-row1">
+            <span class="kicker">🎯 12월 수익 목표</span>
+            <span class="dday">D-<b>9</b></span>
+          </div>
+          <div class="goal"><span class="num">5,000,000</span><span class="won">원</span></div>
+          <div class="goal-sub">모은 돈 <b>191,721원</b> · 하루 <b>166,667원</b>씩</div>
+          <div class="hchips">
+            <span class="hchip">💻 새 맥북 목표</span>
+            <span class="hchip">🍒 순수익 <b>+185,721원</b></span>
+          </div>
+        </div>
+        <div class="hero-foot">
+          <div class="bar"><span class="fill" style="width:3.8%"></span></div>
+          <div class="bar-legend">
+            <span>191,721원 / 5,000,000원</span>
+            <span class="net">지출 6,000원 제외</span>
+            <span class="pct">3.8%</span>
+          </div>
+        </div>
+      </section>
 
-    <article class="card c1">
-      <div class="card-top"><span class="ic">📝</span><h3>체험단·기자단</h3><span class="badge">🛡️ 페널티 0</span></div>
-      <div class="metric"><b>11</b><span>건 진행</span></div>
-      <div class="track"><i style="width:29%"></i></div>
-      <p class="track-note"><span>오늘 완료 <b>1건</b></span><span>12월 38건 · 완료 30</span></p>
-      <div class="rows">
-        <div class="row"><span class="k">✅</span><span class="v">솔테라이브러리 <b>리뷰 등록 완료</b></span></div>
-        <div class="row"><span class="k">12/22</span><span class="v">오넨 · 족발신선생 <b>오늘 마감</b></span></div>
-        <div class="row"><span class="k">12/23</span><span class="v">알파 레드펌프 <b>리뷰 마감</b></span></div>
-        <div class="row"><span class="k">12/25</span><span class="v">효자동솥뚜껑 · 릴렉스파</span></div>
-        <div class="row"><span class="k">12/31</span><span class="v">오희숙 다시마크런치 <b>기한 연장</b></span></div>
+      <div class="brief">
+        <div class="pud" aria-hidden="true">🍮</div>
+        <div class="bubble">
+          <b class="bh">푸딩 브리핑</b>
+          <p>사장님, 오늘 <b>유튜브 11만 회 돌파</b> 했어요! 🎉 체험단 <b>22건 접수</b> · 부블로그 2027 제도 글 발행 완료 · 그림동화 1호 승인 대기 중이에요. <span class="g">결재할 일 7건</span>이 기다려요!</p>
+        </div>
       </div>
-      <button class="more" data-sheet="cheheomdan"><span>상세 보기</span><span class="ar">→</span></button>
-    </article>
 
-    <article class="card c2">
-      <div class="card-top"><span class="ic">🛍️</span><h3>스토어·수익</h3><span class="badge">아뜰리에 달빛</span></div>
-      <div class="metric"><b>42</b><span>건 판매 승인</span></div>
-      <div class="track"><i style="width:100%"></i></div>
-      <p class="track-note"><span>판매 <b>42</b> · 주문 1</span><span>마플샵 59종</span></p>
-      <div class="rows">
-        <div class="row"><span class="k">주문</span><span class="v">루네모아 니트비니 <b>발송중</b></span></div>
-        <div class="row"><span class="k">송장</span><span class="v">롯데택배 <b>263989948143</b></span></div>
-        <div class="row"><span class="k">크몽</span><span class="v"><b>판매 42건</b> · 12/21 3건 승인</span></div>
-        <div class="row"><span class="k">포스타입</span><span class="v">달력 배경화면 <b>8,000P 발행</b></span></div>
-        <div class="row"><span class="k">부크크</span><span class="v">1호 <b>입점 완료</b> · 2호 심사요청</span></div>
+      <div class="stats" aria-label="핵심 요약">
+        <div class="s1"><b>191,721<i>원</i></b><span>12월 수익</span></div>
+        <div class="s2"><b>111,345<i>회</i></b><span>유튜브 조회</span></div>
+        <div class="s3"><b class="mid">42건·87종</b><span>크몽·마플샵</span></div>
+        <div class="s4"><b>11<i>건</i></b><span>진행 체험단</span></div>
       </div>
-      <button class="more" data-sheet="store"><span>상세 보기</span><span class="ar">→</span></button>
-    </article>
 
-    <article class="card c3">
-      <div class="card-top"><span class="ic">🏆</span><h3>공모전·협찬</h3><span class="badge">🏆 18건</span></div>
-      <div class="metric"><b>18</b><span>건 접수 완료</span></div>
-      <div class="track"><i style="width:100%"></i></div>
-      <p class="track-note"><span>발표 대기 <b>16건</b></span><span>B2B 3차 <b>5/35</b> 발송</span></p>
-      <div class="rows">
-        <div class="row"><span class="k">엄브레러</span><span class="v"><b>서명 동의서 확보</b> · 12/24 마감</span></div>
-        <div class="row"><span class="k">11:00</span><span class="v"><b>부크크 2호</b> · 12월 공모전 발표</span></div>
-        <div class="row"><span class="k">12/25</span><span class="v">라온스테이 <b>가능 회신</b> · 보류</span></div>
-        <div class="row"><span class="k">12/23</span><span class="v">VIVID 콘테스트 발표</span></div>
-        <div class="row"><span class="k">12/24</span><span class="v">중기부 숏폼 <b>12:00 마감</b></span></div>
+      <div class="sec-h"><h3>🏢 7개 부서 바로가기</h3><button type="button" data-goto="dept">조직도 전체 →</button></div>
+      <div class="org-mini" aria-label="부서 바로가기 조직도">
+        <button type="button" class="oc ceo t-rose" data-dept="ceo"><span class="ohead"><span class="oic">👑</span><span class="oname">CEO실 · 대표이사 단단콩 CEO</span></span><span class="obody"><span class="okpi" style="display:block">월 500만 원 목표 · <b>D-9</b> · 새 맥북</span></span><span class="oar">→</span></button>
+        <button type="button" class="oc t-gold" data-dept="finance"><span class="ohead"><span class="oic">💸</span><span class="oname">재무·정산팀</span></span><span class="okpi">12월 합계 <b>191,721원</b> · 포인트 9곳</span><span class="oar">→</span></button>
+        <button type="button" class="oc t-pink" data-dept="marketing"><span class="ohead"><span class="oic">🎁</span><span class="oname">체험단·마케팅팀</span></span><span class="okpi">진행 <b>11건</b> · 오늘 22건 접수</span><span class="oar">→</span></button>
+        <button type="button" class="oc t-blue" data-dept="content"><span class="ohead"><span class="oic">🎬</span><span class="oname">콘텐츠·미디어팀</span></span><span class="okpi">유튜브 <b>111,345회</b> · 블로그 3개</span><span class="oar">→</span></button>
+        <button type="button" class="oc t-green" data-dept="commerce"><span class="ohead"><span class="oic">🛒</span><span class="oname">커머스·상품팀</span></span><span class="okpi">마플샵 <b>87종</b> · 크몽 42건</span><span class="oar">→</span></button>
+        <button type="button" class="oc t-violet" data-dept="digital"><span class="ohead"><span class="oic">📚</span><span class="oname">디지털·IP팀</span></span><span class="okpi">전자책 <b>4종</b> · 포스타입 14건</span><span class="oar">→</span></button>
+        <button type="button" class="oc t-coral" data-dept="strategy"><span class="ohead"><span class="oic">🏆</span><span class="oname">전략·공모전팀</span></span><span class="okpi">공모전 <b>18건</b> · 중기부 12/24</span><span class="oar">→</span></button>
       </div>
-      <button class="more" data-sheet="contest"><span>상세 보기</span><span class="ar">→</span></button>
-    </article>
 
-    <article class="card c4">
-      <div class="card-top"><span class="ic">📊</span><h3>블로그·정산</h3><span class="badge">553편</span></div>
-      <div class="metric"><b>3,682</b><span>명 · 본블로그 이웃</span></div>
-      <div class="mini2">
-        <div><b>553</b><span>본블로그</span></div>
-        <div><b>37</b><span>부블로그</span></div>
-      </div>
-      <p class="track-note"><span>12월 합계 <b>191,721원</b></span><span>순수익 +185,721</span></p>
-      <div class="rows">
-        <div class="row"><span class="k">정산</span><span class="v">서울오빠 <em>10,040원</em> 입금 완료</span></div>
-        <div class="row"><span class="k">유튜브</span><span class="v">9채널 <b>267편</b> · 104,267회</span></div>
-        <div class="row"><span class="k">포스타입</span><span class="v">달력 배경화면 <b>8,000P</b> 발행</span></div>
-        <div class="row"><span class="k">브런치</span><span class="v"><b>신규 가입</b> · 12/22 00:43</span></div>
-        <div class="row"><span class="k">도매꾹</span><span class="v">3,000P · <b>12/24 소멸</b></span></div>
-      </div>
-      <button class="more" data-sheet="channel"><span>상세 보기</span><span class="ar">→</span></button>
-    </article>
+      <div class="sec-h"><h3>🗳️ 오늘의 결재 · 확인 필요</h3><button type="button" data-goto="approve">전체 보기 →</button></div>
+      <div class="ap-prev" id="apPrev"></div>
+      <button type="button" class="ap-more" data-goto="approve">결재 탭에서 7건 모두 보기 →</button>
 
-  </div>
+      <p class="stamp">단단콩 주식회사 · 7개 부서 · 2026.12.22 17:15 기준</p>
+    </section>
 
-  <p class="stamp">2026.12.22 11:00 기준 · <b class="apptech">🍯헤이폴·📊두잇 · 매일 10:00 자동</b></p>
+    <!-- ════════ 부서 (조직도) ════════ -->
+    <section class="page" id="page-dept" aria-label="부서 조직도">
+      <div class="page-hd"><h2>🏢 조직도</h2><span>대표이사 단단콩 CEO · 7개 부서</span></div>
+    <div class="org">
+      <button type="button" class="org-ceo" data-dept="ceo">
+        <span class="crown">👑</span>
+        <span class="ct"><b>대표이사 · 단단콩 CEO</b><small>단단콩 주식회사 · 대표이사 직속 CEO실</small><em>월 500만 원 목표 · 191,721원 / 5,000,000원 · 3.8%</em></span>
+        <span class="car">→</span>
+      </button>
+      <div class="org-trunk"></div>
+      <div class="org-grid">
+      <button type="button" class="org-card t-gold" data-dept="finance"><span class="ohead"><span class="oic">💸</span><span class="oname">재무·정산팀</span></span><span class="orole">수입·지출·포인트</span><span class="okpi">12월 합계 <b>191,721원</b> · 입금 완료 10건 · 예정 4건</span><span class="ofoot">정산 현황 · 포인트 9곳 · 가계부<span class="ar">→</span></span></button>
+      <button type="button" class="org-card t-pink" data-dept="marketing"><span class="ohead"><span class="oic">🎁</span><span class="oname">체험단·마케팅팀</span></span><span class="orole">체험단·기자단·협찬</span><span class="okpi">진행 <b>11건</b> · 오늘 22건 접수 · B2B 3차 10/35</span><span class="ofoot">체험단 · 협찬 3차 · 12/25 숙박<span class="ar">→</span></span></button>
+      <button type="button" class="org-card t-blue" data-dept="content"><span class="ohead"><span class="oic">🎬</span><span class="oname">콘텐츠·미디어팀</span></span><span class="orole">유튜브·블로그·SNS</span><span class="okpi">유튜브 <b>111,345회</b> · 구독 124명 · 블로그 3개 · SNS</span><span class="ofoot">유튜브 9채널 · 블로그 · SNS<span class="ar">→</span></span></button>
+      <button type="button" class="org-card t-green" data-dept="commerce"><span class="ohead"><span class="oic">🛒</span><span class="oname">커머스·상품팀</span></span><span class="orole">스토어·마플샵·크몽</span><span class="okpi">마플샵 <b>87종</b> · 크몽 42건 · 루네모아 첫 주문</span><span class="ofoot">스마트스토어 · 마플샵 · 크몽<span class="ar">→</span></span></button>
+      <button type="button" class="org-card t-violet" data-dept="digital"><span class="ohead"><span class="oic">📚</span><span class="oname">디지털·IP팀</span></span><span class="orole">전자책·포스타입·스톡</span><span class="okpi">전자책 <b>4종</b> · 포스타입 14건 · 스티커 24종</span><span class="ofoot">전자책 · 포스타입 · 스톡<span class="ar">→</span></span></button>
+      <button type="button" class="org-card t-coral" data-dept="strategy"><span class="ohead"><span class="oic">🏆</span><span class="oname">전략·공모전팀</span></span><span class="orole">공모전·수익형 웹·미니앱</span><span class="okpi">공모전 <b>18건</b> · 중기부 숏폼 12/24 마감 · 미니앱 3종</span><span class="ofoot">공모전 · 수익형 웹 · 미니앱<span class="ar">→</span></span></button>
+      </div>
+    </div>
+    <p class="org-note">부서 카드를 누르면 그 팀의 현황·채널·링크·할 일이 열려요</p>
+    </section>
 
-  <!-- 하단 탭바 -->
-  <nav class="tabbar">
-    <button class="on" data-tab="home"><span class="ti">🏠</span><span class="tl">홈</span></button>
-    <button data-tab="schedule"><span class="ti">📅</span><span class="tl">일정</span></button>
-    <button data-tab="check"><span class="ti">✅</span><span class="tl">체크</span></button>
-    <button data-tab="apptech"><span class="ti">🪙</span><span class="tl">쌀먹</span></button>
-    <a class="go-tarot" href="/tarot/" target="_blank" rel="noopener" aria-label="달빛콩 타로 테스트 열기">
-      <span class="ti">🔮</span><span class="tl">타로</span>
-    </a>
-  </nav>
-</div>
-
-<!-- 상세 시트 -->
-<div class="sheet-wrap" id="sheetWrap">
-  <div class="scrim" data-close="1"></div>
-  <div class="sheet">
-    <div class="handle"></div>
-    <div class="sheet-hd">
-      <span class="dot" id="sheetDot"></span>
-      <h2 id="sheetTitle">상세</h2>
-      <button class="x" data-close="1">✕</button>
-    </div>
-    <div class="sheet-body" id="sheetBody"></div>
-  </div>
-</div>
-
-<!-- 일정 -->
-<div class="view" id="view-schedule">
-  <div class="view-hd"><h2>📅 마감 일정</h2><button class="close" data-close-view="1">홈으로</button></div>
-  <div class="view-body">
-    <div class="tlg">
-      <div class="date"><b>12/10</b><span>목</span></div>
-      <div class="evs">
-        <div class="ev isdone">크몽 서비스 <b>4건 승인</b> → 판매 <b>28건</b><small>15:48 명함 #901317 · 16:15 가계부·카피120·월세공제 3건</small></div>
-        <div class="ev isdone">🎬 <b>춘천MBC AI영상 공모전</b> 접수 완료<small>30~50초 · 대상 200만 원 · 결과 추후 공지</small></div>
-        <div class="ev isdone"><b>마리나페이</b> 본블로그 발행 완료<small>리뷰 링크 제출까지 마무리</small></div>
-        <div class="ev isdone">티블 <b>라부케 립마스크</b> 포스팅 완료<small>12/09 마감분 · 등록 확인</small></div>
-        <div class="ev isdone">리뷰플레이스 <b>3건 선정</b><small>예스폼 10,000P+엑셀(12/20) · 본(BON) 홀리데이(12/15) · 아개운(12/27)</small></div>
-        <div class="ev isdone">리얼리뷰 <b>동성제약 비오틴정</b> 접수<small>원고료 2만 원 · 초안 공유 12/13 · 발표일 12/10</small></div>
-        <div class="ev isdone">릴렉스파 <b>협업 가이드·전용링크</b> 수신<small>쿠팡 발송 → 12/11 도착 예정 · 도착 후 10일 내 릴스</small></div>
-        <div class="ev">도매꾹 <b>위탁판매 문의 답변 8건</b> 알림<small>답변 본문은 메일에 없음 · 사이트에서 확인</small></div>
-        <div class="ev">🛒 아뜰리에 달빛 <b>네이버쇼핑 2차 검수</b><small>결과 메일 아직 없음 · 최대 3영업일</small></div>
+    <!-- ════════ 일정 ════════ -->
+    <section class="page" id="page-schedule" aria-label="일정">
+      <div class="page-hd"><h2>📅 일정</h2><span>12/22 화 · 오늘 기준</span></div>
+      <div class="nextup" aria-label="다음 일정">
+        <span><b>12/23</b> VIVID 발표</span>
+        <span><b>12/23</b> 리뷰플레이스 9,670원</span>
+        <span><b>12/24</b> 중기부 숏폼 12:00 마감</span>
+        <span><b>12/28</b> 레뷰 3차 9,670원</span>
+        <span><b>1/5</b> 사운독 9,670원</span>
+        <span><b>1/15</b> 세이브택스 9,670원</span>
       </div>
-    </div>
-    <div class="tlg">
-      <div class="date"><b>12/11</b><span>금</span></div>
-      <div class="evs">
-        <div class="ev isdone">10:00 <b>보들해카스테라</b> 방문 완료<small>강남맛집 기자단 · 포스팅 12/14</small></div>
-        <div class="ev isdone">🌙 20:00 <b>풍향쪽갈비</b> 방문 완료<small>부천 심곡동 · 데일리뷰 방문형 · 캠페인 마감 12/16</small></div>
-        <div class="ev isdone">📝 <b>샘초롱 꽃볶이</b> 발행 + 링크 회신<small>18:47 hs@brandingshop.co.kr 회신 · 답장 대기</small></div>
-        <div class="ev isdone">크몽 <b>2건 승인</b> → 판매 <b>30건</b><small>16:40 가계부 플래너 7종 · 16:58 숏폼 5편 패키지</small></div>
-        <div class="ev isdone">레뷰 <b>[기자단] 플레이리스트 플랫폼</b> 선정<small>10:56 선정 메일 · 캠페인 1449490 · 가이드·마감일 확인 필요</small></div>
-        <div class="ev isdone">리얼리뷰 <b>동성제약 비오틴정</b> 선정<small>원고료 2만 원 · 초안 12/13 · 리뷰 12/14</small></div>
-        <div class="ev">🎀 인스타 <b>믹순 PDRN</b> 마감 · 업로드 확인 안 됨<small>12/09 → 12/11 연장 · 마감일 지남</small></div>
-        <div class="ev isdone">💸 아싸뷰 <b>4,351원</b> 입금 완료<small>12/11 포인트 환급(4,500P) · 3.3% 공제 · 12/16 입금 확인</small></div>
-        <div class="ev">📦 릴렉스파 <b>J230</b> 도착 확인<small>마감 12/25 · 도착 후 10일 내 릴스</small></div>
-      </div>
-    </div>
-    <div class="tlg">
-      <div class="date"><b>12/12</b><span>토</span></div>
-      <div class="evs">
-        <div class="ev isdone">💸 애드포스트 <b>17,300원</b> 입금 완료<small>네이버 블로그 광고 수익 · 입금 확인 메일 없음</small></div>
-        <div class="ev isdone">🎁 <b>지원금 자가진단기</b>(/benefit) 공개<small>23:02 커밋 · 2026 청년·자취생 지원금 12종 · 5문항 30초 진단</small></div>
-        <div class="ev isdone">↺ 지원금 진단기 절약 아이템 <b>2×2 그리드</b> 정리<small>23:06 커밋 · 모바일 390×844 확인</small></div>
-        <div class="ev isdone">🎬 인스타 <b>픽스하이 스르르깨</b> 릴스 준비<small>12/13 마감 → 12/14 첫 프레임 수정 후 업로드 완료</small></div>
-        <div class="ev">📝 리얼리뷰 <b>동성제약 비오틴정</b> 초안<small>공고 기준 초안 12/13 · 리뷰 마감 12/14</small></div>
-      </div>
-    </div>
-    <div class="tlg">
-      <div class="date"><b>12/13</b><span>일</span></div>
-      <div class="evs">
-        <div class="ev isdone">📝 리얼리뷰 <b>동성제약 비오틴정</b> 초안 제출<small>19:29 담당자 조환희 「검토 후 회신드리겠습니다」 · 리뷰 마감 12/14</small></div>
-        <div class="ev isdone">🏆 공모전 <b>5건 접수 완료</b><small>선봄 AI · 화이트샌즈 · 단종문화제 · 제주중앙여중 · 이오북스</small></div>
-        <div class="ev isdone">🎬 인스타 <b>픽스하이</b> 릴스 업로드 완료<small>12/14 업로드 · 담당자 보고 완료</small></div>
-        <div class="ev isdone">📖 유페이퍼 판매자 등록 · 전자책 1호 판매신청<small>부크크 가입·이메일 인증 · 직후 주민등록번호 삭제</small></div>
-        <div class="ev isdone">🛒 Gumroad <b>$7</b> 플래너 판매 개시<small>우리은행 계좌 원화 정산 연결 · 환불 불가 설정</small></div>
-        <div class="ev">⚡ VIVID 110크레딧 만료<small>콘테스트 발표 12/23</small></div>
-        <div class="ev">10:00 앱테크 · 10:34 자동 신청 · 14:00 부블로그 · 16:00 유튜브<small>18:00 당첨 확인 · 21:30 미니앱 16종 점검</small></div>
-      </div>
-    </div>
-    <div class="tlg">
-      <div class="date"><b>12/14</b><span>월</span></div>
-      <div class="evs">
-        <div class="ev isdone">🔮 선봄 AI 박람회 <b>달빛콩 타로 부스 공개</b> 확인<small>투표 12/15~21 · 발표 12/22</small></div>
-        <div class="ev isdone">💄 레뷰 <b>[솔테라이브러리] 폴인엔젤 오 드 퍼퓸</b> 선정<small>12/14 선정 확인 · 캠페인 마감일 확인 필요</small></div>
-        <div class="ev isdone">🎬 인스타 <b>픽스하이 스르르깨</b> 릴스 업로드<small>첫 프레임 수정 → 인스타 업로드 · 담당자 보고 완료</small></div>
-        <div class="ev">📝 리얼리뷰 <b>동성제약 비오틴정</b> 리뷰 마감<small>원고료 20,000원 · 담당자 초안 검토 회신 대기</small></div>
-        <div class="ev isdone">🍞 강남맛집 <b>보들해카스테라</b> 포스팅<small>12/11 10:00 방문 완료 · 얼굴 미노출 · 본블로그 발행 완료</small></div>
-        <div class="ev">📩 체험단 발표 <b>3건+</b> 확인<small>솔리몬 레몬즙 · 산소베개 · 구시아푸드마켓 (12/14 발표)</small></div>
-      </div>
-    </div>
-    <div class="tlg">
-      <div class="date"><b>12/15</b><span>화</span></div>
-      <div class="evs">
-        <div class="ev isdone">💸 레뷰 2차 <b>14,980원</b> 입금 완료<small>신청 16,000원 · 수수료 500원+3.3% 공제 · 12/15 통장 확인</small></div>
-        <div class="ev isdone">🎀 리뷰플레이스 <b>본(BON) 홀리데이</b> 발행 완료<small>13:03 본블로그 「BON 홀리데이 남자 선물 추천」 발행 · 10,000P</small></div>
-        <div class="ev isdone">📗 <b>본블로그·티스토리</b> 발행 완료<small>본블로그 12월 31편째 · 티스토리 27편(오늘 2편)</small></div>
-        <div class="ev isdone">🎬 인스타 <b>캐치뷰티 캐치티 스틱</b> 마감 완료<small>릴스 업로드 완료 · 얼굴 미노출</small></div>
-        <div class="ev isdone">✉️ 클루어 <b>글렌시카 원고 제출</b><small>18:56 원고 + 사진 8장 첨부 · 컨펌 답장 대기</small></div>
-        <div class="ev">🏆 충남 관광 공모 <b>발표</b><small>접수번호 22745 · 11:00 공지 없음 → <b>12/16 10:00·15:00 재확인</b></small></div>
-        <div class="ev">🔮 선봄 AI 박람회 <b>투표 시작</b><small>12/15~21 · <b>10표 이상</b> · 발표 12/22 · 1등 10만 원</small></div>
-        <div class="ev">🎥 릴렉스파 <b>J230 숏폼 업로드 기간 시작</b><small>12/15~25 · 릴스·쇼츠 세로 영상 · 게시물 링크 회신</small></div>
-      </div>
-    </div>
-    <div class="tlg">
-      <div class="date"><b>12/16</b><span>수</span></div>
-      <div class="evs">
-        <div class="ev">🏥 <b>병원 소변검사 재진</b><small>12/09 → 12/16 연기 · 검사 결과 확인</small></div>
-        <div class="ev isdone">💸 리뷰플레이스 <b>19,340원</b> 입금 완료<small>2만 원 재신청분 · 3.3% 공제 · 12/16 통장 확인</small></div>
-        <div class="ev">🍖 데일리뷰 <b>풍향쪽갈비</b> 캠페인 마감<small>12/11 방문 완료 · 리뷰 등록까지</small></div>
-        <div class="ev">🦷 레뷰 <b>리브러쉬</b> 광채 치아미백 키트 본블로그 마감<small>캠페인 1447297 · 공정위 문구 필수</small></div>
-        <div class="ev">🏆 충남 관광 공모 <b>발표</b><small>접수번호 22745 · <b>10:00·15:00 확인</b></small></div>
-        <div class="ev">🏆 한전KPS·국가시범도시 <b>발표 11:00</b></div>
-        <div class="ev">📚 부크크 1호 <b>심사 추적</b><small>10:00·17:00 확인 · 반려분 수정 재제출</small></div>
-        <div class="ev isdone">🧂 카카오체험단 <b>오행 액막이 소금단지</b> 포스팅 완료<small>사진·영상 5장 + 200자 이상</small></div>
-        <div class="ev">10:00 앱테크 · 10:30 자동 신청 · 14:00 부블로그 · 16:00 유튜브<small>18:00 당첨 확인 · 21:30 미니앱 16종 점검</small></div>
-      </div>
-    </div>
-    <div class="tlg">
-      <div class="date"><b>12/17</b><span>목</span></div>
-      <div class="evs">
-        <div class="ev isdone">🎀 파블로 <b>보네르타올</b> 마감 완료<small>12/10 → 12/17 연장 · 12/16 21:00 발행 · 리뷰 링크 등록 확인</small></div>
-        <div class="ev isdone">🧼 레뷰 <b>피즈랩 발포 고체 표백제 40정</b> 완료<small>캠페인 1447192 · 배송형 · 리뷰 등록 완료</small></div>
-        <div class="ev isdone">🍔 강남맛집 <b>왓더버거</b> 기자단 마감 완료<small>12/16 23:30 발행 · 리뷰 등록 확인</small></div>
-        <div class="ev">📚 부크크 1호 <b>심사 확인(731751)</b><small>10:00 확인 · 반려분 수정 재제출 · 2호 임시서재 730007 검수 대기</small></div>
-        <div class="ev">💊 리얼리뷰 <b>동성제약 비오틴정</b> 검수·광고 승인 대기<small>12/16 09:29 회신 · 승인 완료 후 개별 연락·포인트 지급 안내</small></div>
-        <div class="ev">10:00 앱테크 · 10:30 자동 신청 · 14:00 부블로그 · 16:00 유튜브 9채널<small>18:00 당첨 확인 · 21:30 미니앱 15종 점검</small></div>
-      </div>
-    </div>
-    <div class="tlg">
-      <div class="date"><b>12/18</b><span>금</span></div>
-      <div class="evs">
-        <div class="ev isdone">📚 부크크 1호 <b>서점 입점 완료</b> · 2호 도서제출<small>1호 731751 · 6,900원 · ISBN 9791112409096 · 외부서점 5곳 유통신청 진행 중 / 2호 732192 심사요청</small></div>
-        <div class="ev isdone">🏆 <b>밀양 AI 포스터</b>·<b>호남권 반도체</b> 발표 → <b>미선정</b><small>밀양시 공고 제2026-2988호(수상 3명) · 전남TP 「한반도 체인밸리」 1건 선정 · 12/18 확인</small></div>
-        <div class="ev isdone">🎀 리뷰플레이스 <b>폴햄 26FW</b> 발행·리뷰 등록 완료<small>10,000P · 12/18 발행·등록 완료 · 3.3% 공제 후 9,670원 12/25~29 입금 예정</small></div>
-        <div class="ev">🥛 버커 <b>서리태콩 두유 3박스</b> 발행 시작<small>발행 12/18~27 · 본블로그</small></div>
-        <div class="ev">📖 유페이퍼 1·2호 검수 · OGQ·그로블 반영<small>OGQ 「똥머리 모찌의 하루!」 심사 통과 · 그로블 첫 상품 게시 완료</small></div>
-        <div class="ev">10:00 앱테크 · 10:30 자동 신청 · 14:00 부블로그 · 16:00 유튜브 9채널<small>18:00 당첨 확인 · 21:30 미니앱 15종 점검</small></div>
-      </div>
-    </div>
-    <div class="tlg">
-      <div class="date"><b>12/19</b><span>토</span></div>
-      <div class="evs">
-        <div class="ev isdone">📝 <b>예스폼 기자단</b> 발행·리뷰 등록 완료<small>10,000P + 자금관리 엑셀 파일 · 12/19 발행·리뷰 등록 완료 · 원래 마감 12/20</small></div>
-        <div class="ev isdone">📝 <b>단단한 일상 꿀머니</b> 부블로그 「겨울철 패딩 세탁법」 발행 완료<small>공개 37편(12월 17편) · 이웃 283명 · 오늘 방문 2,156명 · 전체 33,758명</small></div>
-        <div class="ev">🎭 <b>뮤지컬 썸데이</b> (혜화 무하아트센터)<small>16:20~18:00 · 문화지원금 2인 4,000원 · <b>실물 관람권 2장 지참 필수</b></small></div>
-        <div class="ev isdone">📝 <b>미스터아빠</b> 19:00 정상 발행 완료<small>오픈채팅 체험단 · 「동네마트 공동구매 AI 상품추천, 미스터아빠 공동구매 플랫폼 미리보기」 · 사진 16장 · 19:07 실사 확인</small></div>
-        <div class="ev">🌿 내일 마감 · 티블 <b>박남매 맥문동진액 10포</b><small>12/20(일) 마감 · 초안 전달 완료 · 사진 5~6장</small></div>
-        <div class="ev">🌡️ 부천 · 최저 -5°C / 최고 1°C · 미세먼지 좋음<small>춥고 흐림 · 따뜻하게 입고 나가기</small></div>
-        <div class="ev">10:00 앱테크 · 10:30 자동 신청 · 14:00 부블로그 · 16:00 유튜브 9채널<small>18:00 당첨 확인 · 21:30 단단콩 스튜디오 점검</small></div>
-      </div>
-    </div>
-    <div class="tlg">
-      <div class="date"><b>12/20</b><span>일</span></div>
-      <div class="evs">
-        <div class="ev isdone">✅ 티블 <b>박남매 맥문동진액 10포</b> 리뷰 등록 완료<small>12/20 마감분 · 12/17 → 12/20(일) 연장 · 발행·리뷰 등록 완료 확인</small></div>
-        <div class="ev isdone">✅ 레뷰 <b>사운독</b> 리뷰 등록 완료<small>12/20 마감분 · 발행·리뷰 등록 완료 확인 · 1/5 입금 예정 9,670원 (3.3% 공제)</small></div>
-        <div class="ev isdone">✅ 레뷰 <b>플레이리스트 플랫폼</b> (기자단) 완료<small>12/20 마감분 · 기자단 · 완료 확인</small></div>
-        <div class="ev isdone">✅ 레뷰 <b>살림백서 세탁세제</b> 리뷰 등록 완료<small>12/20 마감분 · 19:00 본블로그 발행 · 19:13 레뷰 리뷰 등록 완료 확인 · AI 작성 금지</small></div>
-        <div class="ev isdone">💸 <b>미스터아빠</b> 원고료 <b>19,340원</b> 입금 완료<small>20,000원에서 3.3% 660원 공제 · 12/19 19:00 본블로그 발행분 · 오픈채팅 체험단</small></div>
-        <div class="ev isdone">✅ 리뷰플레이스 <b>플리에 힐링 세안 루틴</b> 마감<small>12/08 선정 · 배송형 · 올리브영 A000001005321 · 클렌징 리뷰 · <b>12/21 15:50 발행·리뷰 등록 완료</b></small></div>
-        <div class="ev">🎬 <b>엄브레러 AI 영상 확인 회신 대기</b><small>03:41 회신 「거의 제작 중이신 AI 영상 볼 수 있을까요? 확인 후 협조」 · 서명 요청 기한 12/22 · 공모 마감 12/24 12시</small></div>
-        <div class="ev">⏰ 10:00 <b>진우린 한끼지기 12월 후기</b> 알림<small>나주곰탕 3팩 + 소불고기 1+1 · 후기 작성</small></div>
-        <div class="ev isdone">📝 리뷰플레이스 <b>신규 11건 신청 완료</b><small>10:56 접수 · 신청 캠페인 <b>279 → 290건</b> · 발표 12/23~29</small></div>
-        <div class="ev isdone">🛒 <b>루네모아 첫 주문</b> · 니트 비니 브라운 1건 <b>발송중</b><small>12/21 15:01 도매꾹 발송 완료 · 롯데택배 263989948143 · OR77860666 · 9,200원(가상계좌 6,200 + 포인트 3,000P) · 스마트스토어 판매 금액 확인 필요</small></div>
-        <div class="ev">🎵 <b>제주어 AI 음악 경진대회</b> 접수 마감<small>12/20 자정 · 참가자 단톡방 안내 · WASMA 회원인증</small></div>
-        <div class="ev">🌡️ 부천 · 최고 3°C / 최저 -7°C · 미세먼지 좋음<small>대체로 맑음 · 현재 -6°C(체감 -8°C) · 따뜻하게 입고 나가기</small></div>
-        <div class="ev">10:00 앱테크 · 10:30 자동 신청 · 14:00 부블로그 · 16:00 유튜브 9채널<small>18:00 당첨 확인 · 21:30 단단콩 스튜디오 점검</small></div>
-      </div>
-    </div>
-    <div class="tlg">
-      <div class="date"><b>12/21</b><span>월</span></div>
-      <div class="evs">
-        <div class="ev">🔮 <b>선봄 AI 박람회 투표 마감</b><small>오늘까지 · 10표 이상 · 달빛콩 타로 · 발표 12/22 · 1등 10만 원</small></div>
-        <div class="ev isdone">🏆 <b>11:00 12월 공모전 발표 확인</b><small>화이트샌즈 아직 미발표(사이트·메일 기준) · 건전한 낚시문화 수필은 <b>12/23~24경 발표</b>로 연기 · 사무국 메일</small></div>
-        <div class="ev isdone">🏨 <b>12/25 숙박 협찬</b> — 라온스테이 가능 · 래디언트·리베로 마감<small>라온스테이 17:03 주니어 스위트·추가금 0원 · 포포몬 닉네임 회신 요청 · 보류 · 포항·목포 회신 대기</small></div>
-        <div class="ev isdone">🎬 <b>엄브레러 서명 동의서 확보</b><small>12/21 10:34 동의서 PDF 도착 · 중기부 숏폼 공모전 마감 12/24 12:00</small></div>
-        <div class="ev isdone">🛒 <b>루네모아 스마트스토어 첫 주문</b> 니트 비니 <b>발송중</b><small>12/21 15:01 도매꾹 발송 완료 · 롯데택배 263989948143 · OR77860666</small></div>
-        <div class="ev isdone">✅ 리뷰플레이스 <b>플리에 힐링 세안 루틴</b> 리뷰 등록 완료<small>12/20 마감분 · 15:50 본블로그 발행·리뷰 등록 완료 · 올리브영 바를 차콜 멜팅 클렌징밤 · A000001005321</small></div>
-        <div class="ev isdone">✅ 링블 <b>쿠프 밤부힙허거 생리팬티</b> 발행·리뷰 등록 완료<small>12/21 22:00 본블로그 공개 발행 확인 · 「생리 기간에 편한 밤부힙허거 생리팬티 솔직 후기」 · 링블 리뷰 등록 완료 · blog.naver.com/lovely_951012/224525265527</small></div>
-        <div class="ev isdone">✅ 강남맛집 <b>제이앤랩 마리아주 향수 30ml</b> 발행·리뷰 등록 완료<small>12/21 19:30 본블로그 발행(224525224419) · 강남맛집 리뷰 등록 완료 · 향수 리뷰</small></div>
-        <div class="ev isdone">💸 서울오빠 <b>10,400P</b> 환급 → <b>10,040원</b> 입금 완료<small>12/21 입금 · 입금자명 (주)유니파이 · 3.3% 공제 실수령(예정 10,057원 대비 -17원)</small></div>
-        <div class="ev">🎵 <b>제주어 AI 음악 경진대회</b> 심사 시작<small>12/21 심사 시작 · 12/27 최종 5곡 단톡방 투표 · 12/31 발표</small></div>
-        <div class="ev isdone">🛍️ 크몽 <b>3건 승인</b> → 판매 <b>42건</b><small>10:25 반려동물 AI 일러스트·인스타 하이라이트 커버 · 14:11 모바일 청첩장 초대장</small></div>
-        <div class="ev isdone">📝 포스타입 <b>2027 감성 달력 배경화면 팩</b> 유료 발행<small>8,000P · 1~6월 12장 · PNG 4개 분할 + JPG 12장 · 중복 JPG 글은 휴지통 이동</small></div>
-        <div class="ev">📦 도매꾹 위탁 문의 답변 <b>16건</b> 등록<small>14:46~22:07 도착 · 보리별 집게핀 숨김 처리분은 메일 재문의 발송</small></div>
-        <div class="ev">🌿 인스타 <b>오희숙 다시마크런치</b> 리뷰 기한 <b>~12/31</b> 조정<small>제품 발송 지연 안내(18:21) · 사진 3장+ 또는 영상 1건 · @ohs_bougak 태그</small></div>
-        <div class="ev">10:00 앱테크 · 10:30 자동 신청 · 14:00 부블로그 · 16:00 유튜브 9채널<small>18:00 당첨 확인 · 21:30 단단콩 스튜디오 점검</small></div>
-      </div>
-    </div>
     <div class="tlg today">
       <div class="date"><b>12/22</b><span>화 · 오늘</span></div>
       <div class="evs">
-        <div class="ev">09:40 <b>B2B·협찬 3차 2일차 5통 발송</b><small>가드니아 · 크린몰 · 작심 스터디카페 · 에이오유 · 잇츠스킨 · 매일 09:40 자동</small></div>
-        <div class="ev isdone">✅ 📝 <b>10:00 부블로그 발행 완료</b><small>「2027년 1월부터 달라지는 제도 혜택 총정리」 · 10:00 공개 확인 · blog.naver.com/honeydandan/224525448895</small></div>
-        <div class="ev">🪙 10:00 <b>헤이폴·두잇서베이</b> 출석·설문<small>매일 10:00 자동 · 헤이폴 20P · 두잇서베이 7P</small></div>
-        <div class="ev">📋 10:30 신규 <b>체험단·기자단 자동 신청</b><small>전 플랫폼 신청 · 신청 뒤 발표 확인</small></div>
-        <div class="ev">📚 11:00 <b>부크크 2호 심사 결과 확인</b> · 12월 공모전 발표 확인<small>2호 732192 심사요청 · 화이트샌즈·낚시 수필 결과 확인</small></div>
-        <div class="ev">🌱 <b>브런치 신규 가입</b> 확인<small>12/22 00:43 환영 메일 · 작가 신청은 추후</small></div>
-        <div class="ev">🏨 <b>진주 라온스테이 12/25 숙박</b> 확정 여부<small>주니어 스위트·추가금 0원 · 포포몬 닉네임 회신 요청 · 보류 · 포항·목포 회신 대기</small></div>
-        <div class="ev isdone">✅ 레뷰 <b>솔테라이브러리</b> 폴인엔젤 오 드 퍼퓸 발행·리뷰 등록 완료<small>10:52 본블로그 발행(224526204396) · 레뷰 리뷰 등록 완료 · 캠페인 1449583</small></div>
-        <div class="ev">오넨 <b>2주 사용 기록 알림</b> · 족발신선생 방문 후기<small>족발신선생은 월~목 18~21시·2일 전 예약</small></div>
-        <div class="ev">14:00 부블로그 초안 · 16:00 유튜브 9채널<small>18:00 당첨 확인 · 21:30 미니앱 점검</small></div>
+        <div class="ev">09:40 <b>B2B·협찬 3차 2일차 5통 발송</b><small>가드니아 · 크린몰 · 작심 스터디카페 · 에이오유 · 잇츠스킨 · 누적 10/35</small></div>
+        <div class="ev isdone">✅ 10:00 <b>부블로그 「2027년 1월부터 달라지는 제도 혜택 총정리」 발행 완료</b><small>blog.naver.com/honeydandan/224525448895 · 단단한 일상 꿀머니</small></div>
+        <div class="ev isdone">✅ 10:00 <b>헤이폴·두잇서베이 출석·설문</b><small>헤이폴 35P · 두잇서베이 14P · 매일 10:00 자동</small></div>
+        <div class="ev isdone">✅ 10:30 <b>체험단·기자단 신규 22건 접수</b><small>리뷰플레이스 19 · 포블로그 2 · 포포몬 1 · 와인·생필품·고액 기자단</small></div>
+        <div class="ev isdone">✅ 10:52 레뷰 <b>솔테라이브러리</b> 폴인엔젤 오 드 퍼퓸 발행·리뷰 등록 완료<small>본블로그 224526204396 · 캠페인 1449583</small></div>
+        <div class="ev">11:00 <b>부크크 2호 심사 결과 · 12월 공모전 발표 확인</b><small>2호 732192 심사중 · 화이트샌즈 미발표</small></div>
+        <div class="ev isdone">✅ 🌱 <b>브런치 신규 가입</b><small>12/22 00:43 환영 메일 · 작가 신청은 추후</small></div>
+        <div class="ev isdone">✅ 📖 <b>AI 그림동화 1호</b> 유페이퍼 승인신청<small>『달빛 아래 작은 고양이의 겨울 편지』 · 도서번호 1237463 · 6,900원 · 승인대기</small></div>
+        <div class="ev">🎨 <b>애디움 상품 페이지 시안</b> 수신<small>무료 제작 시안 · 답장 대기 · 「유튜브 6개 채널 중 선택」 → 9채널 확인</small></div>
+        <div class="ev">📦 도매꾹 위탁 문의 <b>답변 15건 추가</b><small>12:40 이후 도착 · 위탁 가능한 상품 추리기</small></div>
+        <div class="ev isdone">✅ 16:00 <b>유튜브 9채널 점검</b> — 11만 회 돌파<small>구독 124명 · 공개 283편 · 총 조회 111,345회 (+4,370) · 새 영상 7편 정리 · 미답변 댓글 0건</small></div>
+        <div class="ev">🛍️ <b>마플샵 신규 11종 초안</b> · 투명 PNG 3종 완성<small>기존 공개 87종과 중복 0건 · 등록 보류 · 마플샵 87종 실사 확인</small></div>
+        <div class="ev isdone">✅ 💰 <b>12월 수익·사이트 포인트 총정리</b><small>12월 합계 191,721원 · 순수익 +185,721원 · 1월 별도 19,340원</small></div>
+        <div class="ev">18:00 당첨 확인 · 21:30 미니앱 점검<small>리뷰플레이스·레뷰·링블·포포몬 발표 확인 · 단단콩 스튜디오 6개 방</small></div>
       </div>
     </div>
+
     <div class="tlg">
       <div class="date"><b>12/23</b><span>수</span></div>
       <div class="evs">
@@ -845,6 +689,7 @@
         <div class="ev">💸 리뷰플레이스 2차 <b>9,670원</b> 입금 예정<small>10,000P 출금분 · 3.3% 공제</small></div>
         <div class="ev">💸 예스폼 스마트스토어 기자단 <b>9,670원</b> 입금 예정<small>리뷰플레이스 10,000P · 12/19 리뷰 등록 완료 · 3.3% 공제 · 12/23~27 입금 예정</small></div>
         <div class="ev">🏆 VIVID 콘테스트 발표<small>「패트와 매트」 심사 통과 건</small></div>
+        <div class="ev">💸 19:00 <b>리뷰플레이스 10,000P</b> 출금 신청 재확인<small>예스폼 기자단 10,000P · 출금 기준·가능 여부 확인</small></div>
       </div>
     </div>
     <div class="tlg">
@@ -853,6 +698,7 @@
         <div class="ev">🎬 <b>중소벤처기업부 숏폼 공모전(AI 영상)</b> 마감<small>12/24(목) 12:00 · 작품 「비 오는 날, 가게 바닥은 누가 닦나」 · 엄브레러 서명 동의서 확보(12/21)</small></div>
         <div class="ev">충남 자치경찰위 교통안전 공모<small>접수번호 22897</small></div>
         <div class="ev">🪙 도매꾹 <b>3,000P 소멸</b><small>12/24 23:59까지 · 배송비·상품비 결제에 사용</small></div>
+        <div class="ev">🏆 <b>이오북스 로고 · 단종문화제 슬로건</b> 발표<small>시안 A 「페이지가 새싹이 되다」 · 「육십 년, 다시 피는 봄」 · 대상 100만 원</small></div>
       </div>
     </div>
     <div class="tlg">
@@ -871,6 +717,7 @@
       <div class="date"><b>12/27</b><span>일</span></div>
       <div class="evs">
         <div class="ev">🥛 버커 <b>서리태콩 두유 3박스</b> 발행 마감<small>발행 12/18~27</small></div>
+        <div class="ev">🎵 제주어 AI 음악 경진대회 <b>최종 5곡 투표</b><small>공식 단톡방 투표 · 12/31 발표 · 총상금 600만 원</small></div>
       </div>
     </div>
     <div class="tlg">
@@ -884,7 +731,9 @@
     <div class="tlg">
       <div class="date"><b>12/31</b><span>목</span></div>
       <div class="evs"><div class="ev"><b>12월 목표 5,000,000원</b> 마감일<small>하루 166,667원 · 12/22 기준 D-9</small></div>
-        <div class="ev">🌿 인스타 <b>오희숙전통부각 다시마크런치</b> 리뷰 마감<small>~12/31로 조정 · 사진 3장+ 또는 영상 1건 · @ohs_bougak 태그 · 완료 URL 회신</small></div></div>
+        <div class="ev">🌿 인스타 <b>오희숙전통부각 다시마크런치</b> 리뷰 마감<small>~12/31로 조정 · 사진 3장+ 또는 영상 1건 · @ohs_bougak 태그 · 완료 URL 회신</small></div>
+        <div class="ev">🎵 제주어 AI 음악 경진대회 <b>발표</b><small>12/21 심사 시작 · 12/27 최종 5곡 투표 · 총상금 600만 원</small></div>
+      </div>
     </div>
     <div class="tlg">
       <div class="date"><b>01/05</b><span>화</span></div>
@@ -894,58 +743,230 @@
       <div class="date"><b>01/15</b><span>금</span></div>
       <div class="evs"><div class="ev">세이브택스 원고료 <b>9,670원</b> 입금 예정<small>10,000원에서 3.3% 공제 · 2027년 1월 · 12월 목표에는 미포함</small></div></div>
     </div>
-    <p class="ck-note">2026.12.22 기준 확인된 일정만 담았어요</p>
+    
+
+      <details class="past">
+        <summary><span class="chev">▶</span><span>🗂️ 지난 일정</span><small>12/10 ~ 12/21 · 12일</small></summary>
+        <div class="past-body">
+  <div class="tlg">
+    <div class="date"><b>12/10</b><span>목</span></div>
+    <div class="evs">
+      <div class="ev isdone">크몽 서비스 <b>4건 승인</b> → 판매 <b>28건</b><small>15:48 명함 #901317 · 16:15 가계부·카피120·월세공제 3건</small></div>
+      <div class="ev isdone">🎬 <b>춘천MBC AI영상 공모전</b> 접수 완료<small>30~50초 · 대상 200만 원 · 결과 추후 공지</small></div>
+      <div class="ev isdone"><b>마리나페이</b> 본블로그 발행 완료<small>리뷰 링크 제출까지 마무리</small></div>
+      <div class="ev isdone">티블 <b>라부케 립마스크</b> 포스팅 완료<small>12/09 마감분 · 등록 확인</small></div>
+      <div class="ev isdone">리뷰플레이스 <b>3건 선정</b><small>예스폼 10,000P+엑셀(12/20) · 본(BON) 홀리데이(12/15) · 아개운(12/27)</small></div>
+      <div class="ev isdone">리얼리뷰 <b>동성제약 비오틴정</b> 접수<small>원고료 2만 원 · 초안 공유 12/13 · 발표일 12/10</small></div>
+      <div class="ev isdone">릴렉스파 <b>협업 가이드·전용링크</b> 수신<small>쿠팡 발송 → 12/11 도착 예정 · 도착 후 10일 내 릴스</small></div>
+      <div class="ev">도매꾹 <b>위탁판매 문의 답변 8건</b> 알림<small>답변 본문은 메일에 없음 · 사이트에서 확인</small></div>
+      <div class="ev">🛒 아뜰리에 달빛 <b>네이버쇼핑 2차 검수</b><small>결과 메일 아직 없음 · 최대 3영업일</small></div>
+    </div>
   </div>
-</div>
+  <div class="tlg">
+    <div class="date"><b>12/11</b><span>금</span></div>
+    <div class="evs">
+      <div class="ev isdone">10:00 <b>보들해카스테라</b> 방문 완료<small>강남맛집 기자단 · 포스팅 12/14</small></div>
+      <div class="ev isdone">🌙 20:00 <b>풍향쪽갈비</b> 방문 완료<small>부천 심곡동 · 데일리뷰 방문형 · 캠페인 마감 12/16</small></div>
+      <div class="ev isdone">📝 <b>샘초롱 꽃볶이</b> 발행 + 링크 회신<small>18:47 hs@brandingshop.co.kr 회신 · 답장 대기</small></div>
+      <div class="ev isdone">크몽 <b>2건 승인</b> → 판매 <b>30건</b><small>16:40 가계부 플래너 7종 · 16:58 숏폼 5편 패키지</small></div>
+      <div class="ev isdone">레뷰 <b>[기자단] 플레이리스트 플랫폼</b> 선정<small>10:56 선정 메일 · 캠페인 1449490 · 가이드·마감일 확인 필요</small></div>
+      <div class="ev isdone">리얼리뷰 <b>동성제약 비오틴정</b> 선정<small>원고료 2만 원 · 초안 12/13 · 리뷰 12/14</small></div>
+      <div class="ev">🎀 인스타 <b>믹순 PDRN</b> 마감 · 업로드 확인 안 됨<small>12/09 → 12/11 연장 · 마감일 지남</small></div>
+      <div class="ev isdone">💸 아싸뷰 <b>4,351원</b> 입금 완료<small>12/11 포인트 환급(4,500P) · 3.3% 공제 · 12/16 입금 확인</small></div>
+      <div class="ev">📦 릴렉스파 <b>J230</b> 도착 확인<small>마감 12/25 · 도착 후 10일 내 릴스</small></div>
+    </div>
+  </div>
+  <div class="tlg">
+    <div class="date"><b>12/12</b><span>토</span></div>
+    <div class="evs">
+      <div class="ev isdone">💸 애드포스트 <b>17,300원</b> 입금 완료<small>네이버 블로그 광고 수익 · 입금 확인 메일 없음</small></div>
+      <div class="ev isdone">🎁 <b>지원금 자가진단기</b>(/benefit) 공개<small>23:02 커밋 · 2026 청년·자취생 지원금 12종 · 5문항 30초 진단</small></div>
+      <div class="ev isdone">↺ 지원금 진단기 절약 아이템 <b>2×2 그리드</b> 정리<small>23:06 커밋 · 모바일 390×844 확인</small></div>
+      <div class="ev isdone">🎬 인스타 <b>픽스하이 스르르깨</b> 릴스 준비<small>12/13 마감 → 12/14 첫 프레임 수정 후 업로드 완료</small></div>
+      <div class="ev">📝 리얼리뷰 <b>동성제약 비오틴정</b> 초안<small>공고 기준 초안 12/13 · 리뷰 마감 12/14</small></div>
+    </div>
+  </div>
+  <div class="tlg">
+    <div class="date"><b>12/13</b><span>일</span></div>
+    <div class="evs">
+      <div class="ev isdone">📝 리얼리뷰 <b>동성제약 비오틴정</b> 초안 제출<small>19:29 담당자 조환희 「검토 후 회신드리겠습니다」 · 리뷰 마감 12/14</small></div>
+      <div class="ev isdone">🏆 공모전 <b>5건 접수 완료</b><small>선봄 AI · 화이트샌즈 · 단종문화제 · 제주중앙여중 · 이오북스</small></div>
+      <div class="ev isdone">🎬 인스타 <b>픽스하이</b> 릴스 업로드 완료<small>12/14 업로드 · 담당자 보고 완료</small></div>
+      <div class="ev isdone">📖 유페이퍼 판매자 등록 · 전자책 1호 판매신청<small>부크크 가입·이메일 인증 · 직후 주민등록번호 삭제</small></div>
+      <div class="ev isdone">🛒 Gumroad <b>$7</b> 플래너 판매 개시<small>우리은행 계좌 원화 정산 연결 · 환불 불가 설정</small></div>
+      <div class="ev">⚡ VIVID 110크레딧 만료<small>콘테스트 발표 12/23</small></div>
+      <div class="ev">10:00 앱테크 · 10:34 자동 신청 · 14:00 부블로그 · 16:00 유튜브<small>18:00 당첨 확인 · 21:30 미니앱 16종 점검</small></div>
+    </div>
+  </div>
+  <div class="tlg">
+    <div class="date"><b>12/14</b><span>월</span></div>
+    <div class="evs">
+      <div class="ev isdone">🔮 선봄 AI 박람회 <b>달빛콩 타로 부스 공개</b> 확인<small>투표 12/15~21 · 발표 12/22</small></div>
+      <div class="ev isdone">💄 레뷰 <b>[솔테라이브러리] 폴인엔젤 오 드 퍼퓸</b> 선정<small>12/14 선정 확인 · 캠페인 마감일 확인 필요</small></div>
+      <div class="ev isdone">🎬 인스타 <b>픽스하이 스르르깨</b> 릴스 업로드<small>첫 프레임 수정 → 인스타 업로드 · 담당자 보고 완료</small></div>
+      <div class="ev">📝 리얼리뷰 <b>동성제약 비오틴정</b> 리뷰 마감<small>원고료 20,000원 · 담당자 초안 검토 회신 대기</small></div>
+      <div class="ev isdone">🍞 강남맛집 <b>보들해카스테라</b> 포스팅<small>12/11 10:00 방문 완료 · 얼굴 미노출 · 본블로그 발행 완료</small></div>
+      <div class="ev">📩 체험단 발표 <b>3건+</b> 확인<small>솔리몬 레몬즙 · 산소베개 · 구시아푸드마켓 (12/14 발표)</small></div>
+    </div>
+  </div>
+  <div class="tlg">
+    <div class="date"><b>12/15</b><span>화</span></div>
+    <div class="evs">
+      <div class="ev isdone">💸 레뷰 2차 <b>14,980원</b> 입금 완료<small>신청 16,000원 · 수수료 500원+3.3% 공제 · 12/15 통장 확인</small></div>
+      <div class="ev isdone">🎀 리뷰플레이스 <b>본(BON) 홀리데이</b> 발행 완료<small>13:03 본블로그 「BON 홀리데이 남자 선물 추천」 발행 · 10,000P</small></div>
+      <div class="ev isdone">📗 <b>본블로그·티스토리</b> 발행 완료<small>본블로그 12월 31편째 · 티스토리 27편(오늘 2편)</small></div>
+      <div class="ev isdone">🎬 인스타 <b>캐치뷰티 캐치티 스틱</b> 마감 완료<small>릴스 업로드 완료 · 얼굴 미노출</small></div>
+      <div class="ev isdone">✉️ 클루어 <b>글렌시카 원고 제출</b><small>18:56 원고 + 사진 8장 첨부 · 컨펌 답장 대기</small></div>
+      <div class="ev">🏆 충남 관광 공모 <b>발표</b><small>접수번호 22745 · 11:00 공지 없음 → <b>12/16 10:00·15:00 재확인</b></small></div>
+      <div class="ev">🔮 선봄 AI 박람회 <b>투표 시작</b><small>12/15~21 · <b>10표 이상</b> · 발표 12/22 · 1등 10만 원</small></div>
+      <div class="ev">🎥 릴렉스파 <b>J230 숏폼 업로드 기간 시작</b><small>12/15~25 · 릴스·쇼츠 세로 영상 · 게시물 링크 회신</small></div>
+    </div>
+  </div>
+  <div class="tlg">
+    <div class="date"><b>12/16</b><span>수</span></div>
+    <div class="evs">
+      <div class="ev">🏥 <b>병원 소변검사 재진</b><small>12/09 → 12/16 연기 · 검사 결과 확인</small></div>
+      <div class="ev isdone">💸 리뷰플레이스 <b>19,340원</b> 입금 완료<small>2만 원 재신청분 · 3.3% 공제 · 12/16 통장 확인</small></div>
+      <div class="ev">🍖 데일리뷰 <b>풍향쪽갈비</b> 캠페인 마감<small>12/11 방문 완료 · 리뷰 등록까지</small></div>
+      <div class="ev">🦷 레뷰 <b>리브러쉬</b> 광채 치아미백 키트 본블로그 마감<small>캠페인 1447297 · 공정위 문구 필수</small></div>
+      <div class="ev">🏆 충남 관광 공모 <b>발표</b><small>접수번호 22745 · <b>10:00·15:00 확인</b></small></div>
+      <div class="ev">🏆 한전KPS·국가시범도시 <b>발표 11:00</b></div>
+      <div class="ev">📚 부크크 1호 <b>심사 추적</b><small>10:00·17:00 확인 · 반려분 수정 재제출</small></div>
+      <div class="ev isdone">🧂 카카오체험단 <b>오행 액막이 소금단지</b> 포스팅 완료<small>사진·영상 5장 + 200자 이상</small></div>
+      <div class="ev">10:00 앱테크 · 10:30 자동 신청 · 14:00 부블로그 · 16:00 유튜브<small>18:00 당첨 확인 · 21:30 미니앱 16종 점검</small></div>
+    </div>
+  </div>
+  <div class="tlg">
+    <div class="date"><b>12/17</b><span>목</span></div>
+    <div class="evs">
+      <div class="ev isdone">🎀 파블로 <b>보네르타올</b> 마감 완료<small>12/10 → 12/17 연장 · 12/16 21:00 발행 · 리뷰 링크 등록 확인</small></div>
+      <div class="ev isdone">🧼 레뷰 <b>피즈랩 발포 고체 표백제 40정</b> 완료<small>캠페인 1447192 · 배송형 · 리뷰 등록 완료</small></div>
+      <div class="ev isdone">🍔 강남맛집 <b>왓더버거</b> 기자단 마감 완료<small>12/16 23:30 발행 · 리뷰 등록 확인</small></div>
+      <div class="ev">📚 부크크 1호 <b>심사 확인(731751)</b><small>10:00 확인 · 반려분 수정 재제출 · 2호 임시서재 730007 검수 대기</small></div>
+      <div class="ev">💊 리얼리뷰 <b>동성제약 비오틴정</b> 검수·광고 승인 대기<small>12/16 09:29 회신 · 승인 완료 후 개별 연락·포인트 지급 안내</small></div>
+      <div class="ev">10:00 앱테크 · 10:30 자동 신청 · 14:00 부블로그 · 16:00 유튜브 9채널<small>18:00 당첨 확인 · 21:30 미니앱 15종 점검</small></div>
+    </div>
+  </div>
+  <div class="tlg">
+    <div class="date"><b>12/18</b><span>금</span></div>
+    <div class="evs">
+      <div class="ev isdone">📚 부크크 1호 <b>서점 입점 완료</b> · 2호 도서제출<small>1호 731751 · 6,900원 · ISBN 9791112409096 · 외부서점 5곳 유통신청 진행 중 / 2호 732192 심사요청</small></div>
+      <div class="ev isdone">🏆 <b>밀양 AI 포스터</b>·<b>호남권 반도체</b> 발표 → <b>미선정</b><small>밀양시 공고 제2026-2988호(수상 3명) · 전남TP 「한반도 체인밸리」 1건 선정 · 12/18 확인</small></div>
+      <div class="ev isdone">🎀 리뷰플레이스 <b>폴햄 26FW</b> 발행·리뷰 등록 완료<small>10,000P · 12/18 발행·등록 완료 · 3.3% 공제 후 9,670원 12/25~29 입금 예정</small></div>
+      <div class="ev">🥛 버커 <b>서리태콩 두유 3박스</b> 발행 시작<small>발행 12/18~27 · 본블로그</small></div>
+      <div class="ev">📖 유페이퍼 1·2호 검수 · OGQ·그로블 반영<small>OGQ 「똥머리 모찌의 하루!」 심사 통과 · 그로블 첫 상품 게시 완료</small></div>
+      <div class="ev">10:00 앱테크 · 10:30 자동 신청 · 14:00 부블로그 · 16:00 유튜브 9채널<small>18:00 당첨 확인 · 21:30 미니앱 15종 점검</small></div>
+    </div>
+  </div>
+  <div class="tlg">
+    <div class="date"><b>12/19</b><span>토</span></div>
+    <div class="evs">
+      <div class="ev isdone">📝 <b>예스폼 기자단</b> 발행·리뷰 등록 완료<small>10,000P + 자금관리 엑셀 파일 · 12/19 발행·리뷰 등록 완료 · 원래 마감 12/20</small></div>
+      <div class="ev isdone">📝 <b>단단한 일상 꿀머니</b> 부블로그 「겨울철 패딩 세탁법」 발행 완료<small>공개 37편(12월 17편) · 이웃 283명 · 오늘 방문 2,156명 · 전체 33,758명</small></div>
+      <div class="ev">🎭 <b>뮤지컬 썸데이</b> (혜화 무하아트센터)<small>16:20~18:00 · 문화지원금 2인 4,000원 · <b>실물 관람권 2장 지참 필수</b></small></div>
+      <div class="ev isdone">📝 <b>미스터아빠</b> 19:00 정상 발행 완료<small>오픈채팅 체험단 · 「동네마트 공동구매 AI 상품추천, 미스터아빠 공동구매 플랫폼 미리보기」 · 사진 16장 · 19:07 실사 확인</small></div>
+      <div class="ev">🌿 내일 마감 · 티블 <b>박남매 맥문동진액 10포</b><small>12/20(일) 마감 · 초안 전달 완료 · 사진 5~6장</small></div>
+      <div class="ev">🌡️ 부천 · 최저 -5°C / 최고 1°C · 미세먼지 좋음<small>춥고 흐림 · 따뜻하게 입고 나가기</small></div>
+      <div class="ev">10:00 앱테크 · 10:30 자동 신청 · 14:00 부블로그 · 16:00 유튜브 9채널<small>18:00 당첨 확인 · 21:30 단단콩 스튜디오 점검</small></div>
+    </div>
+  </div>
+  <div class="tlg">
+    <div class="date"><b>12/20</b><span>일</span></div>
+    <div class="evs">
+      <div class="ev isdone">✅ 티블 <b>박남매 맥문동진액 10포</b> 리뷰 등록 완료<small>12/20 마감분 · 12/17 → 12/20(일) 연장 · 발행·리뷰 등록 완료 확인</small></div>
+      <div class="ev isdone">✅ 레뷰 <b>사운독</b> 리뷰 등록 완료<small>12/20 마감분 · 발행·리뷰 등록 완료 확인 · 1/5 입금 예정 9,670원 (3.3% 공제)</small></div>
+      <div class="ev isdone">✅ 레뷰 <b>플레이리스트 플랫폼</b> (기자단) 완료<small>12/20 마감분 · 기자단 · 완료 확인</small></div>
+      <div class="ev isdone">✅ 레뷰 <b>살림백서 세탁세제</b> 리뷰 등록 완료<small>12/20 마감분 · 19:00 본블로그 발행 · 19:13 레뷰 리뷰 등록 완료 확인 · AI 작성 금지</small></div>
+      <div class="ev isdone">💸 <b>미스터아빠</b> 원고료 <b>19,340원</b> 입금 완료<small>20,000원에서 3.3% 660원 공제 · 12/19 19:00 본블로그 발행분 · 오픈채팅 체험단</small></div>
+      <div class="ev isdone">✅ 리뷰플레이스 <b>플리에 힐링 세안 루틴</b> 마감<small>12/08 선정 · 배송형 · 올리브영 A000001005321 · 클렌징 리뷰 · <b>12/21 15:50 발행·리뷰 등록 완료</b></small></div>
+      <div class="ev">🎬 <b>엄브레러 AI 영상 확인 회신 대기</b><small>03:41 회신 「거의 제작 중이신 AI 영상 볼 수 있을까요? 확인 후 협조」 · 서명 요청 기한 12/22 · 공모 마감 12/24 12시</small></div>
+      <div class="ev">⏰ 10:00 <b>진우린 한끼지기 12월 후기</b> 알림<small>나주곰탕 3팩 + 소불고기 1+1 · 후기 작성</small></div>
+      <div class="ev isdone">📝 리뷰플레이스 <b>신규 11건 신청 완료</b><small>10:56 접수 · 신청 캠페인 <b>279 → 290건</b> · 발표 12/23~29</small></div>
+      <div class="ev isdone">🛒 <b>루네모아 첫 주문</b> · 니트 비니 브라운 1건 <b>발송중</b><small>12/21 15:01 도매꾹 발송 완료 · 롯데택배 263989948143 · OR77860666 · 9,200원(가상계좌 6,200 + 포인트 3,000P) · 스마트스토어 판매 금액 확인 필요</small></div>
+      <div class="ev">🎵 <b>제주어 AI 음악 경진대회</b> 접수 마감<small>12/20 자정 · 참가자 단톡방 안내 · WASMA 회원인증</small></div>
+      <div class="ev">🌡️ 부천 · 최고 3°C / 최저 -7°C · 미세먼지 좋음<small>대체로 맑음 · 현재 -6°C(체감 -8°C) · 따뜻하게 입고 나가기</small></div>
+      <div class="ev">10:00 앱테크 · 10:30 자동 신청 · 14:00 부블로그 · 16:00 유튜브 9채널<small>18:00 당첨 확인 · 21:30 단단콩 스튜디오 점검</small></div>
+    </div>
+  </div>
+  <div class="tlg">
+    <div class="date"><b>12/21</b><span>월</span></div>
+    <div class="evs">
+      <div class="ev">🔮 <b>선봄 AI 박람회 투표 마감</b><small>오늘까지 · 10표 이상 · 달빛콩 타로 · 발표 12/22 · 1등 10만 원</small></div>
+      <div class="ev isdone">🏆 <b>11:00 12월 공모전 발표 확인</b><small>화이트샌즈 아직 미발표(사이트·메일 기준) · 건전한 낚시문화 수필은 <b>12/23~24경 발표</b>로 연기 · 사무국 메일</small></div>
+      <div class="ev isdone">🏨 <b>12/25 숙박 협찬</b> — 라온스테이 가능 · 래디언트·리베로 마감<small>라온스테이 17:03 주니어 스위트·추가금 0원 · 포포몬 닉네임 회신 요청 · 보류 · 포항·목포 회신 대기</small></div>
+      <div class="ev isdone">🎬 <b>엄브레러 서명 동의서 확보</b><small>12/21 10:34 동의서 PDF 도착 · 중기부 숏폼 공모전 마감 12/24 12:00</small></div>
+      <div class="ev isdone">🛒 <b>루네모아 스마트스토어 첫 주문</b> 니트 비니 <b>발송중</b><small>12/21 15:01 도매꾹 발송 완료 · 롯데택배 263989948143 · OR77860666</small></div>
+      <div class="ev isdone">✅ 리뷰플레이스 <b>플리에 힐링 세안 루틴</b> 리뷰 등록 완료<small>12/20 마감분 · 15:50 본블로그 발행·리뷰 등록 완료 · 올리브영 바를 차콜 멜팅 클렌징밤 · A000001005321</small></div>
+      <div class="ev isdone">✅ 링블 <b>쿠프 밤부힙허거 생리팬티</b> 발행·리뷰 등록 완료<small>12/21 22:00 본블로그 공개 발행 확인 · 「생리 기간에 편한 밤부힙허거 생리팬티 솔직 후기」 · 링블 리뷰 등록 완료 · blog.naver.com/lovely_951012/224525265527</small></div>
+      <div class="ev isdone">✅ 강남맛집 <b>제이앤랩 마리아주 향수 30ml</b> 발행·리뷰 등록 완료<small>12/21 19:30 본블로그 발행(224525224419) · 강남맛집 리뷰 등록 완료 · 향수 리뷰</small></div>
+      <div class="ev isdone">💸 서울오빠 <b>10,400P</b> 환급 → <b>10,040원</b> 입금 완료<small>12/21 입금 · 입금자명 (주)유니파이 · 3.3% 공제 실수령(예정 10,057원 대비 -17원)</small></div>
+      <div class="ev">🎵 <b>제주어 AI 음악 경진대회</b> 심사 시작<small>12/21 심사 시작 · 12/27 최종 5곡 단톡방 투표 · 12/31 발표</small></div>
+      <div class="ev isdone">🛍️ 크몽 <b>3건 승인</b> → 판매 <b>42건</b><small>10:25 반려동물 AI 일러스트·인스타 하이라이트 커버 · 14:11 모바일 청첩장 초대장</small></div>
+      <div class="ev isdone">📝 포스타입 <b>2027 감성 달력 배경화면 팩</b> 유료 발행<small>8,000P · 1~6월 12장 · PNG 4개 분할 + JPG 12장 · 중복 JPG 글은 휴지통 이동</small></div>
+      <div class="ev">📦 도매꾹 위탁 문의 답변 <b>16건</b> 등록<small>14:46~22:07 도착 · 보리별 집게핀 숨김 처리분은 메일 재문의 발송</small></div>
+      <div class="ev">🌿 인스타 <b>오희숙 다시마크런치</b> 리뷰 기한 <b>~12/31</b> 조정<small>제품 발송 지연 안내(18:21) · 사진 3장+ 또는 영상 1건 · @ohs_bougak 태그</small></div>
+      <div class="ev">10:00 앱테크 · 10:30 자동 신청 · 14:00 부블로그 · 16:00 유튜브 9채널<small>18:00 당첨 확인 · 21:30 단단콩 스튜디오 점검</small></div>
+    </div>
+  </div>
+        </div>
+      </details>
+      <p class="ck-note">2026.12.22 17:15 기준 확인된 일정만 담았어요</p>
+    </section>
 
-<!-- 체크 -->
-<div class="view" id="view-check">
-  <div class="view-hd"><h2>✅ 오늘 체크</h2><button class="close" data-close-view="1">홈으로</button></div>
-  <div class="view-body" id="checkBody">
-    <p class="sec-title">오늘 할 일 · 12/22</p>
-    <label class="ck"><input type="checkbox" data-k="d1222x-solte" checked><span class="txt"><b>✅ 레뷰 솔테라이브러리 폴인엔젤 오 드 퍼퓸 리뷰 등록 완료</b><span>10:52 본블로그 발행(224526204396) · 레뷰 리뷰 등록 완료 · 캠페인 1449583</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1222x-b2b"><span class="txt"><b>09:40 B2B·협찬 3차 2일차 5통 발송</b><span>가드니아 · 크린몰 · 작심 스터디카페 · 에이오유 · 잇츠스킨 · 매일 09:40 자동</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1222x-bublog" checked><span class="txt"><b>✅ 📝 부블로그 「2027년 1월부터 달라지는 제도 혜택 총정리」 발행 완료</b><span>10:00 공개 확인 · blog.naver.com/honeydandan/224525448895 · 단단한 일상 꿀머니</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1222x-apptech"><span class="txt"><b>10:00 헤이폴·두잇서베이 출석·설문</b><span>헤이폴 20P · 두잇서베이 7P · 매일 10:00 자동</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1222x-autoapply"><span class="txt"><b>10:30 신규 체험단·기자단 자동 신청</b><span>전 플랫폼 신청 · 신청 뒤 발표 확인</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1222x-bookk"><span class="txt"><b>📚 11:00 부크크 2호 심사 결과 확인 · 12월 공모전 발표 확인</b><span>2호 732192 심사요청 · 화이트샌즈·낚시 수필 결과 확인</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1222x-bublogdraft"><span class="txt"><b>14:00 두블로그 초안 작성</b><span>단단한 일상 꿀머니 · 초안 먼저 전달 · 사진·서식은 푸딩이</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1222x-youtube"><span class="txt"><b>16:00 유튜브 9채널 점검</b><span>12/21 16:00 기준 구독 121명 · 공개 267편 · 총 조회 104,267회</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1222x-wincheck"><span class="txt"><b>18:00 당첨 확인</b><span>리뷰플레이스·레뷰·링블·포포몬 발표 확인</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1222x-miniapp"><span class="txt"><b>21:30 미니앱 점검</b><span>미니앱 3종 체제 · 단단콩 스튜디오 6개 방 자동 점검</span></span></label>
+    <!-- ════════ 결재 ════════ -->
+    <section class="page" id="page-approve" aria-label="결재">
+      <div class="page-hd"><h2>🗳️ 결재</h2><span id="apCount">대기 7건</span></div>
+      <p class="sec-title">🗳️ 결재 대기 · 사장님 결정</p>
+      <div id="apList"></div>
+      <p class="sec-title">⏰ 오늘 자동 루틴 · 12/22</p>
+<label class="ck"><input type="checkbox" data-k="d1222x-b2b"><span class="txt"><b>09:40 B2B·협찬 3차 2일차 5통 발송</b><span>가드니아 · 크린몰 · 작심 스터디카페 · 에이오유 · 잇츠스킨 · 누적 10/35</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1222x-apptech" checked><span class="txt"><b>10:00 헤이폴·두잇서베이 출석·설문</b><span>헤이폴 35P · 두잇서베이 14P · 매일 10:00 자동</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1222x-autoapply" checked><span class="txt"><b>10:30 신규 체험단·기자단 자동 신청</b><span>22건 접수 완료 · 리뷰플레이스 19 · 포블로그 2 · 포포몬 1</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1222x-bublog" checked><span class="txt"><b>📝 부블로그 「2027년 1월부터 달라지는 제도 혜택 총정리」 발행 완료</b><span>10:00 공개 · blog.naver.com/honeydandan/224525448895</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1222x-bookk"><span class="txt"><b>11:00 부크크 2호 심사 결과 확인 · 12월 공모전 발표 확인</b><span>2호 732192 심사중 · 화이트샌즈 미발표</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1222x-bublogdraft"><span class="txt"><b>14:00 부블로그 초안 작성</b><span>단단한 일상 꿀머니 · 초안 먼저 전달 · 사진·서식은 푸딩이</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1222x-youtube" checked><span class="txt"><b>16:00 유튜브 9채널 점검 완료</b><span>구독 124명 · 공개 283편 · 총 조회 111,345회 (11만 회 돌파)</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1222x-wincheck"><span class="txt"><b>18:00 당첨 확인</b><span>리뷰플레이스·레뷰·링블·포포몬 발표 확인</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1222x-miniapp"><span class="txt"><b>21:30 미니앱 점검</b><span>미니앱 3종 체제 · 단단콩 스튜디오 6개 방 자동 점검</span></span></label>
 
-    <p class="sec-title" style="margin-top:14px;">오늘 확인</p>
-    <label class="ck"><input type="checkbox" data-k="d1219c-cluer"><span class="txt"><b>✉️ 클루어 글렌시카 · 블로그 링크 회신</b><span>12/17 14:19 발행(224520239403) · 담당자가 링크 회신 요청 · 답장은 직접</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1219c-biotin"><span class="txt"><b>💊 동성제약 비오틴정 · 리얼리뷰 검수·광고 승인 대기</b><span>일반의약품 광고 승인 후 개별 연락·포인트 지급 안내</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1219c-tent"><span class="txt"><b>✉️ 텐트서울 연말·신년 협업 제안 회신 대기</b><span>12/16 14:18 제안 메일 발송 · 아직 답장 없음</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1219c-domaebal"><span class="txt"><b>📦 도매꾹 · 위탁 문의 답변 16건 확인</b><span>12/21 14:46~22:07 도착 · 보리별 집게핀 숨김 처리분은 apricot202@naver.com 재문의 발송</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1219c-jeju"><span class="txt"><b>🎵 제주어 AI 음악 경진대회 · 12/21 심사 시작</b><span>접수 마감 12/20 24:00 · 12/27 최종 5곡 단톡방 투표 · 12/31 발표</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1220x-juurin"><span class="txt"><b>⏰ 진우린 한끼지기 12월 후기 작성</b><span>12/20 10:00 알림 · 나주곰탕 3팩 + 소불고기 1+1 · 후기 작성 확인 필요</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1219c-ogq"><span class="txt"><b>🧸 OGQ 스티커 · 그로블 첫 상품</b><span>「똥머리 모찌의 하루!」 12/17 심사 통과 · 그로블 첫 상품 게시 완료</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1219c-domaepoint"><span class="txt"><b>🪙 도매꾹 포인트 3,000P</b><span>12/24 23:59 소멸 예정 · 배송비·상품비 결제에 사용</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1219c-store"><span class="txt"><b>아뜰리에 달빛 · 네이버쇼핑 검수</b><span>결과 메일 없음 · 고객확인제도 이행해야 정산금 지급</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1219c-upaper"><span class="txt"><b>📖 유페이퍼 1·2호 검수 결과</b><span>각 6,900원 · 두 권 모두 검수 대기 중 · ISBN/ECN 2,000원 결정</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1219c-kmong"><span class="txt"><b>크몽 판매중 42건 · #886535 상태 확인</b><span>12/21 3건 승인(39→42) · #886535 만년형 가계부 5,000원 판매중</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1222v-raon"><span class="txt"><b>🏨 진주 라온스테이 12/25 숙박 확정 여부</b><span>주니어 스위트·추가금 0원 가능 회신 · 포포몬 닉네임 회신 요청 · 확정 전 보류</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1222v-fairy"><span class="txt"><b>📖 AI 그림동화 1호 『달빛 아래 작은 고양이의 겨울 편지』 등록처 결정</b><span>28쪽 PDF·표지 완성 · 부크크·유페이퍼·크몽 문안 준비 · 등록 대기</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1222v-bgm" checked><span class="txt"><b>✅ BGM·효과음 팩 Vol.1(10트랙) 포스타입 유료 발행 완료</b><span>12/22 05:41 · 8,000P · BGM 5곡 + 효과음 5종 · post/23952127 · 중복 글 23745298 휴지통 이동</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1222v-kmong5"><span class="txt"><b>🛍️ 크몽 신규 외주 5종 등록 · 네이버 보안 퀴즈</b><span>썸네일·상세·FAQ 준비 완료(downloads/kmong-new-5/) · 깨어나면 원격 화면에서 1회 필요</span></span></label>
+      <p class="sec-title">📌 오늘 확인·처리</p>
+<label class="ck"><input type="checkbox" data-k="d1219c-cluer"><span class="txt"><b>✉️ 클루어 글렌시카 · 블로그 링크 회신</b><span>12/17 14:19 발행(224520239403) · 담당자가 링크 회신 요청 · 답장은 직접</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1219c-biotin"><span class="txt"><b>💊 동성제약 비오틴정 · 리얼리뷰 검수·광고 승인 대기</b><span>일반의약품 광고 승인 후 개별 연락·포인트 지급 안내</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1219c-tent"><span class="txt"><b>✉️ 텐트서울 연말·신년 협업 제안 회신 대기</b><span>12/16 14:18 제안 메일 발송 · 아직 답장 없음</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1222v-fairyreg"><span class="txt"><b>📖 AI 그림동화 1호 승인 결과 확인</b><span>도서번호 1237463 · 6,900원 · 유페이퍼 승인대기 · 출간일 2026-12-30</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1219c-jeju"><span class="txt"><b>🎵 제주어 AI 음악 경진대회 · 심사 진행 중</b><span>12/21 심사 시작 · 12/27 최종 5곡 단톡방 투표 · 12/31 발표</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1220x-juurin"><span class="txt"><b>⏰ 진우린 한끼지기 12월 후기 작성</b><span>나주곰탕 3팩 + 소불고기 1+1 · 후기 작성 확인 필요</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1219c-ogq"><span class="txt"><b>🧸 OGQ 스티커 · 그로블</b><span>「똥머리 모찌의 하루!」 24종 승인 · 그로블 첫 상품 게시 완료</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1219c-domaepoint"><span class="txt"><b>🪙 도매꾹 포인트 3,000P</b><span>12/24 23:59 소멸 예정 · 배송비·상품비 결제에 사용</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1219c-store"><span class="txt"><b>아뜰리에 달빛 · 네이버쇼핑 검수</b><span>결과 메일 없음 · 고객확인제도 이행해야 정산금 지급</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1219c-upaper"><span class="txt"><b>📖 유페이퍼 1·2호 검수 결과</b><span>각 6,900원 · 두 권 모두 검수 대기 중</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1219c-kmong"><span class="txt"><b>크몽 판매중 42건 · #886535 상태 확인</b><span>12/21 3건 승인(39→42) · #886535 만년형 가계부 5,000원 판매중</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1223-rpx"><span class="txt"><b>💸 12/23 19:00 리뷰플레이스 10,000P 출금 신청 재확인</b><span>예스폼 기자단 10,000P · 출금 기준·가능 여부 확인</span></span></label>
 
-    <p class="sec-title" style="margin-top:14px;">오늘의 자산 · 바로가기</p>
-    <label class="ck"><input type="checkbox" data-k="d1215-benefit"><span class="txt"><b>🎁 2026 청년·자취생 지원금 30초 자가진단기</b><span>지원금 12종 자격·예상 금액 계산 · 12/12 밤 공개 · <a href="/benefit/" target="_blank" rel="noopener">dandankong.github.io/benefit</a></span></span></label>
+      <p class="sec-title">📆 12월 남은 마감</p>
+<label class="ck"><input type="checkbox" data-k="d1222-four"><span class="txt"><b>오넨 · 족발신선생</b><span>오늘 12/22 마감 · 오넨 2주 사용 기록 · 족발신선생 방문 후기</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1223-redpump"><span class="txt"><b>리뷰플레이스 · 알파 레드펌프 리뷰</b><span>12/23 마감 · 배송형 · 운동 전 루틴</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1224-umbreller"><span class="txt"><b>🎬 중소벤처기업부 숏폼 공모전(AI 영상)</b><span>12/24(목) 12:00 마감 · 「비 오는 날, 가게 바닥은 누가 닦나」 · 엄브레러 서명 동의서 확보(12/21)</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1225-hyojadong"><span class="txt"><b>데일리뷰 · 효자동솥뚜껑</b><span>12/25 마감 · 방문형 후기</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1225-relaxspa"><span class="txt"><b>릴렉스파 · J230 릴스 업로드</b><span>12/25 마감 · 업로드 후 게시물 링크 회신</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1227-butler"><span class="txt"><b>버커 서리태콩 두유 3박스</b><span>12/27 마감 · 발행 12/18~27</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1229-agaewoon"><span class="txt"><b>리뷰플레이스 · 아개운 칫솔&치약</b><span>12/29 마감 · 배송형</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1231-ohs"><span class="txt"><b>인스타 · 오희숙전통부각 다시마크런치</b><span>~12/31로 조정 · @ohs_bougak 태그 · 완료 URL 회신</span></span></label>
 
-    <p class="sec-title" style="margin-top:14px;">12월 남은 마감</p>
-    <label class="ck"><input type="checkbox" data-k="d1222-four"><span class="txt"><b>오넨 · 족발신선생</b><span>오늘 12/22 마감 · 오넨 2주 사용 기록 · 족발신선생 방문 후기</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1223-redpump"><span class="txt"><b>리뷰플레이스 · 알파 레드펌프 리뷰</b><span>12/23 마감 · 배송형 · 운동 전 루틴</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1224-umbreller"><span class="txt"><b>🎬 중소벤처기업부 숏폼 공모전(AI 영상)</b><span>12/24(목) 12:00 마감 · 「비 오는 날, 가게 바닥은 누가 닦나」 · 엄브레러 서명 동의서 확보(12/21)</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1225-hyojadong"><span class="txt"><b>데일리뷰 · 효자동솥뚜껑 · 풍향쪽갈비</b><span>12/25 마감 · 방문형 후기</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1225-relaxspa"><span class="txt"><b>릴렉스파 · J230 릴스 업로드</b><span>12/25 마감 · 업로드 후 게시물 링크 회신</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1225-raon"><span class="txt"><b>🏨 진주 라온스테이 12/25 숙박</b><span>가능 회신 · 주니어 스위트·추가금 0원 · 래디언트·리베로는 마감 회신</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1227-butler"><span class="txt"><b>버커 서리태콩 두유 3박스</b><span>12/27 마감 · 발행 12/18~27</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1229-agaewoon"><span class="txt"><b>리뷰플레이스 · 아개운 칫솔&치약</b><span>12/29 마감 · 배송형</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="d1231-ohs"><span class="txt"><b>인스타 · 오희숙전통부각 다시마크런치</b><span>~12/31로 기한 조정 · @ohs_bougak 태그 · 완료 URL 회신</span></span></label>
+      <details class="past">
+        <summary><span class="chev">▶</span><span>✅ 오늘 완료</span><small>12/22 · 4건</small></summary>
+        <div class="past-body">
+<label class="ck"><input type="checkbox" data-k="d1222x-solte" checked><span class="txt"><b>✅ 레뷰 솔테라이브러리 폴인엔젤 오 드 퍼퓸 리뷰 등록 완료</b><span>10:52 본블로그 발행(224526204396) · 레뷰 리뷰 등록 완료 · 캠페인 1449583</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1222v-png" checked><span class="txt"><b>✅ 마플샵 투명 PNG 3종 · 87종 대조 초안 완성</b><span>3000px·300DPI 투명 PNG 3종 · 기존 공개 87종과 중복 0건 · 등록은 보류</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1222v-bgm" checked><span class="txt"><b>✅ BGM·효과음 팩 Vol.1(10트랙) 포스타입 유료 발행 완료</b><span>12/22 05:41 · 8,000P · post/23952127 · 중복 글 휴지통 이동</span></span></label>
+<label class="ck"><input type="checkbox" data-k="d1222v-fairy" checked><span class="txt"><b>✅ AI 그림동화 1호 유페이퍼 승인신청 완료</b><span>『달빛 아래 작은 고양이의 겨울 편지』 · 도서번호 1237463 · 6,900원 · 승인대기</span></span></label>
+        </div>
+      </details>
 
-    <p class="sec-title" style="margin-top:14px;">어제 · 12/21</p>
+      <details class="past">
+        <summary><span class="chev">▶</span><span>🗂️ 어제·그제 완료</span><small>12/20 ~ 12/21</small></summary>
+        <div class="past-body">
+<p class="sec-title" style="margin-top:14px;">어제 · 12/21</p>
     <label class="ck"><input type="checkbox" data-k="d1221x-contest" checked><span class="txt"><b>✅ 11:00 12월 공모전 발표 확인</b><span>화이트샌즈 아직 미발표 · 낚시문화 수필 12/23~24경 연기(사무국 메일)</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1221x-umbreller" checked><span class="txt"><b>✅ 엄브레러 서명 동의서 확보</b><span>12/21 10:34 동의서 PDF 도착 · 중기부 숏폼 공모전 마감 12/24 12:00</span></span></label>
     <label class="ck"><input type="checkbox" data-k="d1221x-order" checked><span class="txt"><b>✅ 루네모아 스마트스토어 첫 주문 발송</b><span>니트 비니 브라운 · 12/21 15:01 도매꾹 발송 · 롯데택배 263989948143 발송중 · OR77860666</span></span></label>
@@ -968,441 +989,250 @@
     <label class="ck"><input type="checkbox" data-k="d1220x-rp11" checked><span class="txt"><b>📝 리뷰플레이스 11건 신청 완료</b><span>12/20 10:56 · 신청 캠페인 279 → 290건 · 발표 12/23~29</span></span></label>
 
 
-    <p class="ck-note">체크한 항목은 이 기기에 저장돼요</p>
-  </div>
+    
+        </div>
+      </details>
+
+      <p class="ck-note">체크한 항목은 이 기기에 저장돼요</p>
+    </section>
+
+  </main>
+
+  <!-- 하단 탭바 -->
+  <nav class="tabbar" aria-label="하단 탭">
+    <button type="button" class="on" data-tab="lobby"><span class="ti">🏠</span><span class="tl">로비</span></button>
+    <button type="button" data-tab="dept"><span class="ti">🏢</span><span class="tl">부서</span></button>
+    <button type="button" data-tab="schedule"><span class="ti">📅</span><span class="tl">일정</span></button>
+    <button type="button" data-tab="approve"><span class="ti">✅</span><span class="tl">결재<span class="tbadge" id="tabApBadge">7</span></span></button>
+  </nav>
 </div>
 
-<!-- 쌀먹·앱테크 -->
-<div class="view" id="view-apptech">
-  <div class="view-hd"><h2>🪙 쌀먹·앱테크</h2><button class="close" data-close-view="1">홈으로</button></div>
-  <div class="view-body">
-    <div class="ap-sum">
-      <div><b>20<i>P</i></b><span>이번 달 적립</span></div>
-      <div><b id="apDone">0<i>/5</i></b><span>오늘 루틴</span></div>
-      <div><b>10<i>:00</i></b><span>매일 자동</span></div>
+<!-- 부서 상세 화면 -->
+<div class="dept-view" id="deptView" aria-hidden="true">
+  <div class="dv-inner">
+    <div class="dv-hd">
+      <button type="button" class="dv-back" id="deptBack">← 부서</button>
+      <span class="dv-crumb">단단콩 주식회사 · 부서 상세</span>
     </div>
-
-    <p class="ap-sec">PC 웹 앱테크 2곳</p>
-
-    <article class="ap-card ap-h">
-      <div class="ap-top"><span class="ap-ic">🍯</span><span class="ap-nm"><b>헤이폴</b><small>heypoll.co.kr</small></span><span class="ap-bd">자동 10:00</span></div>
-      <div class="ap-bal"><b>20</b><i>P</i><span>목표 1,000P</span></div>
-      <div class="ap-gauge"><i style="width:2%"></i></div>
-      <p class="ap-note">전환 <b>100P부터</b> 100P 단위 · 네이버페이·OK캐쉬백·기프티콘</p>
-    </article>
-
-    <article class="ap-card ap-d">
-      <div class="ap-top"><span class="ap-ic">📊</span><span class="ap-nm"><b>두잇서베이</b><small>dooit.co.kr</small></span><span class="ap-bd">자동 10:00</span></div>
-      <div class="ap-bal"><b>7</b><i>P</i><span>목표 10,000P</span></div>
-      <div class="ap-gauge"><i style="width:0.7%"></i></div>
-      <p class="ap-note">출금 <b>10,000원부터</b> 수수료 500원 · 매월 1~25일 신청</p>
-    </article>
-
-    <p class="ap-sec">오늘의 쌀먹 루틴 · 12/22</p>
-    <label class="ck"><input type="checkbox" data-k="ap-1222-heypoll"><span class="txt"><b>헤이폴 출석체크</b><span>매일 09:00 오픈 · 하루 한 번 · 1P</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="ap-1222-survey"><span class="txt"><b>헤이폴 프로파일 서베이</b><span>이동수단·흡연·반려식구 · 약 5분 · 최대 15P</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="ap-1222-mn"><span class="txt"><b>헤이폴 의견조사 초대 확인</b><span>800P 설문 메일 도착 · 해외 일반인 의견 조사 · 약 16분 · 15~800P</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="ap-1222-dooit"><span class="txt"><b>두잇서베이 유료설문</b><span>포인트리서치 목록 확인 · 새 설문 참여</span></span></label>
-    <label class="ck"><input type="checkbox" data-k="ap-1222-check"><span class="txt"><b>환급 가능 확인</b><span>2사 잔액·전환 가능 여부 점검</span></span></label>
-
-    <p class="ap-sec">일자별 적립 메모</p>
-    <form class="ap-add" id="apLogForm">
-      <div class="row">
-        <input type="date" id="apDate" aria-label="날짜">
-        <select id="apSite" aria-label="사이트">
-          <option value="heypoll">헤이폴</option>
-          <option value="dooit">두잇서베이</option>
-        </select>
-      </div>
-      <div class="row">
-        <input type="number" id="apP" inputmode="numeric" placeholder="P" min="0" step="1" aria-label="적립 포인트">
-        <input type="text" id="apMemo" placeholder="메모 (출석·설문 등)" maxlength="40" aria-label="메모">
-        <button type="submit">기록</button>
-      </div>
-    </form>
-    <div id="apLogList"></div>
-    <div class="ap-foot"><span>이번 달 <b id="apCnt">0</b>건</span><span>합계 <b id="apSumNum">0</b> P</span></div>
-    <div class="ap-tip">🎯 헤이폴 1,000P 기프티콘까지 <b>980P</b><span class="g">전환 100P부터 →</span></div>
-    <p class="ck-note">1P ≈ 1원 · 환급 기준은 각 사이트 정책에 따라 바뀔 수 있어요</p>
+    <div class="dv-scroll" id="deptBody"></div>
   </div>
 </div>
 
 <script>
+
 (function(){
-  var DATA = {
-    goal: {title:"12월 500만 원 파이프라인", color:"#C4587D", items:[
-      {src:"목표", bd:"D-9", t:"12월 5,000,000원", d:"하루 <b>166,667원</b> × 31일 · 12/31 마감"},
-      {src:"확정·예정", bd:"191,721원", done:1, t:"엠도씨 19,340 + 레뷰 19,340 + 포포몬 19,340 + 리뷰플레이스 19,340 + 여수 유월드 9,670 + 아싸뷰 4,351 + 애드포스트 17,300 + 레뷰 2차 14,980 + 서울오빠 10,040 + 리뷰플레이스 2차 9,670 + 예스폼 스마트스토어 기자단 9,670 + 레뷰 3차 9,670 + 폴햄 26FW 9,670 + 미스터아빠 19,340", d:"실수령 기준 · 입금 완료 <b>153,041원</b> · 예정 <b>38,680원</b>(리뷰플레이스 2차 12/23 9,670원 · 예스폼 스마트스토어 기자단 12/23~27 9,670원 · 레뷰 3차 12/28 9,670원 · 폴햄 26FW 기자단 12/25~29 9,670원) · 서울오빠 10,040원 입금 완료(12/21 · 입금자명 (주)유니파이 · 3.3% 공제 실수령, 예정 10,057원 대비 -17원) · 미스터아빠 19,340원 입금 완료(12/20 · 3.3% 공제) · 아싸뷰 4,351원 입금 완료(12/16 확인) · 여수 유월드 12/09 9,670원 입금 완료((주)유심천레저산업) · 리뷰플레이스는 20,000P(2만 원 재신청분)로 12/16 처리 · 애드포스트 12/12 입금 완료 · 레뷰 2차 12/15 입금 완료 · 세이브택스 9,670원은 2027-01-15 · 레뷰 사운독 9,670원은 2027-01-05 예정(12/22 출금신청 완료 · 대기)으로 12월 합계 제외(1월 별도) · Gumroad·유페이퍼 판매분은 정산 전이라 미포함"},
-      {src:"지출", bd:"6,000원", loss:1, t:"체험단 제품 주문 6,000원", d:"12월 순수익 <b>+185,721원</b>"},
-      {src:"서울오빠", bd:"입금 완료", done:1, t:"환급 10,400P → 실수령 10,040원", d:"<b>12/21 입금 완료</b> · 입금자명 (주)유니파이 · 3.3% 공제 반영 · 예정 10,057원보다 <b>17원 적게</b> 들어와 실수령 10,040원으로 정정"},
-      {src:"미스터아빠", bd:"입금 완료", done:1, t:"원고료 19,340원", d:"20,000원에서 3.3% 660원 공제 · <b>12/20 입금 완료</b> · 12/19 19:00 본블로그 발행 · 오픈채팅 체험단"},
-      {src:"엠도씨", bd:"입금 완료", done:1, t:"원고료 19,340원", d:"20,000원에서 3.3% 공제 · <b>12/01 입금</b>"},
-      {src:"레뷰", bd:"입금 완료", done:1, t:"원고료 19,340원 (20,000P)", d:"3.3% 원천징수 <b>660원</b> 제외 · <b>12/05 입금</b> · 레뷰 포인트 0P"},
-      {src:"리뷰플레이스", bd:"12/23 예정", t:"2차 정산 9,670원 (10,000P 출금)", d:"12/16 20:21 출금 신청 · 3.3% 330원 공제 후 <b>9,670원</b> · <b>12/23(수) 입금 예정</b> · 보유 0P"},
-      {src:"레뷰 3차", bd:"12/28 예정", t:"10,000P 출금 → 9,670원", d:"3.3% 330원 공제 후 <b>9,670원</b> · <b>12/28(월) 입금 예정</b> · 12/18 출금 신청 10,000P · 25일 성탄절 공휴일 → 다음 영업일 순차 지급"},
-      {src:"폴햄 26FW", bd:"12/25~29 예정", t:"리뷰플레이스 기자단 10,000P → 9,670원", d:"<b>12/18 리뷰 등록 완료</b> · 3.3% 330원 공제 후 <b>9,670원</b> · <b>12/25~29 입금 예정</b>"},
-      {src:"예스폼 스마트스토어", bd:"12/23~27 예정", t:"리뷰플레이스 기자단 10,000P → 9,670원", d:"<b>12/19 리뷰 등록 완료</b> · 3.3% 330원 공제 후 <b>9,670원</b> · <b>12/23~27 입금 예정</b>"},
-      {src:"크몽", bd:"판매 42", done:1, t:"월 관리 250,000원~ · 결혼기념일 스토리북 · 상세페이지 카피 · FAQ·리뷰 응대 · 숏폼 영상 편집 · AI 연출컷 · 문서 템플릿 · 카드뉴스", d:"12/01 3건 + 12/04 2건 + 12/07 1건 + 12/08 13건 + 12/09 5건 + 12/10 4건 + 12/11 2건 + 12/14 5건 + 12/16 1건 + <b>12/21 3건 승인</b> · 전체 <b>판매중 42건</b> · 주문 발생 시 수익 확정"},
-      {src:"크몽", bd:"12/16 승인", done:1, t:"#920066 「감성 영문 레터링 일러스트 맞춤 제작 (청첩장/폰배경)」", d:"12/16 10:54 승인 · 디자인 > AI 디자인 > AI 일러스트 · 판매중 <b>42건</b>에 포함 · 주문·수익 0원"},
-      {src:"크몽", bd:"12/21 승인 3", done:1, t:"반려동물 AI 일러스트 굿즈 도안 · 인스타 하이라이트 커버 릴스 표지 · 모바일 청첩장 초대장", d:"<b>12/21 10:25 2건 · 14:11 1건 승인 메일</b> · 반려동물 사진 AI 일러스트 굿즈 도안(디자인 > AI 일러스트) · 인스타 하이라이트 커버 릴스 표지 세트(SNS 콘텐츠) · 모바일 청첩장 행사 초대장 커스텀(스티커·봉투·초대장) · 판매 39 → <b>42건</b> (kmong.com/search?keyword=단단콩 실사 확인) · 주문·수익 0원"},
-      {src:"크몽", bd:"5,000원", done:1, t:"#886535 2027 만년형 가계부 플래너 7종 풀세트", d:"<b>판매중 · 5,000원</b> · 주문 0건"},
-      {src:"크몽", bd:"12/11 승인 2", done:1, t:"2027 만년형 가계부 플래너 7종 풀세트 · 릴스·쇼츠 숏폼 5편 패키지 기획·편집 대행", d:"12/11 16:40·16:58 승인 메일 · 판매 28 → <b>30</b> · #906704 로고 패키지는 승인 대기"},
-      {src:"크몽", bd:"12/10 승인 4", done:1, t:"12/10 15:48~16:15 승인 4건", d:"명함 #901317 · 2027 가계부 엑셀 카피120 다이어리 3종 · 가계부 엑셀 월세공제 연말정산 절세 · 블로그 스레드 릴스 제목 카피 120선 · 판매 24 → 28"},
-      {src:"크몽", bd:"개편 완료", done:1, t:"#884815 포털 지도·배달앱 리뷰 응대 월 관리 — 19,000원으로 가격 개편", d:"12/10 수정 저장 · 자동응답 ON · 기존 판매 건은 그대로 유지"},
-      {src:"크몽", bd:"승인 대기", t:"#906704 「브랜드 로고 명함 SNS 프로필 세팅 패키지」 150,000원~", d:"12/11 12:55 비승인(AI 사용 사유·템플릿 금지) → 같은 날 13:07 수정 재제출 · 영업일 7일 이내 심사 · 승인되면 판매 43건"},
-      {src:"아뜰리에 달빛", bd:"개설", done:1, t:"네이버 스마트스토어 개설 · 첫 상품 「2027 만년형 가계부 플래너 7종 풀세트 PDF 굿노트 A4」", d:"12/08 11:30 첫 상품 등록 · 쇼핑몰ID ncp_i72zz0*** · 네이버 가격비교 입점·톡톡 연결 · 고객확인제도 이행해야 정산금 지급"},
-      {src:"공모전", bd:"접수 13", t:"12월 상금 공모전 13건", d:"<b>12/10 춘천MBC AI영상 접수 완료</b> · 12/18 호남권 반도체·밀양 AI 포스터 <b>발표 → 미선정</b> · 12/21 화이트샌즈 미발표 · 낚시 수필은 12/23~24경 발표 연기 → 12/23 VIVID"},
-      {src:"체험단", bd:"원고료", t:"마이리무버 5,000원 · 셀럽톡 10,000P · 서울오빠 10,400P · 리얼리뷰 2만 원", d:"12월 포스팅 38건(완료 30) · 리뷰플레이스 신청 290건(12/20 +11) · 등록 후 정산"},
-      {src:"포스타입", bd:"14개", t:"7,900 ~ 19,900P 유료 상품", d:"@dandankong · 디지털 문방구 · 조회 34 · 12/21 「2027 감성 달력 배경화면 팩」 · <b>12/22 「BGM &amp; 효과음 팩 Vol.1」 8,000P 유료 발행</b>"},
-      {src:"포스타입", bd:"발행 완료", done:1, t:"2027 감성 달력 배경화면 팩 (1월~6월 · 12장) — 8,000P", d:"12/21 유료 발행 완료 · 포스트 구매자에게만 공개 · 모바일 6장(1179×2556)·태블릿 6장(2732×2048) PNG 4개 zip + JPG 12장 zip · 중복 JPG 글 23745298은 휴지통 이동 · postype.com/@dandankong/post/23745285"},
-      {src:"AI 그림동화", bd:"등록 대기", t:"1호 『달빛 아래 작은 고양이의 겨울 편지』 — 28쪽 PDF·표지 완성", d:"12/21 제작 완료 · 지은이·그림·발행처 단단콩 · 정가 6,900원 · 발행일 2026-12-30 · 실명·주소·전화 미포함 확인 · 부크크·유페이퍼·크몽 등록 대기"},
-      {src:"BGM·효과음 팩", bd:"발행 완료", done:1, t:"유튜브·릴스 감성 BGM &amp; 효과음 팩 Vol.1 (10트랙)", d:"12/21 제작 완료 · MP3 192kbps · 총 13분 32초 · BGM 5곡 + 효과음 5종 · <b>12/22 05:41 포스타입 8,000P 유료 발행 완료</b> · postype.com/@dandankong/post/23952127 · 크몽 9,900원 / Gumroad $8.9 문안 준비"},
-      {src:"마플샵", bd:"59종 판매", done:1, t:"겨울 눈꼬치 4종 공개 — 키링·스마트톡·머그컵·차콜 후드티", d:"12/06 16:30 공개 · 9,900 / 12,900 / 17,500 / 35,900원 · 샵 이름은 <b>LUNEMOA 루네모아</b> · 현재 <b>공개 59종 판매중</b> · 정산 계좌 등록 확인 · 주문·수익 0원"},
-      {src:"크리에이터샵", bd:"113개", t:"네이버 쇼핑커넥트 수수료", d:"12월 인기·고수수료 상품 10개 추가 완료"},
-      {src:"어도비 스톡", bd:"8장", t:"AI 이미지 8장 업로드 완료", d:"페이오니어 심사 대기 · 승인 시 판매 개시"},
-      {src:"미리캔버스", bd:"심사 20/20", t:"디자인허브 AI 이미지·템플릿 판매", d:"12/03 남은 2장까지 제출 · 수정 요청 0 · 자리 나면 신규 업로드"},
-      {src:"그로블", bd:"게시 완료", done:1, t:"가계부·카피 120선·다이어리·3종 번들", d:"<b>12/17 첫 상품 게시 완료</b> · 개인 판매자 인증 후 정산 가능"},
-      {src:"OGQ", bd:"심사 통과", done:1, t:"카카오톡 이모티콘 「똥머리 모찌의 하루!」", d:"<b>12/17 심사 통과</b> · 출시 준비"},
-      {src:"오늘의집", bd:"활동 중", t:"오늘의집 크리에이터", d:"크리에이터 계정 운영 중 · 집·살림 콘텐츠"},
-      {src:"지그재그", bd:"활동 중", t:"지그재그 크리에이터", d:"크리에이터 계정 운영 중 · 패션 코디 콘텐츠"},
-      {src:"에이블리", bd:"활동 중", t:"에이블리 크리에이터", d:"크리에이터 계정 운영 중 · 패션 코디 콘텐츠"}
-    ]},
-    cheheomdan: {title:"체험단·기자단", color:"#C4587D", items:[
-      {src:"레뷰", bd:"12/22 완료", done:1, t:"[솔테라이브러리] 폴인엔젤 오 드 퍼퓸", d:"<b>12/22 10:52 본블로그 발행·레뷰 리뷰 등록 완료</b> · 「포근한 겨울향수 추천 솔테라이브러리 폴인엔젤 오 드 퍼퓸 후기」 · 12/14 선정 · 캠페인 <b>1449583</b> · 향수 리뷰 · <a href=\"https://blog.naver.com/lovely_951012/224526204396\" target=\"_blank\" rel=\"noopener\">글 보기</a>"},
-      {src:"링블", bd:"12/21 완료", done:1, t:"쿠프 밤부힙허거 생리팬티", d:"<b>12/21 22:00 본블로그 발행·링블 리뷰 등록 완료</b> · 「생리 기간에 편한 밤부힙허거 생리팬티 솔직 후기」 · 12/10 선정 · 사진 10장+ · 필수 키워드 5개 중 1개 · 스폰서 배너+링블 위젯 반영 · <a href=\"https://blog.naver.com/lovely_951012/224525265527\" target=\"_blank\" rel=\"noopener\">글 보기</a>"},
-      {src:"숙박 협찬", bd:"보류", t:"진주 라온스테이 인 페를라 — 12/25 1박 (2명 · 욕조 주니어 스위트)", d:"12/21 17:03 가능 회신 · 주니어 스위트 배정 예정·추가금 0원 · 포포몬 닉네임 회신 시 선정 도와줌 · 리뷰 제출 2027-01-01까지 · <b>예약 확정 전 보류</b>"},
-      {src:"강남맛집", bd:"12/21 완료", done:1, t:"제이앤랩 마리아주 향수 30ml", d:"<b>12/21 19:30 본블로그 발행·강남맛집 리뷰 등록 완료</b> · 향수 리뷰 · <a href=\"https://blog.naver.com/lovely_951012/224525224419\" target=\"_blank\" rel=\"noopener\">글 보기</a>"},
-      {src:"리뷰플레이스", bd:"12/21 완료", done:1, t:"플리에 힐링 세안 루틴 · 차콜 멜팅 클렌징밤", d:"<b>12/21 15:50 본블로그 발행·리뷰 등록 완료</b> · 12/20 마감분(지연 등록) · 12/08 17:42 선정 · 광고주 플리에 · 올리브영 A000001005321 · 배송형 · <a href=\"https://blog.naver.com/lovely_951012/224525205810\" target=\"_blank\" rel=\"noopener\">글 보기</a>"},
-      {src:"리뷰플레이스", bd:"11건 신청", done:1, t:"오늘 신규 11건 신청 — 릴스·인스타·블로그·클립", d:"12/20 10:56 접수 · 보글·홍천 오미자청·연두스무디·흑자라 용봉정·달굿 러닝 티·어그·아디다스·뉴발란스·노스페이스·르소어 2건 · 신청 캠페인 <b>279 → 290건</b> · 발표 12/23~29"},
-      {src:"오픈채팅", bd:"12/19 완료", done:1, t:"미스터아빠 포스팅", d:"오픈채팅 체험단 · <b>12/19 19:00 정상 발행 완료</b>(19:07 확인) · 「동네마트 공동구매 AI 상품추천, 미스터아빠 공동구매 플랫폼 미리보기」 · 사진 16장 · 원고료 <b>19,340원 12/20 입금 완료</b> · <a href=\"https://blog.naver.com/lovely_951012/224522602810\" target=\"_blank\" rel=\"noopener\">글 보기</a>"},
-      {src:"리뷰플레이스", bd:"12/18 완료", done:1, t:"폴햄 26FW 시즌 오프", d:"12/17 18:09 선정 · <b>10,000P</b> · <b>12/18 발행 및 리뷰 등록 완료</b> (원래 마감 12/22) · 3.3% 공제 후 <b>9,670원</b> 12/25~29 입금 예정 · 공정위 문구 상단 필수 · 직접 체험 오인 금지"},
-      {src:"레뷰", bd:"12/20 완료", done:1, t:"사운독", d:"<b>12/20 리뷰 등록 완료</b> · 12:49 발행·리뷰 등록 완료 확인 · 마감 12/20 · <b>1/5 입금 예정 9,670원</b> (3.3% 공제)"},
-      {src:"레뷰", bd:"12/20 완료", done:1, t:"[살림백서] 딥케어 세탁세제 (배송형)", d:"<b>12/20 19:00 본블로그 발행·레뷰 리뷰 등록 완료</b> · 캠페인 1447251 · <b>AI 작성 금지</b> · <a href=\"https://blog.naver.com/lovely_951012/224523984176\" target=\"_blank\" rel=\"noopener\">글 보기</a>"},
-      {src:"티블", bd:"12/20 완료", done:1, t:"박남매 맥문동진액 10포", d:"<b>12/20 발행·리뷰 등록 완료</b> · 12/17 → 12/20(일) 연장 · 사진 5~6장"},
-      {src:"버커", bd:"12/27 마감", t:"서리태콩 두유 3박스", d:"발행 기간 <b>12/18~27</b> · 본블로그"},
-      {src:"인스타", bd:"12/31 마감", t:"오희숙전통부각 다시마크런치", d:"사진 3장+ 또는 영상 1건 · @ohs_bougak 태그 · 완료 URL을 jinsy777@naver.com으로 회신 · <b>12/21 18:21 리뷰기간 ~12/31로 조정</b>(제품 발송 지연 안내)"},
-      {src:"서울오빠", bd:"12/14 발표", t:"구시아푸드마켓 블로그 기자단 (배포형)", d:"12/13 신청 · 2,500P · <b>12/14 발표</b>"},
-      {src:"리뷰플레이스", bd:"12/14 발표", t:"솔리몬 레몬즙", d:"12/13 신청 · <b>12/14 발표</b> · 선정 시 마감일 확인 필요"},
-      {src:"리뷰플레이스", bd:"12/14 발표", t:"산소베개", d:"12/13 신청 · <b>12/14 발표</b> · 유지 여부 대기 중이던 건"},
-      {src:"리뷰플레이스", bd:"12/11 완료", done:1, t:"샘초롱 까르보나라 꽃볶이", d:"<b>12/11 발행 완료</b>(blog.naver.com/lovely_951012/224512745500) · 「까르보나라 꽃볶이 후기, 꾸덕한 크림떡볶이 간편하게 한 컵」 · 18:47 hs@brandingshop.co.kr로 링크 회신 · 답장 대기"},
-      {src:"레뷰", bd:"12/20 완료", done:1, t:"[기자단] 플레이리스트 플랫폼", d:"<b>12/20 완료</b> · 12/11 10:56 선정 메일 · 캠페인 <b>1449490</b> · revu.net/campaign/1449490 · 기자단"},
-      {src:"리얼리뷰", bd:"승인 대기", t:"동성제약 비오틴정", d:"원고료 <b>20,000원</b> · 12/13 19:29 초안 제출 → 12/16 09:29 검수 진행·일반의약품 광고 승인 대기 회신 · 승인 완료 후 개별 연락·포인트 지급 안내"},
-      {src:"강남맛집", bd:"12/14 완료", done:1, t:"보들해카스테라", d:"12/11 10:00 방문 완료 · <b>12/14 본블로그 발행 완료</b> · 얼굴 미노출"},
-      {src:"링블", bd:"12/05 완료", done:1, t:"무브탑 25W 일체형 초고속 충전기", d:"12/05 리뷰 등록 완료 · blog.naver.com/lovely_951012/224505188300"},
-      {src:"링블", bd:"12/06 완료", done:1, t:"[16차] 퍼플래빗 듀얼 모니터 받침대", d:"<b>12/06 포스팅·리뷰 등록 완료</b>(마감 12/07) · 필수 단어·사진 22장·영상 2개 통과 · blog.naver.com/lovely_951012/224505918949"},
-      {src:"티블", bd:"12/04 완료", done:1, t:"SRC 퍼센트로 하이드레이팅 DEP 마스크팩", d:"<b>리뷰 등록 · 최종 검수 승인</b> (연장 마감 12/04) · 재신청 불가"},
-      {src:"레뷰", bd:"발표 대기", t:"좋은느낌 입는오버나이트", d:"12/04 22:30 본블로그 발행 (blog.naver.com/lovely_951012/224504296979) · 12/05 00:43 콘텐츠 1/1 등록 완료 · 미등록 0건 · 멤버십 DIAMOND · <b>주의 페널티 1회</b>(콘텐츠 등록지연, 2026.12.05~2027.01.04, 이용 제한 없음) · 12/07 11:03 답변 확인 · 레뷰 포인트 <b>0P</b>"},
-      {src:"포포몬", bd:"12/03 완료", done:1, t:"마이인", d:"본블로그 발행 · 리뷰 URL 제출 완료 → 포포몬 <b>리뷰 확정 대기</b>"},
-      {src:"오픈채팅", bd:"12/05 완료", done:1, t:"모아니스 핸디형 스팀다리미", d:"<b>12/05 포스팅 완료</b> · 제출처 없음"},
-      {src:"예약발행", bd:"12/05 완료", done:1, t:"테미테미 블랙그레인 모공클렌저", d:"<b>12/05 발행 완료</b>(19:00 공개) · 제출처 없음"},
-      {src:"리뷰플레이스", bd:"12/07 완료", done:1, t:"오가숲 입는오버나이트", d:"12/06 마감분 → <b>12/07 등록 완료</b> · 리뷰 34건 · 리뷰지연 0건 · 이용제한 해제·페널티 없음"},
-      {src:"브랜드커넥트", bd:"정산 확정", done:1, t:"11월 혈당관리영양제", d:"12/06 18시경 본블로그 발행(224506010009) · <b>12/07 20:07 정산·확정 완료</b> · 제품 제공형·리워드 없음"},
-      {src:"링블", bd:"12/06 완료", done:1, t:"살림백서 제로 시카 더블 세라마이드 바디워시 1L", d:"<b>12/06 리뷰 등록 완료</b> · 11.26~12.06 마감분 · 링블 미등록 마감 0건"},
-      {src:"링블", bd:"12/06 완료", done:1, t:"살림백서 데오 에어 프레쉬 실내 고체 탈취제 350g", d:"<b>12/06 링블 리뷰 8번 등재 완료</b> · 사진 17장·영상 1개·#링블·구매링크 확인 · 본문 스폰서 배너 반영 확인"},
-      {src:"링블", bd:"12,000P", t:"링블 포인트 잔액", d:"12/06 등록 4건(살림백서 3종·퍼플래빗 받침대)은 <b>적립 대기</b>"},
-      {src:"링블", bd:"12/06 완료", done:1, t:"살림백서 천연유래98% 세탁세제 2L", d:"<b>12/06 21:00 예약발행 → 리뷰 등록 완료</b> · 링블 미등록 마감 0건"},
-      {src:"리뷰플레이스", bd:"12/07 완료", done:1, t:"셀럽톡", d:"<b>12/07 05:00 발행·등록 완료</b> · <b>10,000P</b> · 본문 대가성 문구·배너 추가 확인 필요"},
-      {src:"리뷰플레이스", bd:"제한 해제", done:1, t:"오가숲 입는오버나이트 등록 → 이용제한 해제", d:"등록 리뷰 <b>34건</b> · 리뷰지연 캠페인 <b>0건</b> · 페널티 없음 · 1:1 문의 #20 답변 완료 · 신청 차단 해제"},
-      {src:"리뷰플레이스", bd:"11건 신청", done:1, t:"재택 기자단 9건 · 배송형 2건", d:"예스폼 3·싸트미디어·씽크존·페이즌·슬라이드멤버스·소녀폰·B2B컨설팅 + 아개운 칫솔·초시대 식초 · 신청 <b>194 → 205건</b> · 발표 12/08~12/10"},
-      {src:"여수 유월드", bd:"입금 완료", done:1, t:"블로그 기자단 (재택형)", d:"12/07 10:00 발행 · 12:06 정산 정보 답장 · 13:05 루지 사진 재가공 요청(14MB 원본) · <b>12/09 원고료 9,670원 입금 완료</b>((주)유심천레저산업)"},
-      {src:"클루어", bd:"발행 완료", done:1, t:"글렌시카 시리즈 블로그 체험단", d:"12/17 14:19 본블로그 발행(<b>224520239403</b>) · 담당자가 <b>링크 회신 요청</b> · creator@cluer.co.kr 답장 대기"},
-      {src:"릴렉스파", bd:"12/25 마감", done:1, t:"목어깨 마사지기 J230 무상 제공 협업", d:"12/10 협업 가이드·전용 구매 링크 수신 · 쿠팡 발송 → <b>12/11 도착 예정</b> · 세로 숏폼(릴스·쇼츠) · 도착 후 10일 내 업로드·링크 회신 · 수수료 10%"},
-      {src:"오넨", bd:"발송 중", done:1, t:"레이어 세럼·필링 크림 2종 제품 협찬", d:"12/04 1안 수락 → <b>12/07 14:16 우체국택배 6892017498300 발송</b> · 도착 후 발행 전 초안 공유 · 발행 후 2주 조회·유입 기록 전달"},
-      {src:"강남맛집", bd:"12/17 완료", done:1, t:"왓더버거 기자단", d:"12/16 23:30 발행(224519033199) · 12/17 리뷰 등록 확인 · <b>완료</b>"},
-      {src:"포블로그", bd:"12/07", t:"스마트 피비100 메타 프로바이오틱스", d:"4차 리뷰 마감 12/07 · 마감 내 리뷰링크 미등록 시 패널티 누적"},
-      {src:"파블로", bd:"12/08 완료", done:1, t:"채움건강 젖산 마그네슘", d:"<b>12/08 22:29 리뷰 등록 확인</b> · 플로우마케팅 · 캠페인 cp_id 1794364583"},
-      {src:"리뷰플레이스", bd:"12/08 선정", done:1, t:"알파 레드펌프 · 운동 전 루틴", d:"12/08 11:14 선정 · 광고주 이포에이 · 배송형(영업일 3일 내 출고) · <b>마감일 확인 필요</b>"},
-      {src:"레뷰", bd:"12/08 선정", done:1, t:"프리마 슈가링왁싱&테라피 (기자단)", d:"12/08 10:36 선정 · 캠페인 1443923 · 공정위 문구 필수 · <b>마감일 확인 필요</b>"},
-      {src:"레뷰", bd:"12/08 선정", done:1, t:"유니비브 등드름&체취 개선 바디워시", d:"12/08 10:52 선정 · 캠페인 1446933 · <b>마감일 확인 필요</b>"},
-      {src:"레뷰", bd:"12/16 마감", done:1, t:"리브러쉬 광채 치아미백 키트", d:"12/08 11:15 선정 · 캠페인 1447297 · <b>본블로그 마감 12/16</b> · 공정위 문구 필수"},
-      {src:"레뷰", bd:"답변 완료", done:1, t:"족발신선생 부천역점 (방문형)", d:"12/09 10:56 선정 · 캠페인 1446131 · 12/16 15:59 <b>연장 문의 답변 완료</b> · 답변 본문은 레뷰 앱 1:1문의에서 확인 · 공정위 문구 필수"},
-      {src:"레뷰", bd:"12/20 완료", done:1, t:"[살림백서] 딥케어 세탁세제 (배송형)", d:"12/09 09:49 선정 · 캠페인 1447251 · <b>12/20 리뷰 등록 완료</b>"},
-      {src:"레뷰", bd:"12/17 완료", done:1, t:"[피즈랩] 발포 고체 표백제 40정 (배송형)", d:"12/09 09:27 선정 · 캠페인 1447192 · <b>12/17 리뷰 등록 완료</b>"},
-      {src:"리뷰플레이스", bd:"12/15 완료", done:1, t:"[기자단] 본(BON) 홀리데이", d:"12/09 선정 · 10,000P · 원고형(체험 오인 금지) · <b>12/15 13:03 본블로그 발행 완료</b> 「BON 홀리데이 남자 선물 추천 연말 기프트 고르는 법」 · 마감일 안에 끝남"},
-      {src:"리뷰플레이스", bd:"12/29 마감", done:1, t:"아개운 클레어 칫솔 & 아개운 치약 (배송형)", d:"12/09 선정 · 영업일 3일 내 출고 · 선정 후 배송지 변경 불가 · <b>마감 12/27 → 12/29</b>"},
-      {src:"인스타", bd:"12/11 마감 지남", t:"믹순 PDRN 틴티드 모이스처라이저", d:"12/09 → 12/11 연장 후 마감 · <b>업로드 확인 안 됨</b> · 제품 제공 협찬"},
-      {src:"캐치뷰티", bd:"12/15 완료", done:1, t:"캐치티 스틱 1박스 (7g × 10포)", d:"12/08 09:05 수령 확인 · <b>12/15 마감 완료</b> · 릴스 업로드 완료"},
-      {src:"티블", bd:"12/10 완료", done:1, t:"라부케 립마스크", d:"12/03 선정 · <b>12/10 포스팅 완료</b> · 등록 확인"},
-      {src:"인스타", bd:"12/09 완료", done:1, t:"꽃립", d:"12/09 완료 · 12/09 08:27 본인 확인"},
-      {src:"티블", bd:"12/09 마감", t:"청방김치 700g", d:"12/09 지남 · CJ 6017-0565-4274 · <b>완료 확인 필요</b>"},
-      {src:"파블로", bd:"12/17 완료", done:1, t:"보네르타올 페이스 타올 3매", d:"11/30 당첨 · 12/10 → 12/17 연장 · 12/16 21:00 발행(224518965539) · 리뷰 링크 등록 확인 · <b>완료</b>"},
-      {src:"강남맛집", bd:"12/14 완료", done:1, t:"보들해카스테라", d:"12/11 10:00 방문 완료 · <b>12/14 본블로그 발행 완료</b> 「무안목포 디저트 보들해카스테라 폭신하고 달지 않은 후기」 · 얼굴 미노출"},
-      {src:"카카오체험단", bd:"12/16 완료", done:1, t:"오행 액막이 소금단지", d:"<b>12/16 포스팅 완료</b> · 사진·영상 5장 + 200자 이상 후기"},
-      {src:"데일리뷰", bd:"12/16 마감", t:"풍향쪽갈비", d:"방문형 · <b>12/16 캠페인 마감</b> · 12/11 20:00 방문 완료 · 2인"},
-      {src:"데일리뷰", bd:"12/25", t:"효자동솥뚜껑 부천중동점", d:"방문형 맛집 후기 · 부천 중동 부흥로303번길 62 · 본블로그 후기"},
-      {src:"브랜드커넥트", bd:"12/31", t:"사주관상", d:"리뷰 마감 12/31"},
-      {src:"마이리무버", bd:"신청 완료", done:1, t:"얼룩제거제 블로그 체험단", d:"본품+리필 배송형 · 원고료 <b>5,000원</b> · 선정 발표 대기"},
-      {src:"진우린", bd:"후기 확인", t:"한끼지기 1기 — 나주곰탕 3팩 + 소불고기 1+1", d:"12/05 14:29 배송 완료 · <b>12/20 10:00 한끼지기 12월 후기 알림</b> · 후기 작성 확인 필요"},
-      {src:"리뷰플레이스", bd:"12/11 완료", done:1, t:"샘초롱 까르보나라 꽃볶이", d:"12/11 발행·18:47 회신 완료 건 · 링크 회신 답장 대기"},
-      {src:"리뷰플레이스", bd:"12/19 완료", done:1, t:"예스폼 스마트스토어 소개", d:"12/10 선정 · <b>10,000P + 자금관리 엑셀 파일</b> · <b>12/19 발행·리뷰 등록 완료</b> (원래 마감 12/20) · 3.3% 공제 후 <b>9,670원</b> 12/23~27 입금 예정 · 발신 전용 메일(회신 불가)"},
-      {src:"리얼리뷰", bd:"12/14 마감", done:1, t:"동성제약 미녹시딜·비오틴정·비가졸액 중 1종", d:"비오틴정 선정 · 원고료 <b>2만 원</b> · 초안 12/13 제출 · 담당자 검토 회신 대기 · <b>리뷰 마감 12/14</b>"},
-      {src:"마리나페이", bd:"12/10 완료", done:1, t:"본블로그 발행", d:"<b>12/10 본블로그 발행 완료</b> · 리뷰 링크 제출까지 마무리"},
-      {src:"인스타", bd:"12/14 완료", done:1, t:"픽스하이 스르르깨 숙취해소제", d:"릴스 마감 12/13 → <b>12/14 업로드 완료</b> · 첫 프레임 수정 후 담당자 보고 · 믹순(12/11)은 미확인"}
-    ]},
-    store: {title:"스토어·수익", color:"#4A7FC0", items:[
-      {src:"루네모아", bd:"발송중", done:1, t:"[보리별] 여성 니트 비니 (아가일니트비니 브라운) — 스마트스토어 첫 주문", d:"<b>12/21 15:01 도매꾹 발송 완료 · 롯데택배 263989948143 발송중</b> · 도매꾹 발주 <b>OR77860666</b> (상품 6,200원 + 배송비 3,000원 = 9,200원 · 가상계좌 6,200원 + 포인트 3,000P) · 12/20 17시 주문 접수 · 판매 금액 확인 전이라 12월 합계 미반영"},
-      {src:"Gumroad", bd:"판매 개시", done:1, t:"2027 파스텔 캣 플래너 $7 (화면 ₩9,277)", d:"12/13 판매 시작 · <b>우리은행 계좌 원화 정산</b> 연결(최소 4만 원) · 환불 불가·태그 8개 · seulavibe0.gumroad.com/l/2027-pastel-cat-planner"},
-      {src:"유페이퍼", bd:"검수 대기", t:"전자책 1호 · 2호 — 각 6,900원", d:"1호 「체험단·기자단 &amp; 블로그 수익화 실전 노트」 판매신청(12/13) · 2호 판매신청 완료 · <b>두 권 모두 검수 대기</b> · ISBN/ECN 발급비 권당 1,000원(총 2,000원) 결정 대기"},
-      {src:"부크크", bd:"1호 입점 완료", done:1, t:"전자책 1호 서점 입점 · 2호 심사요청", d:"<b>1호 「초보자도 따라 하는 체험단·기자단 &amp; 블로그 수익화 실전 노트」 6,900원 · ISBN 9791112409096 · 부크크 서점 최종 입점 완료</b>(<a href=\"https://bookk.co.kr/bookStore/6b20b936c63ea4d9d4c89839\" target=\"_blank\" rel=\"noopener\">bookk.co.kr</a>) · 외부서점 5곳(스콘·북큐브·밀리의 서재·알라딘·예스24) 유통신청 진행 중 · <b>2호 「자취생·1인 가구가 놓치기 쉬운 생활비 절약 &amp; 정부 지원금 체크리스트」 6,900원 · 12/18 도서제출 완료(732192) · 심사요청 중</b> · PASS 인증·가입 완료"},
-      {src:"AI 그림동화", bd:"등록 대기", t:"1호 『달빛 아래 작은 고양이의 겨울 편지』 — 28쪽 PDF·표지 완성", d:"12/21 제작 완료 · 지은이·그림·발행처 단단콩 · 정가 6,900원 · 발행일 2026-12-30 · 부크크·유페이퍼·크몽 등록처 결정 대기"},
-      {src:"BGM·효과음 팩", bd:"발행 완료", done:1, t:"유튜브·릴스 감성 BGM &amp; 효과음 팩 Vol.1 (10트랙)", d:"12/21 제작 완료 · /workspace/downloads/sound-pack-vol1/ · BGM 5곡 + 효과음 5종 · <b>12/22 05:41 포스타입 8,000P 유료 발행 완료</b> · postype.com/@dandankong/post/23952127"},
-      {src:"지원금 진단기", bd:"공개", done:1, t:"<a href=\"/benefit/\" target=\"_blank\" rel=\"noopener\">2026 청년·자취생 맞춤 지원금 30초 자가진단기</a>", d:"5문항으로 12종 지원금 자격·예상 금액 계산 · 12/12 23:02 공개 · dandankong.github.io/benefit · 모바일 390×844 확인"},
-      {src:"크몽", bd:"판매 중", done:1, t:"#884798 블로그·인스타 월 관리 대행", d:"250,000원~ · 12/01 승인"},
-      {src:"크몽", bd:"판매 중", done:1, t:"#884359 부모님 결혼기념일 스토리북", d:"39,000원~ · 12/01 승인"},
-      {src:"크몽", bd:"판매 중", done:1, t:"#884827 온라인 스토어 상세페이지 카피·카드뉴스", d:"50,000원~ · 12/01 승인"},
-      {src:"크몽", bd:"판매 중", done:1, t:"24시간 채널 문의 FAQ 응대 세팅", d:"12/04 15:35 승인 메일 확인"},
-      {src:"크몽", bd:"판매 중", done:1, t:"포털 지도·배달앱 리뷰 응대 월 관리 대행", d:"12/04 15:35 승인 메일 확인"},
-      {src:"크몽", bd:"판매 중", done:1, t:"유튜브 쇼츠 릴스 숏폼 영상 편집 제작 대행", d:"<b>12/07 17:07 최종 승인</b> · 영상·사진·음향 > 숏폼 영상 · 판매 기간 중 출장비·수정 횟수 안내 유지"},
-      {src:"크몽", bd:"판매 중", done:1, t:"AI 제품 연출컷·배너 제작", d:"12/08 12:38 승인 · 디자인 > AI 광고소재"},
-      {src:"크몽", bd:"판매 중", done:1, t:"하루 한 줄 감성 필사노트 30일 A4 PDF", d:"12/08 15:20 승인 · 자료·템플릿 > 문서 자료"},
-      {src:"크몽", bd:"판매 중", done:1, t:"2027 월간·주간 체험단 관리 플래너 굿노트 PDF", d:"12/08 15:21 승인 · 자료·템플릿 > 문서 자료"},
-      {src:"크몽", bd:"판매 중", done:1, t:"노션 체험단 협찬 수익관리 트래커 템플릿", d:"12/08 15:21 승인 · 자료·템플릿 > 문서 자료"},
-      {src:"크몽", bd:"판매 중", done:1, t:"N잡러 수입·경비 정산 엑셀 자동화 양식", d:"12/08 15:21 승인 · 자료·템플릿 > 문서 자료"},
-      {src:"크몽", bd:"판매 중", done:1, t:"노션 트래커 + 엑셀 정산 + 프롬프트 50선", d:"12/08 15:21 승인 · 자료·템플릿 > 문서 자료"},
-      {src:"크몽", bd:"판매 중", done:1, t:"AI 글쓰기 프롬프트 50선 (블로그·인스타·숏폼)", d:"12/08 15:21 승인 · 자료·템플릿 > AI 프롬프트"},
-      {src:"크몽", bd:"판매 중", done:1, t:"쇼핑몰 상세페이지·썸네일 제작", d:"12/08 16:48 승인 · 디자인 > 상세페이지"},
-      {src:"크몽", bd:"판매 중", done:1, t:"PDF 전자책·리포트 가이드북 편집 디자인", d:"12/08 16:48 승인 · 디자인 > 전자책 표지·내지"},
-      {src:"크몽", bd:"판매 중", done:1, t:"인스타·스레드 카드뉴스 기획·디자인", d:"12/08 17:45 승인 · 디자인 > SNS 콘텐츠"},
-      {src:"크몽", bd:"판매 중", done:1, t:"브랜드 제품 홍보 4컷 인스타툰", d:"12/08 17:45 승인 · 디자인 > 웹툰·콘티"},
-      {src:"크몽", bd:"판매 중", done:1, t:"감성 모바일 청첩장 웨딩 4컷툰", d:"12/08 17:46 승인 · 디자인 > 스티커·봉투·초대장"},
-      {src:"크몽", bd:"판매 중", done:1, t:"캐릭터 QR코드 맞춤 명함 디자인", d:"12/08 17:46 승인 · 디자인 > 명함"},
-      {src:"크몽", bd:"판매 42", done:1, t:"판매중 42 · 12/21 3건 승인", d:"<b>12/21 10:25·14:11 승인 3건</b> — 반려동물 AI 일러스트 굿즈 도안 · 인스타 하이라이트 커버 릴스 표지 · 모바일 청첩장 초대장 · #886535 「2027 만년형 가계부 플래너 7종 풀세트」 <b>5,000원 판매중</b> · 주문·수익 0원"},
-      {src:"크몽", bd:"승인 완료", done:1, t:"#901317 「심플 고급 미니멀 명함 디자인해 드립니다」", d:"12/10 15:48 <b>승인</b> · 12/09 비승인(옵션) → 빠른 작업·QR·목업 옵션 등록 후 재제출분"},
-      {src:"크몽", bd:"승인 완료", done:1, t:"2027 가계부 엑셀 카피120 다이어리 3종 · 월세공제 연말정산 절세 · 카피 120선", d:"12/10 16:15 3건 동시 승인 · 자료·템플릿 마케팅·재테크 자료"},
-      {src:"크몽", bd:"개편 완료", done:1, t:"#884815 포털 지도·배달앱 리뷰 응대 월 관리 19,000원", d:"12/10 가격 개편·자동응답 ON · 리뷰 응대 문의는 자동 답변으로 바로 접수"},
-      {src:"아뜰리에 달빛", bd:"개설", done:1, t:"네이버 스마트스토어 · 첫 상품 가계부 플래너", d:"12/08 11:30 첫 상품 등록 · 쇼핑몰 ID <b>lunemoa-official</b>로 변경 완료 · 가격비교 입점·톡톡 연결 완료"},
-      {src:"아뜰리에 달빛", bd:"결과 대기", t:"네이버쇼핑 운영기준 위반 '의심' → 비노출 (2차 안내)", d:"12/09 23:20 2차 안내 · 최대 3영업일 검수 · 12/11 아직 결과 메일 없음 · 추가 소명 시 연장"},
-      {src:"아뜰리에 달빛", bd:"확인 필요", t:"고객확인제도(특금법) 정보 입력", d:"이행·심사 완료 시점부터 정산대금 지급·비즈월렛 이용 시작"},
-      {src:"도매꾹", bd:"답변 18건", t:"스마트스토어 위탁판매 가능 여부·KC 인증번호 문의", d:"12/10 오후~12/11 답변 18건 · 답변 본문은 메일에 없어 사이트에서 확인 · 유아동 5건·전기용품 2건은 KC 인증번호 확인 전 등록 불가"},
-      {src:"도매꾹", bd:"답변 16건", t:"위탁판매·KC 인증 문의 답변 등록 알림 16건 (12/21)", d:"12/21 14:46~22:07 도착 · 본문에 답변 텍스트는 없어 사이트에서 확인 · 보리별 메탈 리본 집게핀은 답변 숨김 처리되어 apricot202@naver.com으로 재문의 발송"},
-      {src:"크몽", bd:"승인 완료", done:1, t:"2027 만년형 가계부 플래너 7종 풀세트", d:"12/11 16:40 승인 · 판매 29번째 서비스"},
-      {src:"크몽", bd:"승인 완료", done:1, t:"릴스·쇼츠 숏폼 5편 패키지 기획·편집 대행", d:"12/11 16:58 승인 · 영상·사진·음향 > 숏폼 영상 · 판매 30번째 서비스"},
-      {src:"크몽", bd:"80%", t:"전문가 프로필 정비", d:"완성도 50% → <b>80%</b> · 경력·소개·FAQ 3개"},
-      {src:"크리에이터샵", bd:"113개", done:1, t:"cshop.naver.com/dandankong", d:"12월 인기·고수수료 10개 추가 · 품절 1건 삭제"},
-      {src:"포스타입", bd:"14개", t:"@dandankong 디지털 문방구", d:"유료 발행 · 7,900 ~ 19,900P · 조회 34 · <b>12/21 「2027 감성 달력 배경화면 팩」 8,000P · 12/22 「BGM &amp; 효과음 팩 Vol.1 (10트랙)」 8,000P 발행</b> · 중복 JPG 글 23745298 휴지통 이동"},
-      {src:"마플샵", bd:"59종 판매", done:1, t:"LUNEMOA 루네모아 (marpple.shop/kr/lunemoa)", d:"<b>공개 59종 판매중</b> · 정산 계좌 등록 확인 · 주문·수익 0원 · 눈꼬치 겨울 4종 포함 · 원장은 단단콩의취향공방"},
-      {src:"어도비 스톡", bd:"8장", t:"AI 이미지 업로드 완료", d:"페이오니어 심사 대기(주소 서류 확인)"},
-      {src:"미리캔버스", bd:"심사 20/20", t:"디자인허브 — AI 이미지·템플릿 판매", d:"12/03 남은 2장까지 제출 · 수정 요청 0 · 자리 나면 신규 업로드"},
-      {src:"그로블", bd:"4종 판매예정", t:"가계부·카피 120선·다이어리·3종 번들", d:"개인 판매자 인증(통장 사본·주민번호) 대기 · 인증 시 판매 시작"}
-    ]},
-    contest: {title:"공모전·협찬", color:"#3E8F62", items:[
-      {src:"엄브레러", bd:"서명 확보", done:1, t:"중소벤처기업부 숏폼 공모전(AI 영상) 소재 기업 협조 — 서명 동의서 확보", d:"<b>12/21 10:34 엄브레러에서 서명·날인된 동의서 PDF 도착</b> · 작품 「비 오는 날, 가게 바닥은 누가 닦나」(1분 21초) · 공모 마감 <b>12/24 12:00</b> · 리텍은 회신 없음 · 파일: downloads/동의서_중소벤처기업부 숏폼 공모전(AI 영상)-2.pdf"},
-      {src:"숙박 협찬", bd:"라온스테이 가능", t:"12/25(금) 성탄절 숙박 협찬 — 라온스테이 12/25 가능 회신 · 보류", d:"<b>진주 라온스테이 인 페를라 12/21 17:03 가능 회신</b> — 주니어 스위트 배정 예정·추가금 0원 · 포포몬 닉네임 회신 시 선정 도와줌 · 리뷰 제출 2027-01-01까지 · 예약 확정 전 보류 · 부산 래디언트 남포·해운대 리베로는 12/25 마감 회신 · 포항 테스226·목포 호텔 더 시티 회신 대기"},
-      {src:"선봄 AI", bd:"12/13 접수", done:1, t:"제1회 선봄 AI 박람회 — 「달빛콩 타로 · 2027 재물운 테스트」", d:"13일 밤 접수(확인 메일) · 12/14 부스 공개 확인 · <b>투표 12/15~21 · 10표 이상 · 오늘(12/21) 마감</b> · 발표 12/22 · 1등 10만 원"},
-      {src:"화이트샌즈", bd:"12/13 접수", done:1, t:"12주년 숏폼 — 「12년, 모든 날씨의 곁에」", d:"15초 AI 영상 제출(whitesands_shorts_v1.mp4) · 자체 가입(seula8230) · 적립금 1만 신청 · 발표 <b>12/21 예정이었으나 11:00 기준 아직 미발표</b>(사이트·메일 공지 없음) · 대상 50만 원"},
-      {src:"단종문화제", bd:"12/13 접수", done:1, t:"제60회 단종문화제 슬로건 — 「육십 년, 다시 피는 봄」", d:"네이버폼 접수 · 발표 <b>12/24</b>(앞당겨짐) · 대상 100만 원"},
-      {src:"제주중앙여중", bd:"12/13 접수", done:1, t:"교명 공모 — 「제주한빛중학교」", d:"구글폼 접수 · 발표 <b>2027-01-11 이후</b> · 최우수 50만 원"},
-      {src:"이오북스", bd:"12/13 접수", done:1, t:"㈜이오북스 로고 — 시안 A 「페이지가 새싹이 되다」", d:"12/13 eobooks@eobooks.com 메일 발송(서약서·신청서 포함) · 발표 <b>12/24</b> · 최우수 50만 원"},
-      {src:"공모전", bd:"12/06 접수", done:1, t:"2026 여성정책 숏폼 공모전", d:"<b>12/06 17:08 최종 제출 완료</b> · 접수번호 <b>14791670</b>"},
-      {src:"공모전", bd:"12/06 마감", t:"경륜·경정 건전화 포스터", d:"접수 완료 · 발표 대기"},
-      {src:"공모전", bd:"12/08 접수", done:1, t:"2027 영암왕인문화축제 포스터", d:"12/08 13:52 접수 확인 · 결과 발표 <b>2026-12-16(수)</b> · 재단 누리집 공지 + 수상자 개별 연락"},
-      {src:"공모전", bd:"12/10 접수", done:1, t:"춘천MBC AI영상 공모전", d:"<b>12/10 접수 완료</b> · 30~50초 · 대상 200만 원"},
-      {src:"공모전", bd:"12/16 발표", t:"충남 관광 공모", d:"접수번호 22745 · 12/16 10:00·15:00 공지 확인 · 결과 미확인"},
-      {src:"공모전", bd:"12/16 발표", t:"한전KPS 공모전", d:"접수 완료 · 12/16 발표"},
-      {src:"공모전", bd:"미선정", loss:1, t:"호남권 반도체 첨단국가산업단지 브랜드 명칭 공모", d:"2건 접수(「빛가람 반도체 벨트」·「K-반도체 빛가람」) · <b>12/18 발표 → 미선정</b> · 전남TP 대상작 「한반도 체인밸리」 1건 선정(4,476건 중)"},
-      {src:"공모전", bd:"미선정", loss:1, t:"밀양아리랑대축제 AI 포스터 공모전", d:"접수 완료 · <b>12/18 발표 → 미선정</b> · 밀양시 공고 제2026-2988호 · 수상 3명(최우수 1·우수 2)"},
-      {src:"공모전", bd:"12/23~24 발표", t:"건전한 낚시문화 수필", d:"접수 · 수신 확인 메일 받음 · 사무국 메일로 <b>12/23~24경 발표 예정</b>으로 연기(12/21 예정 → 연기 · 수상자 개별 연락 · 대상 500만 원)"},
-      {src:"제주어 AI 음악", bd:"심사 시작", t:"제1회 제주어 AI 음악 경진대회 — 12/21 심사 시작", d:"접수 마감 12/20 24:00 · <b>12/21(월) 심사 시작</b> · 12/27 최종 5곡 공식 단톡방 투표 · 12/31 발표 · 총상금 600만 원 · 참가비 0원"},
-      {src:"공모전", bd:"12/24", t:"충남 자치경찰위 교통안전 포스터·숏츠", d:"접수번호 22897"},
-      {src:"공모전", bd:"12/26", t:"AI 불씨 공모전", d:"접수 완료"},
-      {src:"공모전", bd:"12/28", t:"국토부 공모전", d:"접수번호 AI26-I-1265"},
-      {src:"공모전", bd:"3건", t:"FiPA 3S", d:"3건 접수 완료"},
-      {src:"B2B 영업", bd:"9/10곳", t:"1차 영업 메일", d:"10곳 중 9곳 발송 완료 · 6번 룸스파이브 휴면 반송"},
-      {src:"B2B 영업", bd:"35/35 완료", done:1, t:"2차 35통 발송 마무리", d:"12/03~12/09 7일차까지 전부 발송 · <b>도달 33 · 반송 2</b>(홍루이젠·디그헤어) · 회신 0건"},
-      {src:"B2B 영업", bd:"3차 5/35", t:"B2B·직접 협찬 3차 35통 — 매일 09:40 5통 자동", d:"12/21 1일차 5통 발송(리안헤어·루돌프랑·주닥 도달 3 · 60계치킨·오라홈케어 반송 2) · <b>12/22 2일차: 가드니아·크린몰·작심 스터디카페·에이오유·잇츠스킨</b> · scheduled-actions/📧-b2b-협찬-3차-35통-매일-5통-발송"},
-      {src:"VIVID", bd:"만료 지남", t:"보유 110크레딧 · 「패트와 매트」 심사 통과", d:"<b>12/13 만료</b> · 12/09 08:58 심사 통과 메일 · 콘테스트 발표 <b>12/23</b>"},
-      {src:"오넨", bd:"발송 중", done:1, t:"레이어 세럼·필링 크림 2종 제품 협찬", d:"12/03 1안 수락 · <b>12/07 우체국택배 6892017498300 발송</b> · 도착 후 초안 공유 → 발행 후 2주 조회·유입 기록"},
-      {src:"직접 협찬", bd:"14곳", t:"브랜드 직접 협찬 메일", d:"14곳 발송 완료"},
-      {src:"바이애드", bd:"완료", done:1, t:"코코넛워터 협찬", d:"산책·러닝 연출 승인 · <b>12/01 완료</b>"}
-    ]},
-    channel: {title:"블로그·정산", color:"#B98A45", items:[
-      {src:"본블로그", bd:"553편", t:"단단콩의 취향기록", d:"공개 <b>553편</b> · 이웃 <b>3,682명</b> · 12월 <b>39편</b> 발행 · 최근 12/18 「폴햄 시즌오프 연말 선물 추천 26FW」 · 12/17 클루어 글렌시카 · 12/16 니트 세탁법"},
-      {src:"본블로그", bd:"발행 완료", done:1, t:"세이브택스 환급 후기", d:"12/01 18:05 발행 · 사진 9장"},
-      {src:"부블로그", bd:"37편", t:"단단한 일상 꿀머니", d:"공개 <b>37편</b>(12월 17 · 11월 20) · 이웃 <b>283명</b> · 오늘 방문 2,156명 · 전체 33,758명 · 최근 12/19 「겨울철 패딩 세탁법」 · 12/18 「겨울 이불 세탁법」 · 12/17 「텀블러 세척법」"},
-      {src:"달빛 파우치", bd:"10편", t:"dandan_beauty · 뷰티 기록", d:"공개 <b>10편</b> 전부 12월 · 이웃 <b>32명</b> · 최근 12/18 「화장품 유통기한 총정리」"},
-      {src:"티스토리", bd:"35편", t:"단단콩의 머니노트", d:"dandankong.tistory.com · 전체 <b>35편</b> · 12/18 <b>2편</b> 발행 · 12/12~15 10편 발행"}, 
-      {src:"브런치", bd:"가입 완료", done:1, t:"brunch.co.kr — 카카오 브런치", d:"<b>12/22 00:43 가입 환영 메일 확인</b> · 작가 신청은 추후"},
-      {src:"유튜브", bd:"구독 121", t:"9채널 합계 · 공개 영상 267편 · 총 조회 104,267회", d:"<b>12/21 16:00 실사</b> · 9번째 채널 「자취·살림 10초 꿀팁」 포함 · 구독 121명(+3) · 공개 267편(+11) · 총 조회 104,267회(+5,512) · <b>누적 10만 회 돌파</b> · 새 영상 15편 정리 · 미답변 댓글 0건"},
-      {src:"애드포스트", bd:"입금 완료", done:1, t:"환급 17,300원", d:"네이버 블로그 광고 수익 · <b>12/12 입금 확인</b> · 12월 100만 원 목표"},
-      {src:"엠도씨", bd:"입금 완료", done:1, t:"원고료 19,340원", d:"12/01 입금 · 20,000원에서 3.3% 공제"},
-      {src:"레뷰", bd:"입금 완료", done:1, t:"19,340원 (20,000P)", d:"<b>12/05 입금</b> · 신청 20,000원(20,000P)에서 3.3% 660원 공제 · 레뷰 포인트 <b>0P</b>"},
-      {src:"레뷰 2차", bd:"입금 완료", done:1, t:"신청 16,000원 · 실수령 14,980원", d:"<b>12/15 입금 완료</b> · 12/3 신청 6,000원 취소 후 12/4 10,000P를 더해 16,000원 재신청 · 통장 확인 실수령 14,980원(수수료 500원+3.3% 공제)"},
-      {src:"포포몬", bd:"입금 완료", done:1, t:"19,340원", d:"<b>12/09 입금 확인</b> · 마이인 캠페인 정산 · 20,000P에서 3.3% 공제"},
-      {src:"여수 유월드", bd:"입금 완료", done:1, t:"원고료 9,670원 · 블로그 기자단 (재택형)", d:"<b>12/09 입금 완료</b> · (주)유심천레저산업 · 12/07 10:00 발행"},
-      {src:"리뷰플레이스", bd:"입금 완료", done:1, t:"19,340원 (20,000P)", d:"<b>12/09 정산 · 12/16 처리</b> · 계좌 오입력으로 9,670원 → 2만 원 재신청 · 3.3% 공제 후 19,340원"},
-      {src:"리뷰플레이스 2차", bd:"12/23 예정", t:"10,000P 출금 → 9,670원", d:"12/16 20:21 출금 신청 · 3.3% 330원 공제 · <b>12/23(수) 입금 예정</b> · 보유 0P"},
-      {src:"레뷰 3차", bd:"12/28 예정", t:"10,000P 출금 → 9,670원", d:"3.3% 330원 공제 후 <b>9,670원</b> · <b>12/28(월) 입금 예정</b> · 12/18 출금 신청 10,000P · 25일 성탄절 공휴일 → 다음 영업일 순차 지급"},
-      {src:"폴햄 26FW", bd:"12/25~29 예정", t:"리뷰플레이스 기자단 10,000P → 9,670원", d:"<b>12/18 리뷰 등록 완료</b> · 3.3% 330원 공제 후 <b>9,670원</b> · <b>12/25~29 입금 예정</b>"},
-      {src:"예스폼 스마트스토어", bd:"12/23~27 예정", t:"리뷰플레이스 기자단 10,000P → 9,670원", d:"<b>12/19 리뷰 등록 완료</b> · 3.3% 330원 공제 후 <b>9,670원</b> · <b>12/23~27 입금 예정</b>"},
-      {src:"아싸뷰", bd:"입금 완료", done:1, t:"4,351원", d:"<b>12/11 포인트 환급</b>(4,500P) · 3.3% 공제 · <b>12/16 입금 완료 확인</b>"},
-      {src:"서울오빠", bd:"입금 완료", done:1, t:"10,400P 환급 → 실수령 10,040원", d:"<b>12/21 입금 완료</b> · 입금자명 (주)유니파이 · 3.3% 공제 반영 · 예정 10,057원보다 17원 적게 들어와 실수령 10,040원으로 정정"},
-      {src:"레뷰 사운독", bd:"2027-01-05", t:"원고료 9,670원", d:"10,000원에서 3.3% 330원 공제 후 <b>9,670원</b> · <b>1/5 입금 예정</b> · <b>12/22 출금신청 완료(대기)</b> · 1월 별도(12월 합계 제외)"},
-      {src:"세이브택스", bd:"2027-01-15", t:"원고료 9,670원", d:"10,000원에서 3.3% 330원 공제 후 <b>9,670원</b> · <b>2027년 1월 입금 예정</b> · 12월 합계 제외"},
-      {src:"미스터아빠", bd:"입금 완료", done:1, t:"포스팅 원고료 19,340원", d:"<b>12/20 입금 완료</b> · 20,000원에서 3.3% 660원 공제 · 12/19 19:00 본블로그 발행 · 오픈채팅 체험단"},
-      {src:"12월 합계", bd:"191,721원", done:1, t:"입금 완료 153,041원 · 예정 38,680원", d:"실수령 기준 · 지출 6,000원 · 순수익 <b>185,721원</b> · 서울오빠 10,040원 12/21 입금 완료 반영(입금자명 (주)유니파이 · 예정 10,057원 대비 -17원) · 미스터아빠 19,340원 12/20 입금 완료 반영 · 여수 유월드 12/09 9,670원 입금 완료 반영 · 아싸뷰 4,351원 입금 완료(12/16 확인) · 폴햄 26FW 기자단 12/25~29 9,670원 예정 반영 · 예스폼 스마트스토어 기자단 12/23~27 9,670원 예정 반영 · 예정은 리뷰플레이스 2차 12/23 9,670원 · 예스폼 스마트스토어 기자단 12/23~27 9,670원 · 레뷰 3차 12/28 9,670원 · 폴햄 26FW 12/25~29 9,670원 · 세이브택스 9,670원은 2027-01-15 예정으로 제외 · 레뷰 사운독 9,670원은 2027-01-05 예정(1월 별도)으로 제외 · Gumroad·유페이퍼·부크크 판매분은 정산 전이라 미포함"},
-      {src:"파블로", bd:"500P", t:"보유 포인트", d:"현재 잔액"}
-    ]}
-  };
+  var DEPTS = [{"id":"ceo","icon":"👑","name":"CEO실","tone":"rose","role":"대표이사 단단콩 CEO · 경영 총괄","orole":"대표이사 · 경영 총괄","mini":"월 500만 원 목표 · <b>D-9<\/b> · 새 맥북","chart":"월 500만 원 목표 · <b>D-9<\/b> · 새 맥북 목표","ofoot":"월 500만 원 목표 · 결재 요약","tagline":"월 500만 원 목표와 회사 방향을 총괄해요. 오늘도 D-9, 달려갑니다!","kpi":[{"v":"191,721원","l":"12월 합계"},{"v":"3.8%","l":"목표 달성률"},{"v":"D-9","l":"12/31까지"},{"v":"+185,721원","l":"순수익"}],"sections":[{"h":"🎯 12월 500만 원 목표","type":"goal"},{"h":"💻 새 맥북 목표","type":"note","t":"2014년형 맥북 → 새 맥북","d":"월 500만 원 달성으로 새 맥북 교체가 12월 목표 · 오늘 기준 191,721원 모았어요 · 남은 9일, 하루 166,667원씩"},{"h":"☀️ 오늘의 브리핑","type":"list","items":[{"t":"🎬 유튜브 9채널 11만 회 돌파","tag":"16:00","tone":"done","d":"구독 124명 · 공개 283편 · 총 조회 111,345회 (+4,370) · 새 영상 7편 정리 · 미답변 댓글 0건"},{"t":"📝 부블로그 「2027년 1월부터 달라지는 제도 혜택 총정리」 발행 완료","tag":"10:00","tone":"done","d":"단단한 일상 꿀머니 · blog.naver.com/honeydandan/224525448895"},{"t":"🎁 체험단·기자단 신규 22건 접수","tag":"10:30","tone":"new","d":"리뷰플레이스 19 · 포블로그 2 · 포포몬 1 · 와인·생필품·고액 기자단"},{"t":"✅ 레뷰 솔테라이브러리 향수 리뷰 완료","tag":"완료","tone":"done","d":"10:52 본블로그 발행(224526204396) · 레뷰 리뷰 등록 완료 · 캠페인 1449583"},{"t":"💰 12월 수익 합계 191,721원","tag":"정산","d":"입금 완료 10건 153,041원 + 예정 4건 38,680원 · 지출 6,000원 · 순수익 +185,721원"},{"t":"🛒 루네모아 첫 주문 발송중","tag":"스토어","d":"아가일니트비니 브라운 · 롯데택배 263989948143"},{"t":"📖 AI 그림동화 1호 유페이퍼 승인대기","tag":"도서","tone":"new","d":"『달빛 아래 작은 고양이의 겨울 편지』 · 도서번호 1237463 · 6,900원"}]},{"h":"🗳️ 오늘의 결재 요약","type":"approve"},{"h":"📊 회사 한눈에","type":"stats","items":[{"v":"191,721원","l":"12월 수익","tone":"rose"},{"v":"111,345회","l":"유튜브 총 조회","tone":"blue"},{"v":"42건 · 87종","l":"크몽 · 마플샵","tone":"green"},{"v":"11건","l":"진행 체험단","tone":"gold"}]},{"h":"🔗 바로가기","type":"links","items":[{"icon":"🔐","label":"PIN 가계부","sub":"/money/ · PIN 1012","href":"/money/","ext":true},{"icon":"🔮","label":"달빛콩 타로","sub":"/tarot/ · 운세 테스트","href":"/tarot/","ext":true},{"icon":"🎁","label":"지원금 자가진단기","sub":"/benefit/ · 2026 청년·자취생","href":"/benefit/","ext":true}]}]},{"id":"finance","icon":"💸","name":"재무·정산팀","tone":"gold","role":"수입·지출·포인트 총괄","orole":"수입·지출·포인트","mini":"12월 합계 <b>191,721원<\/b> · 포인트 9곳","chart":"12월 합계 <b>191,721원<\/b> · 입금 완료 10건 · 예정 4건","ofoot":"정산 현황 · 포인트 9곳 · 가계부","tagline":"12월 입금 191,721원 · 순수익 +185,721원. 들어오는 돈을 한 푼도 빠짐없이 챙겨요.","kpi":[{"v":"191,721원","l":"12월 합계"},{"v":"153,041원","l":"입금 완료 10건"},{"v":"38,680원","l":"예정 4건"},{"v":"+185,721원","l":"순수익"}],"sections":[{"h":"✅ 12월 입금 완료 · 10건 153,041원","type":"list","items":[{"t":"엠도씨 원고료","tag":"12/01","tone":"done","d":"19,340원 · 20,000원에서 3.3% 공제"},{"t":"레뷰 1차 원고료","tag":"12/07","tone":"done","d":"19,340원 · 20,000P · 3.3% 660원 공제"},{"t":"포포몬 마이인 정산","tag":"12/09","tone":"done","d":"19,340원 · 20,000P에서 3.3% 공제"},{"t":"여수 유월드 블로그 기자단","tag":"12/09","tone":"done","d":"9,670원 · 12/07 10:00 발행"},{"t":"애드포스트","tag":"12/12","tone":"done","d":"17,300원 · 네이버 블로그 광고 수익 입금"},{"t":"레뷰 2차","tag":"12/15","tone":"done","d":"14,980원 · 신청 16,000원 · 수수료 500원 + 3.3% 공제"},{"t":"리뷰플레이스","tag":"12/16","tone":"done","d":"19,340원 · 20,000P 재신청분 처리"},{"t":"아싸뷰","tag":"12/18","tone":"done","d":"4,351원 · 4,500P 환급 · 3.3% 공제"},{"t":"미스터아빠 포스팅 원고료","tag":"12/20","tone":"done","d":"19,340원 · 오픈채팅 체험단 · 3.3% 공제"},{"t":"서울오빠","tag":"12/21","tone":"done","d":"10,040원 · 10,400P 환급 실수령 (예정 10,057원 → -17원)"}]},{"h":"⏳ 입금 예정 · 12월 4건 38,680원","type":"list","items":[{"t":"리뷰플레이스 2차","tag":"12/23 예정","tone":"new","d":"9,670원 · 10,000P 출금 신청분 · 3.3% 공제"},{"t":"예스폼 스마트스토어 기자단","tag":"12/23~27 예정","tone":"new","d":"9,670원 · 12/19 리뷰 등록 완료 · 리뷰플레이스 10,000P"},{"t":"폴햄 26FW 기자단","tag":"12/25~29 예정","tone":"new","d":"9,670원 · 12/18 리뷰 등록 완료 · 리뷰플레이스 10,000P"},{"t":"레뷰 3차","tag":"12/28(월) 예정","tone":"new","d":"9,670원 · 12/18 출금 신청 10,000P · 성탄절 공휴일 → 다음 영업일 순차 지급"}]},{"h":"🗓️ 1월 별도 · 19,340원","type":"list","items":[{"t":"레뷰 사운독 원고료","tag":"1/5 예정","d":"9,670원 · 12/22 출금신청 완료(대기) · 10,000원에서 3.3% 공제"},{"t":"세이브택스 원고료","tag":"1/15 예정","d":"9,670원 · 3.3% 공제 · 12월 합계와 별도"}]},{"h":"🪙 사이트별 보유 포인트","type":"rows","items":[{"k":"링블","v":"12,000P","d":"출금 30,000P↑ · 비밀번호 재설정 대기"},{"k":"리뷰플레이스","v":"10,000P","d":"예스폼분 · 12/23 19:00 출금 신청 재확인"},{"k":"강남맛집","v":"7,000P","d":"출금 10,000P↑"},{"k":"디너의여왕","v":"5,000P","d":"출금 10,000P↑"},{"k":"파블로","v":"500P","d":"출금 기준 확인"},{"k":"헤이폴","v":"35P","d":"출금 1,000P↑ · 12/22 출석 15일차"},{"k":"두잇서베이","v":"14P","d":"출금 10,000P↑ · 12/22 출첵 완료"},{"k":"레뷰","v":"0P","d":"대기 20,000P 별도"},{"k":"포포몬","v":"0P","d":"때미고 20,000P 확정 대기"}]},{"h":"💡 정산 메모","type":"list","items":[{"t":"지출 6,000원","tag":"지출","tone":"loss","d":"체험단 제품 주문 6,000원 → 12월 순수익 +185,721원"},{"t":"서울오빠 잔액 미확인","tag":"확인 필요","d":"12/21 10,040원 입금 후 잔액은 네이버 보안퀴즈로 미확인"},{"t":"귀속 기준","tag":"규칙","d":"입금 완료 + 예정 4건 합계 191,721원 · Gumroad·유페이퍼 판매분은 정산 전이라 미포함"}]},{"h":"📱 앱테크 · 설문 (매일 10:00 자동)","type":"list","items":[{"t":"🍯 헤이폴","tag":"35P","d":"heypoll.co.kr · 출석체크 매일 1P · 전환 1,000P부터"},{"t":"📊 두잇서베이","tag":"14P","d":"dooit.co.kr · 출석·유료설문 · 출금 10,000원부터"},{"t":"📋 엠브레인","tag":"설문","d":"패널 설문 참여"}]},{"h":"🔗 바로가기","type":"links","items":[{"icon":"🔐","label":"PIN 가계부","sub":"/money/ · PIN 1012 · 입금·지출 직접 기록","href":"/money/","ext":true},{"icon":"🍯","label":"헤이폴","sub":"heypoll.co.kr","href":"https://www.heypoll.co.kr/","ext":true},{"icon":"📊","label":"두잇서베이","sub":"dooit.co.kr","href":"https://www.dooit.co.kr/","ext":true}]}]},{"id":"marketing","icon":"🎁","name":"체험단·마케팅팀","tone":"pink","role":"체험단·기자단 · 협찬 영업","orole":"체험단·기자단·협찬","mini":"진행 <b>11건<\/b> · 오늘 22건 접수","chart":"진행 <b>11건<\/b> · 오늘 22건 접수 · B2B 3차 10/35","ofoot":"체험단 · 협찬 3차 · 12/25 숙박","tagline":"진행 11건 · 오늘 22건 접수 · B2B 3차 누적 10/35. 페널티 0건으로 달려요!","kpi":[{"v":"11건","l":"진행 중"},{"v":"30건","l":"12월 완료"},{"v":"22건","l":"오늘 신규 접수"},{"v":"10/35","l":"B2B 3차 발송"}],"sections":[{"h":"🚀 진행 중 체험단·기자단","type":"list","items":[{"t":"리뷰플레이스 · 알파 레드펌프 (운동 전 루틴)","tag":"12/23 마감","tone":"new","d":"12/08 선정 · 배송형 · 리뷰 마감"},{"t":"데일리뷰 · 효자동솥뚜껑 부천중동점","tag":"12/25 마감","d":"방문형 맛집 후기 · 본블로그 후기"},{"t":"릴렉스파 · 목어깨 마사지기 J230","tag":"12/25 마감","d":"릴스·쇼츠 세로 영상 · 수수료 10% · 게시물 링크 회신"},{"t":"버커 · 서리태콩 두유 3박스","tag":"12/27 마감","d":"발행 기간 12/18~27 · 본블로그"},{"t":"리뷰플레이스 · 아개운 칫솔&치약","tag":"12/29 마감","d":"배송형 · 12/27 → 12/29로 연장"},{"t":"인스타 · 오희숙전통부각 다시마크런치","tag":"12/31 마감","d":"사진 3장+ 또는 영상 1건 · @ohs_bougak 태그 · 완료 URL 회신"},{"t":"브랜드커넥트 · 사주관상","tag":"12/31 마감","d":"리뷰 마감 12/31"},{"t":"오넨 · 레이어 세럼·필링 크림 2종","tag":"발송 중","d":"12/07 우체국택배 발송 · 2주 사용 기록 알림 · 발행 후 2주 기록 전달"},{"t":"클루어 · 글렌시카 시리즈","tag":"회신 대기","d":"12/17 14:19 본블로그 발행(224520239403) · 담당자 링크 회신 요청"},{"t":"리얼리뷰 · 동성제약 비오틴정","tag":"승인 대기","d":"원고료 20,000원 · 초안 제출 완료 · 일반의약품 광고 승인 대기"},{"t":"진우린 · 한끼지기 12월 후기","tag":"후기 확인","d":"나주곰탕 3팩 + 소불고기 1+1 · 12/20 10:00 후기 알림"}]},{"h":"✅ 오늘 완료 · 신규 접수 (12/22)","type":"list","items":[{"t":"레뷰 · [솔테라이브러리] 폴인엔젤 오 드 퍼퓸","tag":"완료","tone":"done","d":"10:52 본블로그 발행(224526204396) · 레뷰 리뷰 등록 완료 · 캠페인 1449583"},{"t":"리뷰플레이스 19건 · 포블로그 2건 · 포포몬 1건","tag":"22건 접수","tone":"new","d":"10:30 자동 신청 · 마이페이지 287 → 306건"},{"t":"🍷 노 프로블레모 틴토 와인","tag":"주류","d":"리뷰플레이스 · 모집 20 · 발표 12/31"},{"t":"🧴 프라비앙 주방세제 4L+4L · 라마지아 시린이치약","tag":"생필품","d":"리뷰플레이스 · 발표 12/29"},{"t":"🎮 로스트 월드 XR(10,000P) · 엑스크롤 앱 릴스(30,000P)","tag":"고액·기자단","d":"리뷰플레이스 · 어도비 CC 1년권 · 히비골드 파우더(15만 원 상당)"}]},{"h":"📧 B2B·직접 협찬 3차 35통","type":"list","items":[{"t":"누적 10/35 발송 · 남은 25통","tag":"3차","tone":"new","d":"매일 09:40 5통 자동 · 내일 09:40 3일차 발송"},{"t":"1일차 (12/21)","tag":"5통","d":"도달 3 · 반송 2 (60계치킨 · 오라홈케어)"},{"t":"2일차 (12/22)","tag":"5통","d":"가드니아 · 크린몰 · 작심 스터디카페 · 에이오유 · 잇츠스킨"},{"t":"3일차 (12/23 09:40)","tag":"예정","d":"다음 5통 자동 발송 · 남은 25통"},{"t":"2차 35통 · 1차 10곳","tag":"기록","d":"2차 도달 33 · 반송 2 · 회신 0건 · 1차 9/10 발송"}]},{"h":"🏨 12/25 숙박 협찬","type":"list","items":[{"t":"진주 라온스테이 인 페를라","tag":"가능 · 보류","tone":"new","d":"주니어 스위트(욕조) · 추가금 0원 · 리뷰 2027-01-01까지 · 예약 확정 전 보류"},{"t":"포항 테스226 · 목포 호텔 더 시티","tag":"회신 대기","d":"12/25 숙박 회신 기다리는 중"},{"t":"새 후보 5곳","tag":"검토","d":"12/25 성탄절 숙박 가능 후보 5곳 검토"},{"t":"부산 래디언트 남포 · 해운대 리베로","tag":"마감","tone":"loss","d":"12/25 마감 회신"}]},{"h":"💼 크리에이터 명함 · 최근 완료","type":"list","items":[{"t":"🪪 단단콩 크리에이터 명함","tag":"제작 완료","tone":"done","d":"실명·연락처 없는 협찬·영업용 명함 이미지 3종 (앞·뒤·세로)"},{"t":"링블 · 쿠프 밤부힙허거 생리팬티","tag":"12/21 완료","tone":"done","d":"22:00 본블로그 발행·링블 리뷰 등록 완료 (224525265527)"},{"t":"강남맛집 · 제이앤랩 마리아주 향수 30ml","tag":"12/21 완료","tone":"done","d":"19:30 본블로그 발행(224525224419) · 리뷰 등록 완료"},{"t":"리뷰플레이스 · 플리에 힐링 세안 루틴","tag":"12/21 완료","tone":"done","d":"차콜 멜팅 클렌징밤 · 15:50 발행·리뷰 등록 완료"},{"t":"리뷰플레이스 · 예스폼 스마트스토어 소개","tag":"12/19 완료","tone":"done","d":"10,000P + 자금관리 엑셀 · 9,670원 12/23~27 입금 예정"},{"t":"리뷰플레이스 · 폴햄 26FW","tag":"12/18 완료","tone":"done","d":"10,000P · 9,670원 12/25~29 입금 예정"}]},{"h":"🔗 바로가기","type":"links","items":[{"icon":"📝","label":"리뷰플레이스","sub":"reviewplace.co.kr · 신청 캠페인 306건","href":"https://www.reviewplace.co.kr/","ext":true},{"icon":"🎬","label":"레뷰","sub":"revu.net · 캠페인 1449583 외","href":"https://www.revu.net/","ext":true},{"icon":"🔗","label":"인포크 링크","sub":"link.inpock.co.kr/dandankong · 인스타 프로필","href":"https://link.inpock.co.kr/dandankong","ext":true}]}]},{"id":"content","icon":"🎬","name":"콘텐츠·미디어팀","tone":"blue","role":"유튜브 9채널 · 블로그 3개 · SNS","orole":"유튜브·블로그·SNS","mini":"유튜브 <b>111,345회<\/b> · 블로그 3개","chart":"유튜브 <b>111,345회<\/b> · 구독 124명 · 블로그 3개 · SNS","ofoot":"유튜브 9채널 · 블로그 · SNS","tagline":"유튜브 총 조회 111,345회 돌파! 블로그·인스타·스레드까지 매일 굴러갑니다.","kpi":[{"v":"111,345회","l":"유튜브 총 조회"},{"v":"124명","l":"구독자"},{"v":"283편","l":"공개 영상"},{"v":"9채널","l":"운영 중"}],"sections":[{"h":"▶️ 유튜브 9채널 · 12/22 16:00 실측","type":"yt","rows":[["밤담 ASMR | 잠드는 소리",18,18,"7,298"],["보리랑치즈",34,40,"19,881"],["10초 꿀템 검증소",1,35,"6,877"],["자취생 3분 레시피",22,36,"24,129"],["단단한 지원금 15초",7,35,"11,428"],["똥머리 사연소",15,49,"17,041"],["오늘의 숙소 특가",9,30,"6,786"],["달빛콩 타로",18,28,"14,244"],["자취·살림 10초 꿀팁",0,12,"3,661"]],"total":[124,283,"111,345"],"note":"11:15 대비 <b>+4,370회<\/b> · 11만 회 돌파 🎉 · 상승 Top 3 밤담 +1,342 · 자취생 +1,072 · 사연소 +924 · 새 영상 7편 정리 · 미답변 댓글 0건 · 12/21 기준 104,267회 → 111,345회"},{"h":"📝 네이버 블로그 3개","type":"list","items":[{"t":"단단콩의 취향기록 (본블로그)","tag":"553편","tone":"done","d":"blog.naver.com/lovely_951012 · 이웃 3,682명 · 12월 39편 발행"},{"t":"단단한 일상 꿀머니 (부블로그)","tag":"오늘 발행","tone":"done","d":"blog.naver.com/honeydandan · 공개 37편 · 이웃 283명 · 10:00 「2027년 1월부터 달라지는 제도 혜택 총정리」 발행 완료"},{"t":"달빛 파우치","tag":"10편","d":"dandan_beauty · 뷰티 기록 · 이웃 32명 · 최근 「화장품 유통기한 총정리」"},{"t":"💰 애드포스트","tag":"12/12 입금","tone":"done","d":"17,300원 입금 완료 · 네이버 블로그 광고 수익"}]},{"h":"✍️ 글 채널","type":"list","items":[{"t":"티스토리 · 단단콩의 머니노트","tag":"35편","d":"dandankong.tistory.com · 12/18 2편 발행"},{"t":"브런치","tag":"신규 가입","tone":"new","d":"12/22 00:43 가입 환영 메일 확인 · 작가 신청은 추후"}]},{"h":"📸 인스타그램 5계정","type":"list","items":[{"t":"본계정 · @milk.n.moon","tag":"본","d":"피드 색감 보정 · 일상"},{"t":"협찬 · @lovely_951012","tag":"협찬","d":"제품 협찬 · 릴스 업로드"},{"t":"부계정 · @couple.zipkok","tag":"부","d":"커플 일상"},{"t":"부계정 · @cheese_n_bori","tag":"부","d":"치즈보리"},{"t":"루네모아 패션 · @lunemoa.look","tag":"패션","d":"루네모아 코디"}]},{"h":"🧵 스레드 · 링크","type":"list","items":[{"t":"스레드","tag":"운영","d":"매일 한 줄 소통"},{"t":"인포크 링크","tag":"link.inpock.co.kr/dandankong","d":"인스타 프로필 링크 · 타이틀 「단단콩의 취향기록」"},{"t":"릴스타","tag":"활동 중","d":"지역 경기 · 전업 크리에이터"}]},{"h":"🔗 바로가기","type":"links","items":[{"icon":"📝","label":"본블로그 · 단단콩의 취향기록","sub":"blog.naver.com/lovely_951012","href":"https://blog.naver.com/lovely_951012","ext":true},{"icon":"💰","label":"부블로그 · 단단한 일상 꿀머니","sub":"blog.naver.com/honeydandan","href":"https://blog.naver.com/honeydandan","ext":true},{"icon":"✍️","label":"티스토리 · 단단콩의 머니노트","sub":"dandankong.tistory.com","href":"https://dandankong.tistory.com/","ext":true},{"icon":"🔗","label":"인포크 링크","sub":"link.inpock.co.kr/dandankong","href":"https://link.inpock.co.kr/dandankong","ext":true}]}]},{"id":"commerce","icon":"🛒","name":"커머스·상품팀","tone":"green","role":"루네모아 · 마플샵 · 크몽","orole":"스토어·마플샵·크몽","mini":"마플샵 <b>87종<\/b> · 크몽 42건","chart":"마플샵 <b>87종<\/b> · 크몽 42건 · 루네모아 첫 주문","ofoot":"스마트스토어 · 마플샵 · 크몽","tagline":"루네모아 첫 주문 발송중 · 마플샵 87종 · 크몽 42건. 무재고 위탁으로 굴러갑니다.","kpi":[{"v":"87종","l":"마플샵 공개"},{"v":"42건","l":"크몽 판매중"},{"v":"1건","l":"루네모아 첫 주문"},{"v":"11종","l":"마플샵 신규 초안"}],"sections":[{"h":"🛍️ 루네모아 스마트스토어","type":"list","items":[{"t":"첫 주문 · [보리별] 여성 니트 비니 (아가일니트비니 브라운)","tag":"발송중","tone":"new","d":"판매가 13,900원 무료배송 · 롯데택배 263989948143 · 도매꾹 발주 OR77860666"},{"t":"도매꾹 발주 원가","tag":"9,200원","d":"상품 6,200원 + 배송비 3,000원 · 가상계좌 6,200원 + 포인트 3,000P"},{"t":"스마트스토어 정산 준비","tag":"확인","d":"고객확인제도 이행해야 정산금 지급 · 네이버쇼핑 검수 결과 대기"},{"t":"도매꾹 위탁 문의 답변","tag":"확인 대기","d":"12/21 16건 + 12/22 오후 15건 · 보리별 집게핀은 재문의 발송"},{"t":"도매꾹 포인트 3,000P","tag":"12/24 소멸","d":"12/24 23:59까지 · 배송비·상품비 결제에 사용"},{"t":"소량 사입 검토","tag":"후보","d":"니트 바라클라바 2,700원(예상 마진 69%) · 퍼 키링 · 핑거홀 니트 장갑 · 다람쥐 오너먼트"}]},{"h":"🎨 마플샵 LUNEMOA","type":"list","items":[{"t":"공개 87종 판매중","tag":"87종","tone":"done","d":"marpple.shop/kr/lunemoa · 12/22 실사 확인 · 눈꼬치 겨울 4종 포함"},{"t":"신규 11종 등록 초안","tag":"보류","d":"미니멀 골드 초승달 4종 · 보태니컬 화이트 문 3종 · 달 위상 엠블럼 4종 · 투명 PNG 3종(3000px·300DPI) 준비 완료"},{"t":"폰케이스 옵션","tag":"확인","d":"기본 하드케이스는 화이트뿐 → 블랙 젤리케이스(20,000원) 대체 또는 네이비 풀커버 배경판 필요"}]},{"h":"💼 크몽","type":"list","items":[{"t":"판매중 42건","tag":"42건","tone":"done","d":"12/21 3건 추가 승인 · 반려동물 AI 일러스트 · 하이라이트 커버 · 모바일 청첩장"},{"t":"신규 외주 5종 등록 준비","tag":"보안 퀴즈 대기","tone":"new","d":"썸네일·상세·FAQ 준비 완료(downloads/kmong-new-5/) · 네이버 보안 퀴즈 1회 필요"},{"t":"#886535 2027 만년형 가계부 플래너 7종","tag":"5,000원","d":"판매중 · 주문 0건"},{"t":"#906704 브랜드 로고·명함 패키지","tag":"승인 대기","d":"AI 디자인 카테고리 수정 재제출 · 승인되면 판매 43건"},{"t":"전문가 프로필","tag":"80%","d":"경력·소개·FAQ 3개"}]},{"h":"🧺 커머스 3채널 · 크리에이터","type":"list","items":[{"t":"쿠팡파트너스 · 쇼핑커넥트 · 크리에이터샵","tag":"3채널","d":"크리에이터샵 cshop.naver.com/dandankong · 상품 113개"},{"t":"오늘의집 · 지그재그 · 에이블리","tag":"크리에이터","d":"집·살림 / 패션 코디 콘텐츠 운영 중"}]},{"h":"🔗 바로가기","type":"links","items":[{"icon":"🛍️","label":"루네모아 스마트스토어","sub":"smartstore.naver.com/lunemoa-official","href":"https://smartstore.naver.com/lunemoa-official","ext":true},{"icon":"🌙","label":"마플샵 LUNEMOA","sub":"marpple.shop/kr/lunemoa · 87종","href":"https://marpple.shop/kr/lunemoa","ext":true},{"icon":"🧺","label":"네이버 크리에이터샵","sub":"cshop.naver.com/dandankong","href":"https://cshop.naver.com/dandankong","ext":true}]}]},{"id":"digital","icon":"📚","name":"디지털·IP팀","tone":"violet","role":"전자책 · 포스타입 · 스톡","orole":"전자책·포스타입·스톡","mini":"전자책 <b>4종<\/b> · 포스타입 14건","chart":"전자책 <b>4종<\/b> · 포스타입 14건 · 스티커 24종","ofoot":"전자책 · 포스타입 · 스톡","tagline":"전자책 4종·포스타입 14건·스티커 24종. 한 번 만들어 여러 번 파는 상품을 키워요.","kpi":[{"v":"4종","l":"전자책·그림동화"},{"v":"14건","l":"포스타입 유료"},{"v":"24종","l":"OGQ 스티커"},{"v":"8장","l":"어도비 스톡"}],"sections":[{"h":"📖 전자책 · AI 그림동화","type":"list","items":[{"t":"부크크 1호 · 체험단·기자단 & 블로그 수익화 실전 노트","tag":"입점 완료","tone":"done","d":"6,900원 · ISBN 9791112409096 · 외부서점 5곳(스콘·북큐브·밀리의 서재·알라딘·예스24) 유통신청 중"},{"t":"부크크 2호 · 자취생·1인 가구 생활비 절약 & 정부 지원금 체크리스트","tag":"심사중","d":"6,900원 · 도서번호 732192 · 12/18 도서제출"},{"t":"유페이퍼 1호 · 2호","tag":"검수 대기","d":"각 6,900원 · 두 권 모두 검수 대기 중"},{"t":"AI 그림동화 1호 · 『달빛 아래 작은 고양이의 겨울 편지』","tag":"승인대기","tone":"new","d":"6,900원 · 도서번호 1237463 · 28쪽 · 출간일 2026-12-30 · 유페이퍼 승인대기"}]},{"h":"🎨 포스타입 · 디지털 문방구","type":"list","items":[{"t":"포스타입 유료 상품 14건","tag":"14건","d":"postype.com/@dandankong · 7,900 ~ 19,900P · 조회 34"},{"t":"2027 감성 달력 배경화면 팩 (1~6월 12장)","tag":"발행 완료","tone":"done","d":"8,000P · 12/21 발행 · 모바일 6장 + 태블릿 6장 · post/23745285"},{"t":"BGM & 효과음 팩 Vol.1 (10트랙)","tag":"발행 완료","tone":"done","d":"8,000P · 12/22 05:41 발행 · BGM 5곡 + 효과음 5종 · post/23952127"}]},{"h":"🛍️ 글로벌 · 기타 디지털 상품","type":"list","items":[{"t":"Gumroad · 2027 파스텔 캣 플래너","tag":"$7","d":"판매 개시 · 원화 정산 연결 · seulavibe0.gumroad.com/l/2027-pastel-cat-planner"},{"t":"그로블","tag":"게시 완료","d":"가계부·카피 120선·다이어리·3종 번들 · 개인 판매자 인증 후 정산"},{"t":"미리캔버스 디자인허브","tag":"20/20","d":"AI 이미지·템플릿 판매 · 심사 20/20"}]},{"h":"🧸 콘텐츠 IP · 스톡","type":"list","items":[{"t":"OGQ 스티커 「똥머리 모찌의 하루!」","tag":"24종 승인","tone":"done","d":"카카오톡 이모티콘 · 스티커 24종 승인"},{"t":"어도비 스톡","tag":"8장","d":"AI 이미지 8장 업로드 완료 · Payoneer 심사 대기"}]},{"h":"🔗 바로가기","type":"links","items":[{"icon":"📖","label":"유페이퍼 · 그림동화 1호","sub":"도서번호 1237463 · 승인대기","href":"https://dandankong.upaper.kr/content/1237463","ext":true},{"icon":"📚","label":"부크크 1호","sub":"bookk.co.kr · 6,900원","href":"https://bookk.co.kr/bookStore/6b20b936c63ea4d9d4c89839","ext":true},{"icon":"🎨","label":"포스타입 @dandankong","sub":"postype.com/@dandankong · 디지털 문방구","href":"https://postype.com/@dandankong","ext":true},{"icon":"💵","label":"Gumroad 플래너","sub":"seulavibe0.gumroad.com/l/2027-pastel-cat-planner","href":"https://seulavibe0.gumroad.com/l/2027-pastel-cat-planner","ext":true}]}]},{"id":"strategy","icon":"🏆","name":"전략·공모전팀","tone":"coral","role":"공모전 · 수익형 웹 · 미니앱","orole":"공모전·수익형 웹·미니앱","mini":"공모전 <b>18건<\/b> · 중기부 12/24","chart":"공모전 <b>18건<\/b> · 중기부 숏폼 12/24 마감 · 미니앱 3종","ofoot":"공모전 · 수익형 웹 · 미니앱","tagline":"공모전 18건 접수 · 수익형 웹 2개 · 미니앱 3종. 상금과 새 수익 루트를 노려요.","kpi":[{"v":"18건","l":"12월 공모전 접수"},{"v":"12/24","l":"중기부 숏폼 마감"},{"v":"3종","l":"미니앱"},{"v":"2개","l":"수익형 웹"}],"sections":[{"h":"📅 공모전 마감·발표 추적","type":"list","items":[{"t":"🎬 중소벤처기업부 숏폼 공모전 (AI 영상)","tag":"12/24 12:00 마감","tone":"new","d":"작품 「비 오는 날, 가게 바닥은 누가 닦나」 · 엄브레러 서명 동의서 확보(12/21)"},{"t":"VIVID 콘테스트","tag":"12/23 발표","d":"「패트와 매트」 심사 통과"},{"t":"건전한 낚시문화 수필","tag":"12/23~24 발표","d":"사무국 메일 · 대상 500만 원 · 수상자 개별 연락"},{"t":"이오북스 로고 공모","tag":"12/24 발표","d":"시안 A 「페이지가 새싹이 되다」 · 최우수 50만 원"},{"t":"제60회 단종문화제 슬로건","tag":"12/24 발표","d":"「육십 년, 다시 피는 봄」 · 대상 100만 원"},{"t":"충남 자치경찰위 교통안전 포스터·숏츠","tag":"접수 완료","d":"접수번호 22897"},{"t":"AI 불씨 공모전","tag":"12/26","d":"접수 완료"},{"t":"국토부 공모전","tag":"12/28","d":"접수번호 AI26-I-1265"},{"t":"제주어 AI 음악 경진대회","tag":"12/31 발표","d":"12/21 심사 시작 · 12/27 최종 5곡 단톡방 투표 · 총상금 600만 원"},{"t":"제주중앙여중 교명 공모","tag":"2027-01-11 이후","d":"「제주한빛중학교」 · 최우수 50만 원"},{"t":"화이트샌즈 12주년 숏폼","tag":"미발표","d":"12/21 예정이었지만 사이트·메일 공지 없음 · 대상 50만 원"}]},{"h":"🌐 수익형 웹사이트","type":"list","items":[{"t":"🔮 달빛콩 타로","tag":"운영 중","tone":"done","d":"/tarot/ · 3단계 질문 · 카드 3장 · 9종 해석 · 유튜브 프로필 링크"},{"t":"🎁 2026 청년·자취생 지원금 자가진단기","tag":"운영 중","tone":"done","d":"/benefit/ · 지원금 12종 자격·예상 금액 · 5문항 30초"},{"t":"다음 모델","tag":"검토","d":"수익형 웹 다음 모델 탐색"}]},{"h":"📱 미니앱 3종","type":"list","items":[{"t":"🏢 단단콩 스튜디오","tag":"6개 방","d":"대표실·블로그팀·유튜브팀·체험단팀·스토어팀·정산팀 · 매일 21:30 자동 점검"},{"t":"🔮 달빛콩 타로 · 운세 테스트","tag":"분리","d":"외부 공유용 · 오프라인 동작"},{"t":"💊 콩이의 컨디션·약 케어 노트","tag":"분리","d":"개인 건강 기록 · 컨디션·물·약 복용 체크"}]},{"h":"🚀 신규 AI 사업 트랙","type":"note","t":"AI로 사업 확장","d":"AI 콘텐츠·디지털 상품으로 수익 다각화 · 가입비·선충전·수수료를 먼저 확인한 루트만 진행"},{"h":"🔗 바로가기","type":"links","items":[{"icon":"🔮","label":"달빛콩 타로","sub":"/tarot/ · 운세 테스트","href":"/tarot/","ext":true},{"icon":"🎁","label":"지원금 자가진단기","sub":"/benefit/ · 청년·자취생 지원금 12종","href":"/benefit/","ext":true}]}]}];
+  var APPROVE = [{"k":"ap-raon","ic":"🏨","t":"진주 라온스테이 12/25 숙박 확정 여부","dept":"체험단·마케팅팀","d":"주니어 스위트(욕조)·추가금 0원 가능 회신 · 리뷰 2027-01-01까지 · 예약 확정 전 보류 · 포항·목포 회신 대기"},{"k":"ap-adium","ic":"🎨","t":"애디움 상품 페이지 시안 답장","dept":"커머스·상품팀","d":"무료 제작 시안 도착 · 「유튜브 6개 채널 중 선택」 → 9채널로 수정 요청할지 · 괜찮으면 답장 시 업로드 지원"},{"k":"ap-domaegook","ic":"📦","t":"도매꾹 위탁 문의 답변 확인","dept":"커머스·상품팀","d":"12/21 16건 + 12/22 오후 15건 · 위탁 가능한 상품만 추리기 · 보리별 집게핀 재문의"},{"k":"ap-smartstore","ic":"🛒","t":"스마트스토어 송장 처리","dept":"커머스·상품팀","d":"루네모아 첫 주문 니트 비니 · 롯데택배 263989948143 · 발송 처리·송장 입력 확인"},{"k":"ap-kmongquiz","ic":"🧩","t":"크몽 신규 외주 5종 · 네이버 보안 퀴즈","dept":"커머스·상품팀","d":"썸네일·상세·FAQ 준비 완료(downloads/kmong-new-5/) · 원격 화면에서 보안 퀴즈 1회 필요"},{"k":"ap-sayeonso","ic":"🎬","t":"똥머리 사연소 0% 업로드 영상 확인","dept":"콘텐츠·미디어팀","d":"「퇴사하는 동료가 맡긴 상자 하나」 5시간째 0% 업로드 중 · 재업로드/취소 여부"},{"k":"ap-marpple","ic":"🛍️","t":"마플샵 신규 11종 등록 보류","dept":"커머스·상품팀","d":"투명 PNG 3종·등록정보 준비 완료 · [파일만 받기] 선택으로 등록 보류 · 재개 여부"}];
 
-  var wrap = document.getElementById('sheetWrap');
-  var body = document.getElementById('sheetBody');
-  var title = document.getElementById('sheetTitle');
-  var dot = document.getElementById('sheetDot');
+  function byId(id){ return document.getElementById(id); }
 
-  function openSheet(key){
-    var d = DATA[key]; if(!d) return;
-    title.textContent = d.title;
-    dot.style.background = d.color;
-    body.innerHTML = d.items.map(function(it){
-      return '<div class="sitem"><div class="st"><span class="src">'+it.src+'</span><span class="bd'+(it.done?' done':(it.loss?' loss':''))+'">'+it.bd+'</span></div>'
-           + '<p>'+it.t+'</p><small>'+it.d+'</small></div>';
-    }).join('');
-    body.scrollTop = 0;
-    wrap.classList.add('open');
+  /* ── 탭 전환: 로비 · 부서 · 일정 · 결재 ── */
+  var TAB_NAMES = ['lobby', 'dept', 'schedule', 'approve'];
+  var pages = {};
+  TAB_NAMES.forEach(function(n){ pages[n] = byId('page-' + n); });
+  var tabBtns = document.querySelectorAll('.tabbar button');
+  function setTab(name){
+    if(!pages[name]) return;
+    TAB_NAMES.forEach(function(n){ pages[n].classList.toggle('on', n === name); });
+    Array.prototype.forEach.call(tabBtns, function(b){ b.classList.toggle('on', b.getAttribute('data-tab') === name); });
   }
-  document.querySelectorAll('[data-sheet]').forEach(function(b){
-    b.addEventListener('click', function(){ openSheet(b.dataset.sheet); });
-  });
-  wrap.addEventListener('click', function(e){
-    if(e.target.dataset.close) wrap.classList.remove('open');
-  });
-
-  // tabs
-  var views = {schedule: document.getElementById('view-schedule'), check: document.getElementById('view-check'), apptech: document.getElementById('view-apptech')};
-  document.querySelectorAll('.tabbar button').forEach(function(b){
+  Array.prototype.forEach.call(tabBtns, function(b){
     b.addEventListener('click', function(){
-      var k = b.dataset.tab;
-      Object.keys(views).forEach(function(v){ views[v].classList.toggle('open', v === k); });
-      document.querySelectorAll('.tabbar button').forEach(function(x){ x.classList.toggle('on', x === b); });
-    });
-  });
-  document.querySelectorAll('[data-close-view]').forEach(function(b){
-    b.addEventListener('click', function(){
-      Object.keys(views).forEach(function(v){ views[v].classList.remove('open'); });
-      document.querySelectorAll('.tabbar button').forEach(function(x){ x.classList.toggle('on', x.dataset.tab === 'home'); });
+      var n = b.getAttribute('data-tab');
+      setTab(n);
+      if(pages[n]) pages[n].scrollTop = 0;
     });
   });
 
-  // checklist persistence
+  /* ── 결재 대기 목록 렌더 ── */
+  var apList = byId('apList');
+  if(apList){
+    apList.innerHTML = APPROVE.map(function(a){
+      return '<label class="ck ap"><input type="checkbox" data-k="' + a.k + '">'
+        + '<span class="txt"><b>' + a.ic + ' ' + a.t + '<span class="who">' + a.dept + '</span></b>'
+        + '<span>' + a.d + '</span></span></label>';
+    }).join('');
+  }
+  var apPrev = byId('apPrev');
+  if(apPrev){
+    apPrev.innerHTML = APPROVE.slice(0, 4).map(function(a){
+      return '<button type="button" class="ap-row" data-goto="approve">'
+        + '<span class="ai">' + a.ic + '</span>'
+        + '<span class="at"><b>' + a.t + '</b><small>' + a.dept + ' · 결재 대기</small></span>'
+        + '<span class="ar">→</span></button>';
+    }).join('');
+  }
+
+  /* 탭 이동 버튼 */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-goto]'), function(b){
+    b.addEventListener('click', function(){
+      var n = b.getAttribute('data-goto');
+      setTab(n);
+      if(pages[n]) pages[n].scrollTop = 0;
+    });
+  });
+
+  /* ── 체크박스 저장 ── */
+  function paintApCount(){
+    var list = document.querySelectorAll('#apList .ck input');
+    var n = 0;
+    Array.prototype.forEach.call(list, function(c){ if(!c.checked) n++; });
+    var el = byId('apCount');
+    if(el) el.textContent = '대기 ' + n + '건';
+    var badge = byId('tabApBadge');
+    if(badge){
+      badge.textContent = String(n);
+      badge.style.display = n ? 'inline-block' : 'none';
+    }
+  }
   try{
-    document.querySelectorAll('.ck input').forEach(function(c){
-      if(localStorage.getItem('ddk-'+c.dataset.k) === '1') c.checked = true;
+    var boxes = document.querySelectorAll('.ck input');
+    Array.prototype.forEach.call(boxes, function(c){
+      var k = c.getAttribute('data-k');
+      if(localStorage.getItem('ddk-' + k) === '1') c.checked = true;
       c.addEventListener('change', function(){
-        localStorage.setItem('ddk-'+c.dataset.k, c.checked ? '1' : '0');
+        try{ localStorage.setItem('ddk-' + k, c.checked ? '1' : '0'); }catch(e){}
+        paintApCount();
       });
     });
   }catch(e){}
+  paintApCount();
 
-  // 쌀먹 탭 — 오늘 루틴 카운트 · 일자별 적립 메모
+  /* ── 부서 상세 ── */
+  var dv = byId('deptView');
+  var dvBody = byId('deptBody');
+  var dvOpen = false;
+
+  function secHTML(s){
+    var h = '';
+    if(s.type === 'goal'){
+      h += '<div class="dv-goal">'
+        + '<div class="g-row"><span class="g-k">🎯 12월 수익 목표</span><span class="g-dday">D-9</span></div>'
+        + '<div class="g-num">5,000,000<span>원</span></div>'
+        + '<div class="g-bar"><i style="width:3.8%"></i></div>'
+        + '<div class="g-legend"><span>모은 돈 <b>191,721원</b> · 3.8%</span><span>하루 <b>166,667원</b></span></div>'
+        + '<div class="g-foot">지출 6,000원 제외 순수익 <b>+185,721원</b> · 12/31 마감 · 💻 새 맥북 목표</div>'
+        + '</div>';
+    } else if(s.type === 'note'){
+      h += '<div class="dv-note"><b>' + s.t + '</b>' + (s.d ? '<span>' + s.d + '</span>' : '') + '</div>';
+    } else if(s.type === 'stats'){
+      h += '<div class="dv-stats">' + s.items.map(function(it){
+        return '<div' + (it.tone ? ' class="ts-' + it.tone + '"' : '') + '><b>' + it.v + '</b><span>' + it.l + '</span></div>';
+      }).join('') + '</div>';
+    } else if(s.type === 'list'){
+      h += '<div class="dv-list">' + s.items.map(function(it){
+        var tc = it.tone ? ' ' + it.tone : '';
+        return '<div class="dv-item' + (it.tone === 'done' ? ' isdone' : '') + '">'
+          + '<div class="it"><b>' + it.t + '</b>' + (it.tag ? '<span class="tag' + tc + '">' + it.tag + '</span>' : '') + '</div>'
+          + (it.d ? '<p>' + it.d + '</p>' : '') + '</div>';
+      }).join('') + '</div>';
+    } else if(s.type === 'rows'){
+      h += '<div class="dv-rows">' + s.items.map(function(it){
+        return '<div class="dv-row"><div class="rt"><span class="rk">' + it.k + '</span><span class="rv">' + it.v + '</span></div>'
+          + (it.d ? '<small>' + it.d + '</small>' : '') + '</div>';
+      }).join('') + '</div>';
+    } else if(s.type === 'yt'){
+      h += '<div class="yt-card">'
+        + '<div class="yt-row yt-head"><span class="nm">채널</span><span class="n">구독</span><span class="n">영상</span><span class="n">조회</span></div>'
+        + s.rows.map(function(r){
+            return '<div class="yt-row"><span class="nm">' + r[0] + '</span><span class="n">' + r[1] + '</span><span class="n">' + r[2] + '</span><span class="vw">' + r[3] + '</span></div>';
+          }).join('')
+        + '<div class="yt-row yt-total"><span class="nm">합계 · 9채널</span><b>' + s.total[0] + '</b><b>' + s.total[1] + '</b><b>' + s.total[2] + '</b></div>'
+        + '</div>'
+        + (s.note ? '<p class="yt-note">' + s.note + '</p>' : '');
+    } else if(s.type === 'links'){
+      h += '<div class="dv-links">' + s.items.map(function(l){
+        var inner = '<span class="li">' + l.icon + '</span><span class="lt"><b>' + l.label + '</b>' + (l.sub ? '<small>' + l.sub + '</small>' : '') + '</span>';
+        if(l.href){
+          return '<a class="dv-link" href="' + l.href + '"' + (l.ext ? ' target="_blank" rel="noopener"' : '') + '>' + inner + '<span class="ar">→</span></a>';
+        }
+        return '<div class="dv-link">' + inner + '</div>';
+      }).join('') + '</div>';
+    } else if(s.type === 'approve'){
+      h += '<div class="dv-ap">' + APPROVE.slice(0, 5).map(function(a){
+        return '<button type="button" data-apjump="1"><span class="ai">' + a.ic + '</span>'
+          + '<span class="at"><b>' + a.t + '</b><small>' + a.dept + ' · 결재 대기</small></span><span class="ar">→</span></button>';
+      }).join('') + '</div>';
+    }
+    return h;
+  }
+
+  function findDept(id){
+    for(var i = 0; i < DEPTS.length; i++){ if(DEPTS[i].id === id) return DEPTS[i]; }
+    return null;
+  }
+
+  function renderDept(id){
+    var d = findDept(id);
+    if(!d) return;
+    var h = '<div class="dv-hero t-' + d.tone + '">'
+      + '<div class="dv-id"><span class="dv-ic">' + d.icon + '</span><div><h2>' + d.name + '</h2><small>' + d.role + '</small></div></div>'
+      + '<p class="dv-tag">' + d.tagline + '</p>'
+      + '<div class="dv-kpis">' + d.kpi.map(function(k){ return '<div><b>' + k.v + '</b><span>' + k.l + '</span></div>'; }).join('') + '</div>'
+      + '</div>';
+    d.sections.forEach(function(s){ h += '<h4 class="dv-sec">' + s.h + '</h4>' + secHTML(s); });
+    h += '<p class="stamp">단단콩 주식회사 · ' + d.name + ' · 2026.12.22 17:15 기준</p>';
+    dvBody.innerHTML = h;
+    dvBody.scrollTop = 0;
+  }
+
+  function showDept(id){
+    dvOpen = true;
+    setTab('dept');
+    dv.classList.add('open');
+    dv.setAttribute('aria-hidden', 'false');
+    renderDept(id);
+    dvBody.scrollTop = 0;
+    try{ history.pushState({ dept: id }, ''); }catch(e){}
+  }
+  function hideDept(){
+    if(!dvOpen) return;
+    dvOpen = false;
+    dv.classList.remove('open');
+    dv.setAttribute('aria-hidden', 'true');
+    if(history.state && history.state.dept){ try{ history.back(); }catch(e){} }
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-dept]'), function(b){
+    b.addEventListener('click', function(){ showDept(b.getAttribute('data-dept')); });
+  });
+  byId('deptBack').addEventListener('click', hideDept);
+  document.addEventListener('keydown', function(e){
+    if(e.key !== 'Enter' && e.key !== ' ') return;
+    var t = e.target;
+    if(t && t.getAttribute && t.getAttribute('data-dept')){
+      e.preventDefault();
+      showDept(t.getAttribute('data-dept'));
+    }
+  });
+  window.addEventListener('popstate', function(){
+    if(dvOpen){
+      dvOpen = false;
+      dv.classList.remove('open');
+      dv.setAttribute('aria-hidden', 'true');
+    }
+  });
+  dvBody.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('[data-apjump]') : null;
+    if(!b) return;
+    hideDept();
+    setTab('approve');
+    if(pages.approve) pages.approve.scrollTop = 0;
+  });
+
+  /* ── 시계 ── */
   (function(){
-    var inputs = Array.prototype.slice.call(document.querySelectorAll('#view-apptech .ck input'));
-    function paintDone(){
-      var n = inputs.filter(function(c){ return c.checked; }).length;
-      var el = document.getElementById('apDone');
-      if(el) el.innerHTML = n + '<i>/' + inputs.length + '</i>';
-    }
-    inputs.forEach(function(c){ c.addEventListener('change', paintDone); });
-    paintDone();
-
-    var LK = 'ddk-apptech-log';
-    function readLog(){
-      try{ var a = JSON.parse(localStorage.getItem(LK) || '[]'); return Array.isArray(a) ? a : []; }catch(e){ return []; }
-    }
-    function writeLog(a){ try{ localStorage.setItem(LK, JSON.stringify(a)); }catch(e){} }
-    var NAMES = {heypoll:['헤이폴',''], dooit:['두잇서베이','d']};
-    var listEl = document.getElementById('apLogList');
-    var dateEl = document.getElementById('apDate');
-    var pEl = document.getElementById('apP');
-    var memoEl = document.getElementById('apMemo');
-    var siteEl = document.getElementById('apSite');
-    var form = document.getElementById('apLogForm');
-    var pad = function(n){ return (n < 10 ? '0' : '') + n; };
-    var now = new Date();
-    var ymd = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
-    if(dateEl) dateEl.value = ymd;
-
-    function esc(s){
-      return String(s).replace(/[&<>"']/g, function(c){
-        return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
-      });
-    }
-    function paintLog(){
-      if(!listEl) return;
-      var a = readLog();
-      var ym = ymd.slice(0, 7), cnt = 0, sum = 0;
-      a.forEach(function(e){ if(String(e.d || '').slice(0, 7) === ym){ cnt++; sum += Number(e.p) || 0; } });
-      if(!a.length){
-        listEl.innerHTML = '<p style="margin:6px 0 4px;font-size:10px;font-weight:800;color:#A79C8E;text-align:center;">아직 기록이 없어요 · 출석·설문하고 +P를 남겨 보세요</p>';
-      } else {
-        var shown = a.slice().sort(function(x, y){ return (x.d || '') < (y.d || '') ? 1 : -1; });
-        listEl.innerHTML = shown.map(function(e){
-          var nm = NAMES[e.site] || ['기타',''];
-          return '<div class="ap-entry"><span class="d">' + esc(String(e.d || '').slice(5).replace('-','/')) + '</span>'
-            + '<span class="w ' + nm[1] + '">' + nm[0] + '</span>'
-            + '<span class="m">' + esc(e.m || '적립') + '</span>'
-            + '<span class="p">+' + (Number(e.p) || 0) + 'P</span>'
-            + '<button class="x" type="button" data-i="' + a.indexOf(e) + '" aria-label="삭제">✕</button></div>';
-        }).join('');
-      }
-      var c = document.getElementById('apCnt'), s = document.getElementById('apSumNum');
-      if(c) c.textContent = String(cnt);
-      if(s) s.textContent = String(sum);
-    }
-    if(form){
-      form.addEventListener('submit', function(ev){
-        ev.preventDefault();
-        var p = parseInt(pEl && pEl.value, 10);
-        if(isNaN(p) || p < 0) p = 0;
-        var a = readLog();
-        a.push({d: (dateEl && dateEl.value) || ymd, site: (siteEl && siteEl.value) || 'heypoll', p: p, m: (memoEl && memoEl.value.trim()) || ''});
-        writeLog(a);
-        if(pEl) pEl.value = '';
-        if(memoEl) memoEl.value = '';
-        paintLog();
-      });
-    }
-    if(listEl){
-      listEl.addEventListener('click', function(ev){
-        var b = ev.target.closest ? ev.target.closest('[data-i]') : null;
-        if(!b) return;
-        var i = parseInt(b.getAttribute('data-i'), 10);
-        var a = readLog();
-        if(i >= 0 && i < a.length){ a.splice(i, 1); writeLog(a); paintLog(); }
-      });
-    }
-    paintLog();
-  })();
-
-  // 12월 목표 게이지 · D-day
-  (function(){
-    var GOAL = 5000000;            // 12월 목표
-    var CONFIRMED = 191721;        // 실수령 기준 — 엠도씨 19,340 + 레뷰 19,340 + 포포몬 19,340 + 리뷰플레이스 19,340 + 여수 유월드 9,670 + 아싸뷰 4,351 + 애드포스트 17,300 + 레뷰 2차 14,980 + 서울오빠 10,040 + 리뷰플레이스 2차 9,670 + 예스폼 스마트스토어 기자단 9,670 + 레뷰 3차 9,670 + 폴햄 26FW 9,670 + 미스터아빠 19,340 = 12월 합계 191,721원 (입금 완료 153,041 · 예정 38,680)
-    var pct = Math.max(0.7, Math.round(CONFIRMED / GOAL * 1000) / 10);
-    var fill = document.getElementById('goalFill');
-    var pctEl = document.getElementById('goalPct');
-    if(fill) fill.style.width = Math.min(100, Math.max(2, pct)) + '%';
-    if(pctEl) pctEl.textContent = pct.toFixed(1) + '%';
-
-    var now = new Date();
-    var today0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-    var end = new Date(2026, 11, 31);
-    var left = Math.max(0, Math.round((end - today0) / 86400000));
-    var dEl = document.getElementById('ddayNum');
-    if(dEl) dEl.textContent = left;
-  })();
-
-  // 시계
-  (function(){
-    var el = document.getElementById('clock');
+    var el = byId('clock');
+    if(!el) return;
     function tick(){
       try{
-        var t = new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date());
-        el.textContent = t;
+        el.textContent = new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
       }catch(e){}
     }
     tick(); setInterval(tick, 30000);
   })();
 })();
+
 </script>
 </body>
 </html>
